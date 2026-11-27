@@ -1,0 +1,127 @@
+{
+  "_comment": "Source registry. Every claim in the site cites one of these ids. 'redistribute' gates the build: only 'yes' may reach the published site. License facts checked 2026-11-27 on each source's own page; see docs/decisions/0001-data-licenses.md.",
+  "sources": [
+    {
+      "id": "natural-earth",
+      "title": "Natural Earth vector data (v5.x)",
+      "homepage": "https://www.naturalearthdata.com/",
+      "license": "Public domain",
+      "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "attribution": "Made with Natural Earth.",
+      "redistribute": "yes",
+      "notes": "De facto boundaries by default. Treats Somaliland as a sovereign state; we override that in the build (dashed line, not a country).",
+      "downloads": [
+        {"name": "ne_50m_admin_0_countries", "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip"},
+        {"name": "ne_10m_admin_0_countries", "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip"},
+        {"name": "ne_10m_admin_0_disputed_areas", "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip"},
+        {"name": "ne_10m_admin_0_boundary_lines_disputed_areas", "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_boundary_lines_disputed_areas.zip"}
+      ]
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata",
+      "homepage": "https://www.wikidata.org/",
+      "license": "CC0 1.0",
+      "license_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "attribution": "Wikidata (CC0).",
+      "redistribute": "yes",
+      "downloads": []
+    },
+    {
+      "id": "wb-wdi",
+      "title": "World Bank, World Development Indicators",
+      "homepage": "https://datacatalog.worldbank.org/search/dataset/0037712",
+      "license": "CC BY 4.0",
+      "license_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "attribution": "The World Bank: World Development Indicators: <data source per indicator>.",
+      "redistribute": "yes",
+      "notes": "Check each indicator's metadata; third-party indicators may not be redistributable.",
+      "downloads": []
+    },
+    {
+      "id": "un-wpp-2024",
+      "title": "UN DESA Population Division, World Population Prospects 2024",
+      "homepage": "https://population.un.org/wpp/",
+      "license": "CC BY 3.0 IGO (per UN publications; dataset page not yet confirmed)",
+      "license_url": "https://desapublications.un.org/publications/world-population-prospects-2024-summary-results",
+      "attribution": "United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024.",
+      "redistribute": "pending",
+      "notes": "Confirm the license on the dataset download page before use.",
+      "downloads": []
+    },
+    {
+      "id": "vdem",
+      "title": "V-Dem dataset",
+      "homepage": "https://www.v-dem.net/data/the-v-dem-dataset/",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://www.v-dem.net/data/the-v-dem-dataset/",
+      "attribution": "Cite the V-Dem version citation given on the dataset page.",
+      "redistribute": "yes",
+      "notes": "ShareAlike: any derived data file must be published under CC BY-SA 4.0.",
+      "downloads": []
+    },
+    {
+      "id": "afrobarometer",
+      "title": "Afrobarometer",
+      "homepage": "https://www.afrobarometer.org/data/",
+      "license": "Copyright reserved; free to use with citation (no named license)",
+      "license_url": "https://www.afrobarometer.org/data/data-usage-and-access-policy/",
+      "attribution": "Afrobarometer Data, [Country(ies)], [Round(s)], [Year(s)], available at http://www.afrobarometer.org.",
+      "redistribute": "no",
+      "notes": "Quote individual cited figures only; never publish data files. Not needed for the MVP.",
+      "downloads": []
+    },
+    {
+      "id": "murdock-nunn",
+      "title": "Murdock (1959) ethnic boundaries of Africa, digitised by Nathan Nunn (v2, Feb 2025)",
+      "homepage": "https://nathannunn.arts.ubc.ca/data/",
+      "license": "None stated",
+      "license_url": "https://nathannunn.arts.ubc.ca/data/",
+      "attribution": "Nathan Nunn, digitisation of Murdock (1959), Africa: Its Peoples and Their Culture History.",
+      "redistribute": "no",
+      "notes": "No permission obtained (Eric chose not to ask, 2026-11-27). Local/private use only; must never reach the published site or the repo. Licensed alternative: geoepr-2021.",
+      "downloads": [
+        {"name": "murdock_shapefile_v2", "url": "https://nathannunn.sites.olt.ubc.ca/files/2025/04/Murdock_shapefile_v2_2024.zip"}
+      ]
+    },
+    {
+      "id": "geoepr-2021",
+      "title": "GeoEPR 2021 (ETH Zurich ICR)",
+      "homepage": "https://icr.ethz.ch/data/epr/geoepr/",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://icr.ethz.ch/data/epr/geoepr/",
+      "attribution": "GeoEPR by Vogt, Bormann, Rüegger, Cederman, Hunziker, Girardin, CC BY-NC-SA 4.0. Cite: Vogt et al. 2015, \"Integrating Data on Ethnicity, Geography, and Conflict: The Ethnic Power Relations Data Set Family\", Journal of Conflict Resolution 59(7): 1327–42; and Wucherpfennig et al. 2011, \"Politically Relevant Ethnic Groups across Space and Time: Introducing the GeoEPR Dataset\", Conflict Management and Peace Science 28(5): 423–37.",
+      "redistribute": "yes",
+      "notes": "Ethnic layer (decision 0001). Non-commercial site, so permitted; every derived file must be published under CC BY-NC-SA 4.0. Released 2021-06-08, WGS84.",
+      "downloads": [
+        {"name": "geoepr_2021_geojson", "url": "https://icr.ethz.ch/data/epr/geoepr/GeoEPR-2021.geojson"},
+        {"name": "geoepr_2021_codebook", "url": "https://icr.ethz.ch/data/epr/geoepr/EPR_2021_Codebook_GeoEPR.pdf"}
+      ]
+    },
+    {
+      "id": "epr-tek-2021",
+      "title": "EPR-TEK 2021, Transborder Ethnic Kin (ETH Zurich ICR)",
+      "homepage": "https://icr.ethz.ch/data/epr/tek/",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://icr.ethz.ch/data/epr/tek/",
+      "attribution": "EPR-TEK, CC BY-NC-SA 4.0. Cite: Vogt et al. 2015, Journal of Conflict Resolution 59(7): 1327–42.",
+      "redistribute": "yes",
+      "notes": "Links GeoEPR groups across borders, used to join one people split between countries. Derived files CC BY-NC-SA 4.0.",
+      "downloads": [
+        {"name": "tek_2021_csv", "url": "https://icr.ethz.ch/data/epr/tek/TEK-2021.csv"},
+        {"name": "tek_2021_codebook", "url": "https://icr.ethz.ch/data/epr/tek/EPR_2021_Codebook_TEK.pdf"}
+      ]
+    },
+    {
+      "id": "acled",
+      "title": "ACLED",
+      "homepage": "https://acleddata.com/",
+      "license": "Proprietary EULA",
+      "license_url": "https://acleddata.com/eula",
+      "attribution": "n/a",
+      "redistribute": "no",
+      "notes": "Excluded from v1: the licence treats raw data as confidential and forbids republishing it.",
+      "downloads": []
+    }
+  ]
+}

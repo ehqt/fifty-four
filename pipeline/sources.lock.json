@@ -1,0 +1,56 @@
+{
+  "epr-tek-2021/tek_2021_codebook": {
+    "accessed": "2026-11-27",
+    "bytes": 1220049,
+    "sha256": "48a80223283d9e97dd1c9e76e50d2bef684362bc572044f4eaafd818d6af47f0",
+    "url": "https://icr.ethz.ch/data/epr/tek/EPR_2021_Codebook_TEK.pdf"
+  },
+  "epr-tek-2021/tek_2021_csv": {
+    "accessed": "2026-11-27",
+    "bytes": 26978,
+    "sha256": "0a3a74640de1d89c8545e28ca18d3b580dead699874ba79909bc93583d8b6888",
+    "url": "https://icr.ethz.ch/data/epr/tek/TEK-2021.csv"
+  },
+  "geoepr-2021/geoepr_2021_codebook": {
+    "accessed": "2026-11-27",
+    "bytes": 1235265,
+    "sha256": "203b89e5aa2914860fc3a3b0aa7e7870b5d6152f80971719d2aa437a257832bd",
+    "url": "https://icr.ethz.ch/data/epr/geoepr/EPR_2021_Codebook_GeoEPR.pdf"
+  },
+  "geoepr-2021/geoepr_2021_geojson": {
+    "accessed": "2026-11-27",
+    "bytes": 27000544,
+    "sha256": "346e9329a136b2a1d3fbe4334d3dc8ae7775c84bf2ec6d91cdcc81935d763964",
+    "url": "https://icr.ethz.ch/data/epr/geoepr/GeoEPR-2021.geojson"
+  },
+  "murdock-nunn/murdock_shapefile_v2": {
+    "accessed": "2026-11-27",
+    "bytes": 1215292,
+    "sha256": "f9964c7f4e3cf6e6ebc216625e869d983170bfccb0c97005a9bafb4c4e0a317f",
+    "url": "https://nathannunn.sites.olt.ubc.ca/files/2025/04/Murdock_shapefile_v2_2024.zip"
+  },
+  "natural-earth/ne_10m_admin_0_boundary_lines_disputed_areas": {
+    "accessed": "2026-11-27",
+    "bytes": 61982,
+    "sha256": "d9eedd54bcc222d25a41438dc1c547a4034e787f228ad04273038995bca27301",
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_boundary_lines_disputed_areas.zip"
+  },
+  "natural-earth/ne_10m_admin_0_countries": {
+    "accessed": "2026-11-27",
+    "bytes": 4930492,
+    "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip"
+  },
+  "natural-earth/ne_10m_admin_0_disputed_areas": {
+    "accessed": "2026-11-27",
+    "bytes": 215221,
+    "sha256": "a250c1cf8ab68898399928a1fa1d5c242eb4de6335cb51a7f7a7f12a9f3c8438",
+    "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip"
+  },
+  "natural-earth/ne_50m_admin_0_countries": {
+    "accessed": "2026-11-27",
+    "bytes": 799734,
+    "sha256": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139",
+    "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip"
+  }
+}

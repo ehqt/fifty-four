@@ -1,0 +1,14 @@
+[project]
+name = "fifty-four-pipeline"
+version = "0.1.0"
+description = "Data lane: raw sources -> DuckDB -> static JSON/TopoJSON"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1",
+    "geopandas>=1.0",
+    "shapely>=2.0",
+    "pyogrio>=0.10",
+]
+
+[tool.uv]
+package = false

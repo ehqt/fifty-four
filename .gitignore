@@ -1,0 +1,12 @@
+# Raw downloads: never committed (licenses vary; checksums live in pipeline/sources.lock.json)
+raw/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.DS_Store
+# Editor temp files
+\#*\#
+.#*
+*~
