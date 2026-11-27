@@ -1,0 +1,109 @@
+"""Build gate. Exits non-zero if any rule is broken.
+
+Run: npm run validate   (python3 -I pipeline/validate.py)
+Standard library only, so CI can run it without the geo stack.
+
+Rules:
+1. Registry: every source has an id (unique), a licence and a valid
+   redistribute flag.
+2. Published data: every file in web/public/data is listed in manifest.json,
+   and every source it derives from is redistribute == "yes".
+3. Claims: every claim field (dispute claimants/notes now; events and
+   snapshot figures later) is either a [placeholder] or cites at least one
+   source id that exists in the registry.
+"""
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REGISTRY = ROOT / "pipeline" / "sources.json"
+DATA = ROOT / "web" / "public" / "data"
+
+REDISTRIBUTE = {"yes", "no", "pending"}
+PLACEHOLDER = "[placeholder"
+# file name -> (list key, claim fields) for published claim files
+CLAIM_FILES = {"disputes.json": ("disputes", ("claimants", "note"))}
+
+
+def is_placeholder(value) -> bool:
+    return isinstance(value, str) and PLACEHOLDER in value
+
+
+def check_registry(registry: dict) -> list:
+    errors, seen = [], set()
+    for s in registry.get("sources", []):
+        sid = s.get("id")
+        if not sid:
+            errors.append(f"registry: source without id: {s.get('title')}")
+            continue
+        if sid in seen:
+            errors.append(f"registry: duplicate id {sid}")
+        seen.add(sid)
+        if not s.get("license"):
+            errors.append(f"registry: {sid} has no license")
+        if s.get("redistribute") not in REDISTRIBUTE:
+            errors.append(f"registry: {sid} redistribute must be one of {sorted(REDISTRIBUTE)}")
+    return errors
+
+
+def check_published(manifest: dict, files: list, sources: dict) -> list:
+    errors = []
+    for name in files:
+        if name != "manifest.json" and name not in manifest and name not in CLAIM_FILES:
+            errors.append(f"data/{name}: not listed in manifest.json")
+    for name, entry in manifest.items():
+        if name not in files:
+            errors.append(f"manifest: {name} listed but missing")
+        if not entry.get("sources"):
+            errors.append(f"manifest: {name} has no sources")
+        for sid in entry.get("sources", []):
+            if sid not in sources:
+                errors.append(f"manifest: {name} cites unknown source {sid}")
+            elif sources[sid]["redistribute"] != "yes":
+                errors.append(f"manifest: {name} derives from {sid} (redistribute={sources[sid]['redistribute']})")
+    return errors
+
+
+def check_claims(label: str, records: list, fields: tuple, sources: dict) -> list:
+    errors = []
+    for r in records:
+        rid = r.get("id", "?")
+        cited = r.get("sources", [])
+        for sid in cited:
+            if sid not in sources:
+                errors.append(f"{label}/{rid}: unknown source id {sid}")
+        for f in fields:
+            value = r.get(f)
+            if value in (None, "", []):
+                errors.append(f"{label}/{rid}: {f} is empty (use [placeholder])")
+            elif not is_placeholder(value) and not cited:
+                errors.append(f"{label}/{rid}: {f} has text but no source id")
+    return errors
+
+
+def main() -> int:
+    registry = json.loads(REGISTRY.read_text())
+    sources = {s["id"]: s for s in registry.get("sources", []) if s.get("id")}
+    errors = check_registry(registry)
+
+    manifest_path = DATA / "manifest.json"
+    if not manifest_path.exists():
+        errors.append("web/public/data/manifest.json missing: run npm run data")
+    else:
+        files = sorted(p.name for p in DATA.iterdir() if p.is_file())
+        errors += check_published(json.loads(manifest_path.read_text()), files, sources)
+        for name, (key, fields) in CLAIM_FILES.items():
+            path = DATA / name
+            if path.exists():
+                errors += check_claims(name, json.loads(path.read_text())[key], fields, sources)
+
+    for e in errors:
+        print(f"FAIL {e}")
+    print(f"validate: {len(errors)} error(s)")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

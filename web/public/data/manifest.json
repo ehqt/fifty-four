@@ -1,0 +1,17 @@
+{
+  "map.topojson": {
+    "sources": [
+      "natural-earth"
+    ],
+    "layers": [
+      "countries",
+      "land",
+      "disputes",
+      "context"
+    ],
+    "derived_from": [
+      "raw/natural-earth/ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp",
+      "raw/natural-earth/ne_10m_admin_0_disputed_areas/ne_10m_admin_0_disputed_areas.shp"
+    ]
+  }
+}

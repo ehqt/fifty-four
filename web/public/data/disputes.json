@@ -1,0 +1,41 @@
+{
+  "_comment": "Contested areas drawn dashed (SPEC: Decisions locked). Geometry comes from Natural Earth; NE's own notes are not used. 'claimants' and 'note' are content: they stay [placeholder] until drafted, verified and approved, and any non-placeholder text needs at least one source id (validate.py).",
+  "disputes": [
+    {
+      "id": "western-sahara",
+      "name": "Western Sahara",
+      "ne_brk_names": ["W. Sahara"],
+      "ne_rows": 2,
+      "claimants": "[placeholder]",
+      "note": "[placeholder]",
+      "sources": []
+    },
+    {
+      "id": "somaliland",
+      "name": "Somaliland",
+      "ne_brk_names": ["Somaliland"],
+      "ne_rows": 1,
+      "claimants": "[placeholder]",
+      "note": "[placeholder]",
+      "sources": []
+    },
+    {
+      "id": "abyei",
+      "name": "Abyei",
+      "ne_brk_names": ["Abyei"],
+      "ne_rows": 1,
+      "claimants": "[placeholder]",
+      "note": "[placeholder]",
+      "sources": []
+    },
+    {
+      "id": "ilemi-triangle",
+      "name": "Ilemi Triangle",
+      "ne_brk_names": ["Ilemi Triangle", "Ilemi Triange"],
+      "ne_rows": 2,
+      "claimants": "[placeholder]",
+      "note": "[placeholder]",
+      "sources": []
+    }
+  ]
+}
