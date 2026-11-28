@@ -8,8 +8,8 @@ Rules:
    redistribute flag.
 2. Published data: every file in web/public/data is listed in manifest.json,
    and every source it derives from is redistribute == "yes".
-3. Claims: every claim field (dispute claimants/notes now; events and
-   snapshot figures later) is either a [placeholder] or cites at least one
+3. Claims: every claim field (dispute claimants/notes, peoples border
+   notes; events and snapshot figures later) is either a [placeholder] or cites at least one
    source id that exists in the registry.
 """
 
@@ -24,7 +24,10 @@ DATA = ROOT / "web" / "public" / "data"
 REDISTRIBUTE = {"yes", "no", "pending"}
 PLACEHOLDER = "[placeholder"
 # file name -> (list key, claim fields) for published claim files
-CLAIM_FILES = {"disputes.json": ("disputes", ("claimants", "note"))}
+CLAIM_FILES = {
+    "disputes.json": ("disputes", ("claimants", "note")),
+    "peoples.json": ("links", ("note",)),  # how the border came to cut through a people
+}
 
 
 def is_placeholder(value) -> bool:

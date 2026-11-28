@@ -10,6 +10,8 @@ export type Route =
   | { page: "about" }
   | { page: "disputes" }
   | { page: "country"; iso3: string }
+  | { page: "peoples" }
+  | { page: "people"; id: string }
   | { page: "not-found" };
 
 export function matchRoute(pathname: string): Route {
@@ -17,6 +19,9 @@ export function matchRoute(pathname: string): Route {
   if (path === "/") return { page: "map" };
   if (path === "/about") return { page: "about" };
   if (path === "/disputes") return { page: "disputes" };
+  if (path === "/people") return { page: "peoples" };
+  const people = path.match(/^\/people\/([a-z0-9-]+)$/i);
+  if (people) return { page: "people", id: people[1].toLowerCase() };
   const country = path.match(/^\/country\/([a-z]{3})$/i);
   if (country) return { page: "country", iso3: country[1].toUpperCase() };
   return { page: "not-found" };

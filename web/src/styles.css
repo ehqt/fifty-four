@@ -50,7 +50,7 @@ button { font: inherit; }
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 12px 16px; padding: 14px var(--gutter); border-bottom: 1px solid var(--line);
 }
-.wordmark { display: flex; align-items: baseline; gap: 10px; color: var(--text-strong); }
+.wordmark { display: flex; align-items: baseline; gap: 10px; color: var(--text-strong); white-space: nowrap; flex-shrink: 0; }
 .wordmark:hover { color: var(--text-strong); }
 .wordmark b { font-family: var(--font-head); font-size: 24px; font-weight: 700; letter-spacing: -0.5px; }
 .wordmark span { font-size: 13px; color: var(--text-muted); }
@@ -153,7 +153,9 @@ button { font: inherit; }
   :root { --gutter: 16px; }
   .topbar { padding: 10px var(--gutter); }
   .wordmark span { display: none; }
-  .nav a, .nav span { padding: 8px 10px; }
+  .topbar { flex-wrap: nowrap; }
+  .nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .nav a, .nav span { padding: 8px 10px; white-space: nowrap; }
   .hook { display: none; }
   .legend { bottom: 12px; }
   .panel {
@@ -179,3 +181,20 @@ button { font: inherit; }
 .map-wrap .maplibregl-ctrl.maplibregl-ctrl-attrib, .map-wrap .maplibregl-ctrl-attrib.maplibregl-compact { background: rgba(14, 19, 26, 0.85); color: var(--text-faint); }
 .map-wrap .maplibregl-ctrl-attrib a { color: var(--text-muted); }
 .map-wrap .maplibregl-ctrl-attrib-button { filter: invert(0.85); }
+
+/* Peoples lens */
+.legend .swatch { width: 14px; height: 10px; border-radius: 2px; }
+.legend .swatch.split { background: rgba(242, 169, 59, 0.45); border: 1px solid var(--peoples); }
+.legend .swatch.unsplit { background: rgba(154, 166, 180, 0.12); border: 1px solid rgba(154, 166, 180, 0.5); }
+.kicker.peoples { color: var(--peoples); }
+.member-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.member-list li { display: flex; flex-direction: column; }
+.member-list button {
+  text-align: left; background: transparent; border: 0; border-radius: 8px; padding: 8px 10px; margin: 0 -10px;
+  color: var(--text); cursor: pointer; display: flex; justify-content: space-between; gap: 12px; font-size: 14px;
+}
+.member-list button:hover { background: var(--panel-raised); }
+.member-list button[aria-current="true"] { background: rgba(242, 169, 59, 0.12); }
+.member-list .country-name { color: var(--text-muted); white-space: nowrap; }
+.member-list .no-area { font-size: 12px; color: var(--text-faint); padding: 0 0 6px; }
+.link-block { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }

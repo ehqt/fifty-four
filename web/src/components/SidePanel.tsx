@@ -1,16 +1,37 @@
-import type { MapData } from "../data";
-import { isPlaceholder } from "../data";
+import type { KinLink, MapData, PeoplesData } from "../data";
+import { isPlaceholder, linkTitle } from "../data";
 import { href, onLinkClick } from "../router";
-import { SNAPSHOT_YEAR, type Selection } from "../state/url";
+import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
-type Props = { data: MapData; selection: Selection; onClose: () => void };
+type Props = {
+  data: MapData;
+  peoples: PeoplesData | null;
+  lens: Lens;
+  selection: Selection;
+  onSelect: (sel: Selection) => void;
+  onClose: () => void;
+};
 
-export function SidePanel({ data, selection, onClose }: Props) {
+export function SidePanel({ data, peoples, lens, selection, onSelect, onClose }: Props) {
   if (!selection) return null;
+  const countryName = (iso3: string) =>
+    data.countries.features.find((f) => f.properties.iso3 === iso3)?.properties.name ?? iso3;
+
+  if (selection.kind === "group" || selection.kind === "people") {
+    if (!peoples) return <aside className="panel" aria-busy="true"><p className="empty">Loading…</p></aside>;
+    return selection.kind === "group" ? (
+      <GroupPanel id={selection.id} peoples={peoples} countryName={countryName} onSelect={onSelect} onClose={onClose} />
+    ) : (
+      <PeoplePanel id={selection.id} peoples={peoples} countryName={countryName} onSelect={onSelect} onClose={onClose} />
+    );
+  }
 
   if (selection.kind === "country") {
     const c = data.countries.features.find((f) => f.properties.iso3 === selection.id)?.properties;
     if (!c) return <Missing onClose={onClose} />;
+    const groups = lens === "peoples" && peoples
+      ? [...peoples.groups.values()].filter((g) => g.iso3 === c.iso3)
+      : null;
     return (
       <aside className="panel" aria-label={`Country: ${c.name_long}`}>
         <div className="panel-head">
@@ -29,6 +50,26 @@ export function SidePanel({ data, selection, onClose }: Props) {
           </dl>
           <p className="as-of" style={{ marginTop: 10 }}>As of {SNAPSHOT_YEAR}</p>
         </div>
+        {groups && (
+          <div>
+            <div className="section-label">GROUPS IN GEOEPR ({peoples!.dataYear})</div>
+            {groups.length === 0 ? (
+              <p className="empty">GeoEPR lists no politically relevant ethnic groups with a map area here.</p>
+            ) : (
+              <ul className="member-list">
+                {groups.map((g) => (
+                  <li key={g.id}>
+                    <button onClick={() => onSelect({ kind: "group", id: g.id })}>
+                      <span>{g.name}</span>
+                      <span className="country-name">{g.split ? "linked across a border" : ""}</span>
+                    </button>
+                    {!g.has_area && <span className="no-area">Not on the map: {g.no_area_reason}</span>}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        )}
         <a className="button-link" href={href(`/country/${c.iso3.toLowerCase()}`)} onClick={onLinkClick(`/country/${c.iso3.toLowerCase()}`)}>
           <span>Country page</span><span aria-hidden="true">→</span>
         </a>
@@ -59,6 +100,105 @@ export function SidePanel({ data, selection, onClose }: Props) {
         <span>All contested areas</span><span aria-hidden="true">→</span>
       </a>
     </aside>
+  );
+}
+
+type PeopleProps = {
+  id: string;
+  peoples: PeoplesData;
+  countryName: (iso3: string) => string;
+  onSelect: (sel: Selection) => void;
+  onClose: () => void;
+};
+
+function GroupPanel({ id, peoples, countryName, onSelect, onClose }: PeopleProps) {
+  const g = peoples.groups.get(id);
+  if (!g) return <Missing onClose={onClose} />;
+  const links = g.links.map((l) => peoples.links.get(l)).filter((l): l is KinLink => !!l);
+  return (
+    <aside className="panel" aria-label={`Group: ${g.name} in ${countryName(g.iso3)}`}>
+      <div className="panel-head">
+        <div>
+          <div className="kicker peoples">Group · as of {peoples.dataYear}</div>
+          <h2>{g.name}</h2>
+          <p className="sub">in {countryName(g.iso3)}</p>
+        </div>
+        <CloseButton onClose={onClose} />
+      </div>
+      {!g.has_area && <p className="empty">Not on the map: {g.no_area_reason}.</p>}
+      {links.length === 0 ? (
+        <p className="empty">EPR-TEK links this group to no group in another African country.</p>
+      ) : (
+        links.map((l) => (
+          <LinkBlock key={l.id} link={l} peoples={peoples} current={id} countryName={countryName} onSelect={onSelect} />
+        ))
+      )}
+      <p className="as-of">
+        Group names and areas are GeoEPR's, as of {peoples.dataYear}; cross-border links are EPR-TEK's. Both list
+        politically relevant groups, so names can bundle several peoples.
+      </p>
+    </aside>
+  );
+}
+
+function PeoplePanel({ id, peoples, countryName, onSelect, onClose }: PeopleProps) {
+  const link = peoples.links.get(id);
+  if (!link) return <Missing onClose={onClose} />;
+  return (
+    <aside className="panel" aria-label={`Linked groups: ${linkTitle(peoples, link)}`}>
+      <div className="panel-head">
+        <div>
+          <div className="kicker peoples">Linked across borders · as of {peoples.dataYear}</div>
+          <h2>{linkTitle(peoples, link)}</h2>
+        </div>
+        <CloseButton onClose={onClose} />
+      </div>
+      <LinkBlock link={link} peoples={peoples} countryName={countryName} onSelect={onSelect} />
+    </aside>
+  );
+}
+
+function LinkBlock({
+  link, peoples, current, countryName, onSelect,
+}: {
+  link: KinLink;
+  peoples: PeoplesData;
+  current?: string;
+  countryName: (iso3: string) => string;
+  onSelect: (sel: Selection) => void;
+}) {
+  const countries = new Set(link.members.map((m) => peoples.groups.get(m)?.iso3));
+  const path = `/people/${link.id}`;
+  return (
+    <section className="link-block" aria-label="Linked groups">
+      <div className="section-label">LIVES IN {countries.size} COUNTRIES</div>
+      <ul className="member-list">
+        {link.members.map((m) => {
+          const g = peoples.groups.get(m);
+          if (!g) return null;
+          return (
+            <li key={m}>
+              <button aria-current={m === current} onClick={() => onSelect({ kind: "group", id: m })}>
+                <span>{g.name}</span>
+                <span className="country-name">{countryName(g.iso3)}</span>
+              </button>
+              {!g.has_area && <span className="no-area">Not on the map: {g.no_area_reason}</span>}
+            </li>
+          );
+        })}
+      </ul>
+      {link.outside_africa.length > 0 && (
+        <p className="as-of">EPR-TEK also links {link.outside_africa.length} group{link.outside_africa.length > 1 ? "s" : ""} outside Africa.</p>
+      )}
+      <div>
+        <div className="section-label">HOW THE BORDER CUT THROUGH</div>
+        <p>{link.note}</p>
+        {!isPlaceholder(link.note) && link.sources.length > 0 && <p className="as-of">Sources: {link.sources.join(", ")}</p>}
+      </div>
+      <a className="button-link" href={href(path)} onClick={onLinkClick(path)}>
+        <span>People page</span><span aria-hidden="true">→</span>
+      </a>
+    </section>
   );
 }
 

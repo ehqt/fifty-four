@@ -13,5 +13,29 @@
       "raw/natural-earth/ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp",
       "raw/natural-earth/ne_10m_admin_0_disputed_areas/ne_10m_admin_0_disputed_areas.shp"
     ]
+  },
+  "peoples.topojson": {
+    "sources": [
+      "geoepr-2021",
+      "natural-earth"
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "layers": [
+      "groups"
+    ],
+    "derived_from": [
+      "raw/geoepr-2021/geoepr_2021_geojson/GeoEPR-2021.geojson"
+    ]
+  },
+  "peoples.json": {
+    "sources": [
+      "geoepr-2021",
+      "epr-tek-2021"
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "derived_from": [
+      "raw/geoepr-2021/geoepr_2021_geojson/GeoEPR-2021.geojson",
+      "raw/epr-tek-2021/tek_2021_csv/TEK-2021.csv"
+    ]
   }
 }

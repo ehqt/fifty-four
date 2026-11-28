@@ -14,6 +14,7 @@ export function TopBar({ route }: { route: Route }) {
         <span title="Coming soon">Tours</span>
         <span title="Coming soon">Stories</span>
         <span title="Coming soon">Countries</span>
+        <a href={href("/people")} onClick={onLinkClick("/people")} aria-current={current("people") ?? current("peoples")}>Peoples</a>
         <a href={href("/about")} onClick={onLinkClick("/about")} aria-current={current("about")}>About</a>
       </nav>
     </header>
@@ -49,11 +50,20 @@ export function LensBar({ lens, onChange }: { lens: Lens; onChange: (l: Lens) =>
   );
 }
 
-export function Legend() {
+export function Legend({ lens, dataYear }: { lens: Lens; dataYear?: number }) {
   return (
     <div className="legend" aria-label="Legend">
+      {lens === "peoples" && (
+        <>
+          <div><span className="swatch split" aria-hidden="true" />Group linked across a border</div>
+          <div><span className="swatch unsplit" aria-hidden="true" />Group in one country</div>
+        </>
+      )}
       <div><span className="dash" aria-hidden="true" />Contested area</div>
-      <div className="credit">Borders: Natural Earth</div>
+      <div className="credit">
+        Borders: Natural Earth
+        {lens === "peoples" && <><br />Groups: GeoEPR / EPR-TEK, as of {dataYear ?? "…"}</>}
+      </div>
     </div>
   );
 }

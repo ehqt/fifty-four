@@ -1,9 +1,10 @@
 import * as maplibregl from "maplibre-gl";
-import type { MapGeoJSONFeature, StyleSpecification } from "maplibre-gl";
+import type { ExpressionSpecification, FeatureIdentifier, MapGeoJSONFeature, StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
+import type { MultiPolygon, Polygon } from "geojson";
 import { useEffect, useRef, useState } from "react";
-import type { MapData } from "../data";
-import type { Selection } from "../state/url";
+import { kinOf, type MapData, type PeoplesData } from "../data";
+import type { Lens, Selection } from "../state/url";
 
 maplibregl.setWorkerUrl(new URL(`${import.meta.env.BASE_URL}vendor/maplibre-gl-worker.mjs`, window.location.href).href);
 
@@ -16,6 +17,10 @@ const C = {
   country: "#1F6F68",
   dash: "#D9DEE5",
   otherLand: "#232C38",
+  peoples: "#F2A93B",
+  peoplesSoft: "#FFD58A",
+  unsplit: "#9AA6B4",
+  border: "#E6EAF0",
 };
 
 // No basemap tiles and no glyph server: everything drawn is our own data.
@@ -26,29 +31,67 @@ const STYLE: StyleSpecification = {
 };
 
 const AFRICA_BOUNDS: [[number, number], [number, number]] = [[-26, -36], [58, 38]];
+const PEOPLES_LAYERS = ["groups-fill", "groups-line", "borders-top"];
+
+const state = (key: string): ExpressionSpecification => ["boolean", ["feature-state", key], false];
+
+function groupOpacity(dim: boolean): ExpressionSpecification {
+  return [
+    "case",
+    state("selected"), 0.7,
+    state("kin"), 0.55,
+    state("hover"), dim ? 0.25 : 0.42,
+    ["get", "split"], dim ? 0.07 : 0.26,
+    dim ? 0.03 : 0.07,
+  ];
+}
+
+function groupLineOpacity(dim: boolean): ExpressionSpecification {
+  return ["case", state("selected"), 1, state("kin"), 1, ["get", "split"], dim ? 0.25 : 0.8, dim ? 0.15 : 0.35];
+}
+
+/** `#map=zoom/lat/lon` as MapLibre writes it. */
+function parseCameraHash(hash: string): { center: [number, number]; zoom: number } | null {
+  const m = hash.match(/map=([\d.-]+)\/([\d.-]+)\/([\d.-]+)/);
+  if (!m) return null;
+  const [zoom, lat, lon] = m.slice(1).map(Number);
+  return [zoom, lat, lon].every(Number.isFinite) ? { center: [lon, lat], zoom } : null;
+}
+
+function forEachCoord(geom: Polygon | MultiPolygon, fn: (c: [number, number]) => void) {
+  const polys = geom.type === "Polygon" ? [geom.coordinates] : geom.coordinates;
+  for (const poly of polys) for (const ring of poly) for (const c of ring) fn(c as [number, number]);
+}
 
 type Props = {
   data: MapData;
+  peoples: PeoplesData | null;
+  lens: Lens;
   selection: Selection;
   onSelect: (sel: Selection) => void;
 };
 
-export function MapView({ data, selection, onSelect }: Props) {
+export function MapView({ data, peoples, lens, selection, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const labelsRef = useRef<Map<string, HTMLDivElement>>(new Map());
-  const selectedRef = useRef<{ source: string; id: string } | null>(null);
+  const marked = useRef<{ target: FeatureIdentifier; key: string }[]>([]);
+  const lensRef = useRef(lens);
+  lensRef.current = lens;
+  // Read once: MapLibre deletes its #map= hash when a map is removed (StrictMode remounts in dev).
+  const initialCamera = useRef(parseCameraHash(window.location.hash));
   const [ready, setReady] = useState(false);
+  const [peoplesReady, setPeoplesReady] = useState(false);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
 
   useEffect(() => {
     if (!container.current) return;
-    const hasHash = window.location.hash.includes("map=");
+    const camera = initialCamera.current;
     const map = new maplibregl.Map({
       container: container.current,
       style: STYLE,
-      bounds: hasHash ? undefined : AFRICA_BOUNDS,
+      ...(camera ?? { bounds: AFRICA_BOUNDS }),
       fitBoundsOptions: { padding: 24 },
       hash: "map",
       minZoom: 1.5,
@@ -77,12 +120,7 @@ export function MapView({ data, selection, onSelect }: Props) {
         type: "fill",
         source: "countries",
         paint: {
-          "fill-color": [
-            "case",
-            ["boolean", ["feature-state", "selected"], false], C.country,
-            ["boolean", ["feature-state", "hover"], false], C.landHover,
-            C.land,
-          ],
+          "fill-color": ["case", state("selected"), C.country, state("hover"), C.landHover, C.land],
         },
       });
       map.addLayer({
@@ -97,12 +135,7 @@ export function MapView({ data, selection, onSelect }: Props) {
         source: "disputes",
         paint: {
           "fill-color": C.dash,
-          "fill-opacity": [
-            "case",
-            ["boolean", ["feature-state", "selected"], false], 0.22,
-            ["boolean", ["feature-state", "hover"], false], 0.12,
-            0.02,
-          ],
+          "fill-opacity": ["case", state("selected"), 0.22, state("hover"), 0.12, 0.02],
         },
       });
       map.addLayer({
@@ -117,34 +150,119 @@ export function MapView({ data, selection, onSelect }: Props) {
       });
 
       addLabels(map, data, labelsRef.current);
-      wireInteraction(map, onSelectRef);
+      wireInteraction(map, onSelectRef, lensRef);
       setReady(true);
     });
 
     return () => {
       setReady(false);
+      setPeoplesReady(false);
       map.remove();
       mapRef.current = null;
-      selectedRef.current = null;
+      marked.current = [];
       labelsRef.current.clear();
     };
   }, [data]);
+
+  // Peoples layers go in once their data has loaded, under the dashed disputes.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !peoples || map.getSource("groups")) return;
+    map.addSource("groups", { type: "geojson", data: peoples.shapes, promoteId: "gid" });
+    map.addLayer(
+      {
+        id: "groups-fill",
+        type: "fill",
+        source: "groups",
+        paint: {
+          "fill-color": ["case", ["get", "split"], C.peoples, C.unsplit],
+          "fill-opacity": groupOpacity(false),
+        },
+      },
+      "disputes-fill",
+    );
+    map.addLayer(
+      {
+        id: "groups-line",
+        type: "line",
+        source: "groups",
+        paint: {
+          "line-color": ["case", state("selected"), C.peoplesSoft, state("kin"), C.peoplesSoft, ["get", "split"], C.peoples, C.unsplit],
+          "line-opacity": groupLineOpacity(false),
+          "line-width": ["case", state("selected"), 2, state("kin"), 1.6, 0.7],
+        },
+      },
+      "disputes-fill",
+    );
+    // Modern borders drawn over the groups: the point of the lens.
+    map.addLayer(
+      {
+        id: "borders-top",
+        type: "line",
+        source: "countries",
+        paint: { "line-color": C.border, "line-opacity": 0.7, "line-width": ["interpolate", ["linear"], ["zoom"], 2, 0.7, 6, 1.6] },
+      },
+      "disputes-fill",
+    );
+    setPeoplesReady(true);
+  }, [ready, peoples]);
+
+  // Show the lens's layers.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    for (const id of PEOPLES_LAYERS) {
+      if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", lens === "peoples" ? "visible" : "none");
+    }
+  }, [lens, ready, peoplesReady]);
 
   // Reflect the selection (from clicks or the URL) on the map.
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !ready) return;
-    if (selectedRef.current) map.setFeatureState(selectedRef.current, { selected: false });
-    selectedRef.current = selection
-      ? { source: selection.kind === "country" ? "countries" : "disputes", id: selection.id }
-      : null;
-    if (selectedRef.current) map.setFeatureState(selectedRef.current, { selected: true });
+    for (const { target, key } of marked.current) map.setFeatureState(target, { [key]: false });
+    const next: { target: FeatureIdentifier; key: string }[] = [];
+    const mark = (source: string, id: string, key: string) => next.push({ target: { source, id }, key });
+
+    if (selection?.kind === "country") mark("countries", selection.id, "selected");
+    if (selection?.kind === "dispute") mark("disputes", selection.id, "selected");
+    if (peoples && peoplesReady) {
+      if (selection?.kind === "group") {
+        mark("groups", selection.id, "selected");
+        for (const k of kinOf(peoples, [selection.id])) mark("groups", k, "kin");
+      }
+      if (selection?.kind === "people") {
+        for (const m of peoples.links.get(selection.id)?.members ?? []) mark("groups", m, "kin");
+      }
+    }
+    for (const { target, key } of next) {
+      if (target.source !== "groups" || peoples?.groups.get(String(target.id))?.has_area) {
+        map.setFeatureState(target, { [key]: true });
+      }
+    }
+    marked.current = next;
+    if (selection?.kind === "people" && peoples && !initialCamera.current) {
+      const members = new Set(peoples.links.get(selection.id)?.members ?? []);
+      const bounds = new maplibregl.LngLatBounds();
+      for (const f of peoples.shapes.features) {
+        if (members.has(f.properties.gid)) forEachCoord(f.geometry, (c) => bounds.extend(c));
+      }
+      if (!bounds.isEmpty()) map.fitBounds(bounds, { padding: 60, maxZoom: 6, duration: 600 });
+    }
+    // A shared camera applies to the first view only (once peoples data, if needed, has arrived).
+    if (!(selection?.kind === "group" || selection?.kind === "people") || peoplesReady) initialCamera.current = null;
+    // With a group or people selected, everything else steps back.
+    if (map.getLayer("groups-fill")) {
+      const dim = selection?.kind === "group" || selection?.kind === "people";
+      map.setPaintProperty("groups-fill", "fill-opacity", groupOpacity(dim));
+      map.setPaintProperty("groups-line", "line-opacity", groupLineOpacity(dim));
+    }
     labelsRef.current.forEach((el, iso3) =>
       el.classList.toggle("is-selected", selection?.kind === "country" && selection.id === iso3),
     );
-  }, [selection, ready]);
+  }, [selection, ready, peoples, peoplesReady]);
 
-  return <div ref={container} className="map" role="region" aria-label="Map of Africa. Select a country or contested area." />;
+  return <div ref={container} className="map" role="region" aria-label="Map of Africa. Select a country, contested area or group." />;
 }
 
 function addLabels(map: maplibregl.Map, data: MapData, labels: Map<string, HTMLDivElement>) {
@@ -168,12 +286,19 @@ function addLabels(map: maplibregl.Map, data: MapData, labels: Map<string, HTMLD
   update();
 }
 
-function wireInteraction(map: maplibregl.Map, onSelect: { current: (s: Selection) => void }) {
-  let hovered: { source: string; id: string | number } | null = null;
+function wireInteraction(
+  map: maplibregl.Map,
+  onSelect: { current: (s: Selection) => void },
+  lens: { current: Lens },
+) {
+  let hovered: FeatureIdentifier | null = null;
 
-  // Contested areas sit on top and win over the country underneath.
-  const pick = (point: maplibregl.PointLike): MapGeoJSONFeature | undefined =>
-    map.queryRenderedFeatures(point, { layers: ["disputes-fill", "countries-fill"] })[0];
+  // Topmost wins: groups (smallest on top) on the peoples lens, then contested areas, then countries.
+  const pick = (point: maplibregl.PointLike): MapGeoJSONFeature | undefined => {
+    const layers = ["disputes-fill", "countries-fill"];
+    if (lens.current === "peoples" && map.getLayer("groups-fill")) layers.unshift("groups-fill");
+    return map.queryRenderedFeatures(point, { layers })[0];
+  };
 
   map.on("mousemove", (e) => {
     const f = pick(e.point);
@@ -192,8 +317,9 @@ function wireInteraction(map: maplibregl.Map, onSelect: { current: (s: Selection
   map.on("click", (e) => {
     const f = pick(e.point);
     if (!f || f.id === undefined) return onSelect.current(null);
-    onSelect.current(
-      f.source === "disputes" ? { kind: "dispute", id: String(f.id) } : { kind: "country", id: String(f.id) },
-    );
+    const id = String(f.id);
+    if (f.source === "groups") return onSelect.current({ kind: "group", id });
+    if (f.source === "disputes") return onSelect.current({ kind: "dispute", id });
+    onSelect.current({ kind: "country", id });
   });
 }

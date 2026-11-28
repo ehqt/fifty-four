@@ -1,0 +1,4920 @@
+{
+ "data_year": 2021,
+ "license": "CC BY-NC-SA 4.0",
+ "groups": [
+  {
+   "id": "61501000",
+   "name": "Arabs",
+   "iso3": "DZA",
+   "type": "Regional & urban",
+   "period": [
+    1963,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "61502000",
+   "name": "Berbers",
+   "iso3": "DZA",
+   "type": "Regionally based",
+   "period": [
+    1963,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-416"
+   ],
+   "split": true
+  },
+  {
+   "id": "54001000",
+   "name": "Bakongo",
+   "iso3": "AGO",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-401"
+   ],
+   "split": true
+  },
+  {
+   "id": "54002000",
+   "name": "Cabindan Mayombe",
+   "iso3": "AGO",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "54003000",
+   "name": "Lunda-Chokwe",
+   "iso3": "AGO",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-412"
+   ],
+   "split": true
+  },
+  {
+   "id": "54004000",
+   "name": "Mbundu-Mestico",
+   "iso3": "AGO",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "54005000",
+   "name": "Ovimbundu-Ovambo",
+   "iso3": "AGO",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-413"
+   ],
+   "split": true
+  },
+  {
+   "id": "43403000",
+   "name": "Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",
+   "iso3": "BEN",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43401000",
+   "name": "South/Central (Fon)",
+   "iso3": "BEN",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-409"
+   ],
+   "split": true
+  },
+  {
+   "id": "43402000",
+   "name": "Southeastern (Yoruba/Nagot and Goun)",
+   "iso3": "BEN",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-406"
+   ],
+   "split": true
+  },
+  {
+   "id": "43404000",
+   "name": "Southwestern (Adja)",
+   "iso3": "BEN",
+   "type": "Regionally based",
+   "period": [
+    1990,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-421"
+   ],
+   "split": true
+  },
+  {
+   "id": "57108000",
+   "name": "Birwa",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "57104000",
+   "name": "Herero/Mbanderu",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-435"
+   ],
+   "split": true
+  },
+  {
+   "id": "57102000",
+   "name": "Kalanga",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-432"
+   ],
+   "split": true
+  },
+  {
+   "id": "57103000",
+   "name": "Kgalagadi",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "57107000",
+   "name": "Mbukushu",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "57111000",
+   "name": "San",
+   "iso3": "BWA",
+   "type": "Dispersed",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [
+    "tek-434"
+   ],
+   "split": true
+  },
+  {
+   "id": "57101000",
+   "name": "Tswana",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-430"
+   ],
+   "split": true
+  },
+  {
+   "id": "57109000",
+   "name": "Tswapong",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "57105000",
+   "name": "White",
+   "iso3": "BWA",
+   "type": "Dispersed",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [
+    "tek-280",
+    "tek-281"
+   ],
+   "split": true
+  },
+  {
+   "id": "57106000",
+   "name": "Yeyi",
+   "iso3": "BWA",
+   "type": "Regionally based",
+   "period": [
+    1967,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43901000",
+   "name": "Gur",
+   "iso3": "BFA",
+   "type": null,
+   "period": null,
+   "has_area": false,
+   "no_area_reason": "Listed in EPR-TEK; no GeoEPR area",
+   "links": [
+    "tek-420"
+   ],
+   "split": true
+  },
+  {
+   "id": "51601000",
+   "name": "Hutu",
+   "iso3": "BDI",
+   "type": "Statewide",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as statewide, with no regional area",
+   "links": [
+    "tek-444"
+   ],
+   "split": true
+  },
+  {
+   "id": "51602000",
+   "name": "Tutsi",
+   "iso3": "BDI",
+   "type": "Statewide",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as statewide, with no regional area",
+   "links": [
+    "tek-442"
+   ],
+   "split": true
+  },
+  {
+   "id": "47101000",
+   "name": "Bamileke",
+   "iso3": "CMR",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47102000",
+   "name": "Bassa/Duala",
+   "iso3": "CMR",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47103000",
+   "name": "Beti (and related peoples)",
+   "iso3": "CMR",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47104000",
+   "name": "Fulani (and other northern Muslim peoples)",
+   "iso3": "CMR",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-410"
+   ],
+   "split": true
+  },
+  {
+   "id": "47105000",
+   "name": "Northwestern Anglophones (Grassfielders)",
+   "iso3": "CMR",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47106000",
+   "name": "Southwestern Anglophones (Bakweri etc.)",
+   "iso3": "CMR",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48205020",
+   "name": "Baya",
+   "iso3": "CAF",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48205080",
+   "name": "Fulani",
+   "iso3": "CAF",
+   "type": "Dispersed",
+   "period": [
+    2015,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [
+    "tek-410"
+   ],
+   "split": true
+  },
+  {
+   "id": "48206040",
+   "name": "Ngbaka/Mbaka",
+   "iso3": "CAF",
+   "type": "Regionally based",
+   "period": [
+    1982,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-443"
+   ],
+   "split": true
+  },
+  {
+   "id": "48205095",
+   "name": "Northern Muslim groups (Goula, Runga, Kara)",
+   "iso3": "CAF",
+   "type": null,
+   "period": null,
+   "has_area": false,
+   "no_area_reason": "Listed in EPR-TEK; no GeoEPR area",
+   "links": [
+    "tek-410",
+    "tek-411"
+   ],
+   "split": true
+  },
+  {
+   "id": "48205000",
+   "name": "Northern groups (Baya, Banda, Mandjia, Sara, Goula)",
+   "iso3": "CAF",
+   "type": "Aggregate",
+   "period": [
+    1961,
+    1993
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1961–1993",
+   "links": [
+    "tek-411"
+   ],
+   "split": true
+  },
+  {
+   "id": "48206000",
+   "name": "Riverine groups (Ngbaka/Mbaka, Yakoma, Banziri etc.)",
+   "iso3": "CAF",
+   "type": "Aggregate",
+   "period": [
+    1961,
+    1981
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1961–1981",
+   "links": [
+    "tek-443"
+   ],
+   "split": true
+  },
+  {
+   "id": "48205070",
+   "name": "Sara",
+   "iso3": "CAF",
+   "type": "Regional & urban",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-411"
+   ],
+   "split": true
+  },
+  {
+   "id": "48206080",
+   "name": "Yakoma",
+   "iso3": "CAF",
+   "type": "Regional & urban",
+   "period": [
+    1982,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48301000",
+   "name": "Arabs",
+   "iso3": "TCD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "48302100",
+   "name": "Hadjerai",
+   "iso3": "TCD",
+   "type": "Regionally based",
+   "period": [
+    1983,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48302000",
+   "name": "Muslim Sahel groups",
+   "iso3": "TCD",
+   "type": "Aggregate",
+   "period": [
+    1961,
+    1982
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1961–1982",
+   "links": [
+    "tek-425"
+   ],
+   "split": true
+  },
+  {
+   "id": "48304000",
+   "name": "Sara",
+   "iso3": "TCD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-411"
+   ],
+   "split": true
+  },
+  {
+   "id": "48306000",
+   "name": "Toubou",
+   "iso3": "TCD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-422"
+   ],
+   "split": true
+  },
+  {
+   "id": "48302200",
+   "name": "Zaghawa, Bideyat",
+   "iso3": "TCD",
+   "type": "Regionally based",
+   "period": [
+    1983,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-425"
+   ],
+   "split": true
+  },
+  {
+   "id": "58102000",
+   "name": "Mwali Comorans",
+   "iso3": "COM",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's area falls outside the map's outline of this country",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "58103000",
+   "name": "Ngazidja Comorans",
+   "iso3": "COM",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "58101000",
+   "name": "Nzwani Comorans",
+   "iso3": "COM",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's area falls outside the map's outline of this country",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48405010",
+   "name": "Bakongo",
+   "iso3": "COG",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    1968
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1961–1968",
+   "links": [
+    "tek-401"
+   ],
+   "split": true
+  },
+  {
+   "id": "48402000",
+   "name": "Batéké",
+   "iso3": "COG",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-424"
+   ],
+   "split": true
+  },
+  {
+   "id": "48403000",
+   "name": "Bembe",
+   "iso3": "COG",
+   "type": "Regionally based",
+   "period": [
+    1992,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48406050",
+   "name": "Kouyou",
+   "iso3": "COG",
+   "type": "Regionally based",
+   "period": [
+    1978,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48405000",
+   "name": "Lari/Bakongo",
+   "iso3": "COG",
+   "type": "Aggregate",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as aggregate, with no regional area",
+   "links": [
+    "tek-401"
+   ],
+   "split": true
+  },
+  {
+   "id": "48406070",
+   "name": "Mbochi (proper)",
+   "iso3": "COG",
+   "type": "Regionally based",
+   "period": [
+    1978,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48410000",
+   "name": "Vili",
+   "iso3": "COG",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43701000",
+   "name": "Baule",
+   "iso3": "CIV",
+   "type": "Regionally based",
+   "period": [
+    1984,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43702000",
+   "name": "Kru",
+   "iso3": "CIV",
+   "type": "Regionally based",
+   "period": [
+    1984,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-417"
+   ],
+   "split": true
+  },
+  {
+   "id": "43703000",
+   "name": "Northerners (Mande and Voltaic/Gur)",
+   "iso3": "CIV",
+   "type": "Regionally based",
+   "period": [
+    1984,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-407",
+    "tek-420"
+   ],
+   "split": true
+  },
+  {
+   "id": "43704000",
+   "name": "Other Akans",
+   "iso3": "CIV",
+   "type": "Regionally based",
+   "period": [
+    1984,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1007"
+   ],
+   "split": true
+  },
+  {
+   "id": "43705000",
+   "name": "Southern Mande",
+   "iso3": "CIV",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-423"
+   ],
+   "split": true
+  },
+  {
+   "id": "49003000",
+   "name": "Bakongo",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-401"
+   ],
+   "split": true
+  },
+  {
+   "id": "49005000",
+   "name": "Luba Kasai",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49007000",
+   "name": "Luba Shaba",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49009000",
+   "name": "Lulua",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49011000",
+   "name": "Lunda-Yeke",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1998,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-412"
+   ],
+   "split": true
+  },
+  {
+   "id": "49002000",
+   "name": "Mbandja",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49004000",
+   "name": "Mongo",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49006000",
+   "name": "Ngbaka",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-443"
+   ],
+   "split": true
+  },
+  {
+   "id": "49008000",
+   "name": "Ngbandi",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49010000",
+   "name": "Other Kivu groups",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49012000",
+   "name": "Tetela-Kusu",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "49013000",
+   "name": "Tutsi-Banyamulenge",
+   "iso3": "COD",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-442"
+   ],
+   "split": true
+  },
+  {
+   "id": "52202000",
+   "name": "Afar",
+   "iso3": "DJI",
+   "type": "Regional & urban",
+   "period": [
+    1978,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-445"
+   ],
+   "split": true
+  },
+  {
+   "id": "52201000",
+   "name": "Isaas (Somali)",
+   "iso3": "DJI",
+   "type": "Regional & urban",
+   "period": [
+    1978,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-440"
+   ],
+   "split": true
+  },
+  {
+   "id": "65101000",
+   "name": "Arab Muslims",
+   "iso3": "EGY",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "65102000",
+   "name": "Coptic Christians",
+   "iso3": "EGY",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "65103000",
+   "name": "Jews",
+   "iso3": "EGY",
+   "type": "Urban",
+   "period": [
+    1946,
+    1967
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1946–1967",
+   "links": [
+    "tek-236"
+   ],
+   "split": true
+  },
+  {
+   "id": "41105000",
+   "name": "Annobon Islanders",
+   "iso3": "GNQ",
+   "type": "Regionally based",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's area falls outside the map's outline of this country",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "41103000",
+   "name": "Bubi",
+   "iso3": "GNQ",
+   "type": "Regionally based",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "41101000",
+   "name": "Fang",
+   "iso3": "GNQ",
+   "type": "Regionally based",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1010"
+   ],
+   "split": true
+  },
+  {
+   "id": "41104000",
+   "name": "Fernandinos",
+   "iso3": "GNQ",
+   "type": "Regionally based",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "41102000",
+   "name": "Ndowe",
+   "iso3": "GNQ",
+   "type": "Regionally based",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53103000",
+   "name": "Afar",
+   "iso3": "ERI",
+   "type": "Regionally based",
+   "period": [
+    1993,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-445"
+   ],
+   "split": true
+  },
+  {
+   "id": "53101000",
+   "name": "Christians",
+   "iso3": "ERI",
+   "type": "Regional & urban",
+   "period": [
+    1993,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53102200",
+   "name": "Kunama",
+   "iso3": "ERI",
+   "type": "Regionally based",
+   "period": [
+    2000,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53102100",
+   "name": "Other Muslims",
+   "iso3": "ERI",
+   "type": "Regionally based",
+   "period": [
+    2009,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53102300",
+   "name": "Saho",
+   "iso3": "ERI",
+   "type": "Regionally based",
+   "period": [
+    2009,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53001000",
+   "name": "Afar",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-445"
+   ],
+   "split": true
+  },
+  {
+   "id": "53002000",
+   "name": "Amhara",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53012000",
+   "name": "Anuak",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    2004,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-908"
+   ],
+   "split": true
+  },
+  {
+   "id": "53003000",
+   "name": "Beni-Shugal-Gumez",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1996,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53005000",
+   "name": "Harari",
+   "iso3": "ETH",
+   "type": "Regional & urban",
+   "period": [
+    1996,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53006000",
+   "name": "Oroma",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "53007000",
+   "name": "Other Southern Nations",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1996,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-439"
+   ],
+   "split": true
+  },
+  {
+   "id": "53008000",
+   "name": "Somali (Ogaden)",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-440"
+   ],
+   "split": true
+  },
+  {
+   "id": "53009000",
+   "name": "Tigry",
+   "iso3": "ETH",
+   "type": "Regionally based",
+   "period": [
+    1994,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48101000",
+   "name": "Eshira/Bapounou",
+   "iso3": "GAB",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "48103000",
+   "name": "Fang",
+   "iso3": "GAB",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1010"
+   ],
+   "split": true
+  },
+  {
+   "id": "48104000",
+   "name": "Mbede (Nzebi, Bateke, Obamba)",
+   "iso3": "GAB",
+   "type": "Regionally based",
+   "period": [
+    1968,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-424"
+   ],
+   "split": true
+  },
+  {
+   "id": "48105000",
+   "name": "Myene",
+   "iso3": "GAB",
+   "type": "Aggregate",
+   "period": [
+    2006,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as aggregate, with no regional area",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "42004000",
+   "name": "Diola",
+   "iso3": "GMB",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    1993
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1966–1993",
+   "links": [
+    "tek-404"
+   ],
+   "split": true
+  },
+  {
+   "id": "42002000",
+   "name": "Fula",
+   "iso3": "GMB",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    1993
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1966–1993",
+   "links": [
+    "tek-410"
+   ],
+   "split": true
+  },
+  {
+   "id": "42001000",
+   "name": "Mandinka",
+   "iso3": "GMB",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    1993
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1966–1993",
+   "links": [
+    "tek-407"
+   ],
+   "split": true
+  },
+  {
+   "id": "42003000",
+   "name": "Wolof",
+   "iso3": "GMB",
+   "type": "Regionally based",
+   "period": [
+    1966,
+    1993
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1966–1993",
+   "links": [
+    "tek-415"
+   ],
+   "split": true
+  },
+  {
+   "id": "45201000",
+   "name": "Asante (Akan)",
+   "iso3": "GHA",
+   "type": "Regionally based",
+   "period": [
+    1958,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45202000",
+   "name": "Ewe",
+   "iso3": "GHA",
+   "type": "Regionally based",
+   "period": [
+    1958,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-405"
+   ],
+   "split": true
+  },
+  {
+   "id": "45203000",
+   "name": "Ga-Adangbe",
+   "iso3": "GHA",
+   "type": "Regionally based",
+   "period": [
+    1958,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45206000",
+   "name": "Northern Groups (Mole-Dagbani, Gurma, Grusi)",
+   "iso3": "GHA",
+   "type": "Regionally based",
+   "period": [
+    1958,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45207000",
+   "name": "Other Akans",
+   "iso3": "GHA",
+   "type": "Regionally based",
+   "period": [
+    1958,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1007"
+   ],
+   "split": true
+  },
+  {
+   "id": "43801000",
+   "name": "Malinke",
+   "iso3": "GIN",
+   "type": "Regionally based",
+   "period": [
+    1959,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-407"
+   ],
+   "split": true
+  },
+  {
+   "id": "43802000",
+   "name": "Peul",
+   "iso3": "GIN",
+   "type": "Regionally based",
+   "period": [
+    1959,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-410"
+   ],
+   "split": true
+  },
+  {
+   "id": "43803000",
+   "name": "Susu",
+   "iso3": "GIN",
+   "type": "Regionally based",
+   "period": [
+    1959,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "40401000",
+   "name": "Balanta",
+   "iso3": "GNB",
+   "type": "Regionally based",
+   "period": [
+    1975,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "40403000",
+   "name": "Manjaco",
+   "iso3": "GNB",
+   "type": "Regionally based",
+   "period": [
+    1975,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "40405000",
+   "name": "Papel",
+   "iso3": "GNB",
+   "type": "Regionally based",
+   "period": [
+    1975,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50101000",
+   "name": "Kalenjin-Masai-Turkana-Samburu",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-436",
+    "tek-439"
+   ],
+   "split": true
+  },
+  {
+   "id": "50102000",
+   "name": "Kamba",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50103000",
+   "name": "Kikuyu-Meru-Emb",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50104000",
+   "name": "Kisii",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50105000",
+   "name": "Luhya",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50106000",
+   "name": "Luo",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-909"
+   ],
+   "split": true
+  },
+  {
+   "id": "50107000",
+   "name": "Mijikenda",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50108000",
+   "name": "Somali",
+   "iso3": "KEN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-440"
+   ],
+   "split": true
+  },
+  {
+   "id": "57001000",
+   "name": "Sotho",
+   "iso3": "LSO",
+   "type": null,
+   "period": null,
+   "has_area": false,
+   "no_area_reason": "Listed in EPR-TEK; no GeoEPR area",
+   "links": [
+    "tek-429"
+   ],
+   "split": true
+  },
+  {
+   "id": "45001000",
+   "name": "Americo-Liberians",
+   "iso3": "LBR",
+   "type": "Regional & urban",
+   "period": [
+    1946,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45003020",
+   "name": "Gio",
+   "iso3": "LBR",
+   "type": "Regionally based",
+   "period": [
+    1981,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-423"
+   ],
+   "split": true
+  },
+  {
+   "id": "45003000",
+   "name": "Indigenous Peoples",
+   "iso3": "LBR",
+   "type": "Aggregate",
+   "period": [
+    1946,
+    1980
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1946–1980",
+   "links": [
+    "tek-407",
+    "tek-417",
+    "tek-423"
+   ],
+   "split": true
+  },
+  {
+   "id": "45003050",
+   "name": "Krahn (Guere)",
+   "iso3": "LBR",
+   "type": "Regionally based",
+   "period": [
+    1981,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-417"
+   ],
+   "split": true
+  },
+  {
+   "id": "45003060",
+   "name": "Kru",
+   "iso3": "LBR",
+   "type": null,
+   "period": null,
+   "has_area": false,
+   "no_area_reason": "Listed in EPR-TEK; no GeoEPR area",
+   "links": [
+    "tek-417"
+   ],
+   "split": true
+  },
+  {
+   "id": "45003070",
+   "name": "Mandingo",
+   "iso3": "LBR",
+   "type": "Regionally based",
+   "period": [
+    1990,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-407"
+   ],
+   "split": true
+  },
+  {
+   "id": "45003080",
+   "name": "Mano",
+   "iso3": "LBR",
+   "type": "Regionally based",
+   "period": [
+    1981,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62001000",
+   "name": "Arabs",
+   "iso3": "LBY",
+   "type": "Regional & urban",
+   "period": [
+    1952,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "62005000",
+   "name": "Berbers",
+   "iso3": "LBY",
+   "type": "Regional & urban",
+   "period": [
+    1970,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-416"
+   ],
+   "split": true
+  },
+  {
+   "id": "62004000",
+   "name": "Jews",
+   "iso3": "LBY",
+   "type": "Urban",
+   "period": [
+    1952,
+    1969
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1952–1969",
+   "links": [
+    "tek-236"
+   ],
+   "split": true
+  },
+  {
+   "id": "62002000",
+   "name": "Toubou",
+   "iso3": "LBY",
+   "type": "Regionally based",
+   "period": [
+    1970,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-422"
+   ],
+   "split": true
+  },
+  {
+   "id": "62006000",
+   "name": "Tuareg",
+   "iso3": "LBY",
+   "type": "Regionally based",
+   "period": [
+    1970,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-416"
+   ],
+   "split": true
+  },
+  {
+   "id": "55302000",
+   "name": "Central (Chewa)",
+   "iso3": "MWI",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-438"
+   ],
+   "split": true
+  },
+  {
+   "id": "55303000",
+   "name": "Northerners (Tumbuka, Tonga, Ngonde)",
+   "iso3": "MWI",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-433"
+   ],
+   "split": true
+  },
+  {
+   "id": "55301000",
+   "name": "Southerners (Lomwe, Mang'anja, Nyanja, Yao)",
+   "iso3": "MWI",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-427",
+    "tek-438"
+   ],
+   "split": true
+  },
+  {
+   "id": "43203000",
+   "name": "Arabs/Moors",
+   "iso3": "MLI",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301",
+    "tek-402",
+    "tek-428"
+   ],
+   "split": true
+  },
+  {
+   "id": "43201000",
+   "name": "Blacks (Mande, Peul, Voltaic etc.)",
+   "iso3": "MLI",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-407",
+    "tek-410",
+    "tek-420"
+   ],
+   "split": true
+  },
+  {
+   "id": "43202000",
+   "name": "Tuareg",
+   "iso3": "MLI",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-416"
+   ],
+   "split": true
+  },
+  {
+   "id": "43503000",
+   "name": "Black Africans",
+   "iso3": "MRT",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-410",
+    "tek-415"
+   ],
+   "split": true
+  },
+  {
+   "id": "43502000",
+   "name": "Haratins (Black Moors)",
+   "iso3": "MRT",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-402"
+   ],
+   "split": true
+  },
+  {
+   "id": "43504000",
+   "name": "Sahrawis",
+   "iso3": "MRT",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    1979
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1976–1979",
+   "links": [
+    "tek-398"
+   ],
+   "split": true
+  },
+  {
+   "id": "43501000",
+   "name": "White Moors (Beydan)",
+   "iso3": "MRT",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301",
+    "tek-428"
+   ],
+   "split": true
+  },
+  {
+   "id": "59003000",
+   "name": "Creoles",
+   "iso3": "MUS",
+   "type": "Aggregate",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as aggregate, with no regional area",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "59004000",
+   "name": "Franco-Mauritians",
+   "iso3": "MUS",
+   "type": "Dispersed",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "59001100",
+   "name": "Hindi-speaking Hindus",
+   "iso3": "MUS",
+   "type": "Statewide",
+   "period": [
+    1988,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as statewide, with no regional area",
+   "links": [
+    "tek-355"
+   ],
+   "split": true
+  },
+  {
+   "id": "59001200",
+   "name": "Marathis",
+   "iso3": "MUS",
+   "type": "Dispersed",
+   "period": [
+    1988,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "59002000",
+   "name": "Muslims",
+   "iso3": "MUS",
+   "type": "Dispersed",
+   "period": [
+    1969,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "59001300",
+   "name": "Tamils and Telugus",
+   "iso3": "MUS",
+   "type": "Dispersed",
+   "period": [
+    1988,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [
+    "tek-350"
+   ],
+   "split": true
+  },
+  {
+   "id": "60002000",
+   "name": "Arabs",
+   "iso3": "MAR",
+   "type": "Regional & urban",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "60001000",
+   "name": "Berbers",
+   "iso3": "MAR",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-416"
+   ],
+   "split": true
+  },
+  {
+   "id": "60003000",
+   "name": "Sahrawis",
+   "iso3": "MAR",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-398"
+   ],
+   "split": true
+  },
+  {
+   "id": "54101000",
+   "name": "Makonde-Yao",
+   "iso3": "MOZ",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-427",
+    "tek-437"
+   ],
+   "split": true
+  },
+  {
+   "id": "54103000",
+   "name": "Shona-Ndau",
+   "iso3": "MOZ",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-419"
+   ],
+   "split": true
+  },
+  {
+   "id": "54104000",
+   "name": "Tsonga-Chopi",
+   "iso3": "MOZ",
+   "type": "Regionally based",
+   "period": [
+    1976,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-414"
+   ],
+   "split": true
+  },
+  {
+   "id": "56501000",
+   "name": "Baster",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56502000",
+   "name": "Basubia",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56503000",
+   "name": "Coloreds",
+   "iso3": "NAM",
+   "type": "Dispersed",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56504000",
+   "name": "Damara",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56505000",
+   "name": "Herero, Mbanderu",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-435"
+   ],
+   "split": true
+  },
+  {
+   "id": "56512000",
+   "name": "Himba",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56506000",
+   "name": "Kavango",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56507000",
+   "name": "Mafwe",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56508000",
+   "name": "Nama",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56509000",
+   "name": "Ovambo",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-413"
+   ],
+   "split": true
+  },
+  {
+   "id": "56510000",
+   "name": "San",
+   "iso3": "NAM",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-434"
+   ],
+   "split": true
+  },
+  {
+   "id": "56511000",
+   "name": "Whites",
+   "iso3": "NAM",
+   "type": "Regional & urban",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-280",
+    "tek-281"
+   ],
+   "split": true
+  },
+  {
+   "id": "43601000",
+   "name": "Djerma-Songhai",
+   "iso3": "NER",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43602000",
+   "name": "Hausa",
+   "iso3": "NER",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-418"
+   ],
+   "split": true
+  },
+  {
+   "id": "43603000",
+   "name": "Kanouri",
+   "iso3": "NER",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43605000",
+   "name": "Toubou",
+   "iso3": "NER",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-422"
+   ],
+   "split": true
+  },
+  {
+   "id": "43606000",
+   "name": "Tuareg",
+   "iso3": "NER",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-416"
+   ],
+   "split": true
+  },
+  {
+   "id": "47501000",
+   "name": "Hausa-Fulani and Muslim Middle Belt",
+   "iso3": "NGA",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-410",
+    "tek-418"
+   ],
+   "split": true
+  },
+  {
+   "id": "47502000",
+   "name": "Igbo",
+   "iso3": "NGA",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47503000",
+   "name": "Ijaw",
+   "iso3": "NGA",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47504000",
+   "name": "Ogoni",
+   "iso3": "NGA",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47505000",
+   "name": "Tiv",
+   "iso3": "NGA",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "47506000",
+   "name": "Yoruba",
+   "iso3": "NGA",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-406"
+   ],
+   "split": true
+  },
+  {
+   "id": "51701000",
+   "name": "Hutu",
+   "iso3": "RWA",
+   "type": "Statewide",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as statewide, with no regional area",
+   "links": [
+    "tek-444"
+   ],
+   "split": true
+  },
+  {
+   "id": "51702000",
+   "name": "Tutsi",
+   "iso3": "RWA",
+   "type": "Statewide",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as statewide, with no regional area",
+   "links": [
+    "tek-442"
+   ],
+   "split": true
+  },
+  {
+   "id": "62619000",
+   "name": "Anyuak",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-908"
+   ],
+   "split": true
+  },
+  {
+   "id": "62601000",
+   "name": "Azande",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-441"
+   ],
+   "split": true
+  },
+  {
+   "id": "62602000",
+   "name": "Bari",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1001"
+   ],
+   "split": true
+  },
+  {
+   "id": "62621000",
+   "name": "Didinga",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62604000",
+   "name": "Dinka",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1003"
+   ],
+   "split": true
+  },
+  {
+   "id": "62620000",
+   "name": "Mundari",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62617000",
+   "name": "Murle",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62608000",
+   "name": "Nuer",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1006"
+   ],
+   "split": true
+  },
+  {
+   "id": "62613000",
+   "name": "Shilluk",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-1008"
+   ],
+   "split": true
+  },
+  {
+   "id": "62618000",
+   "name": "Toposa",
+   "iso3": "SSD",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-907"
+   ],
+   "split": true
+  },
+  {
+   "id": "43305000",
+   "name": "Diola",
+   "iso3": "SEN",
+   "type": "Regionally based",
+   "period": [
+    1960,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-404"
+   ],
+   "split": true
+  },
+  {
+   "id": "43304000",
+   "name": "Mandingue (and other eastern groups)",
+   "iso3": "SEN",
+   "type": "Regionally based",
+   "period": [
+    1960,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-407"
+   ],
+   "split": true
+  },
+  {
+   "id": "43302000",
+   "name": "Pulaar (Peul, Toucouleur)",
+   "iso3": "SEN",
+   "type": "Regionally based",
+   "period": [
+    1960,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-410"
+   ],
+   "split": true
+  },
+  {
+   "id": "43303000",
+   "name": "Serer",
+   "iso3": "SEN",
+   "type": "Regionally based",
+   "period": [
+    1960,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "43301000",
+   "name": "Wolof",
+   "iso3": "SEN",
+   "type": "Regionally based",
+   "period": [
+    1960,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-415"
+   ],
+   "split": true
+  },
+  {
+   "id": "45102000",
+   "name": "Kono",
+   "iso3": "SLE",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45105030",
+   "name": "Limba",
+   "iso3": "SLE",
+   "type": "Regionally based",
+   "period": [
+    2008,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45104000",
+   "name": "Mende",
+   "iso3": "SLE",
+   "type": "Regionally based",
+   "period": [
+    1962,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "45105060",
+   "name": "Temne",
+   "iso3": "SLE",
+   "type": "Regionally based",
+   "period": [
+    2008,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "52001000",
+   "name": "Somali",
+   "iso3": "SOM",
+   "type": "Statewide",
+   "period": [
+    1991,
+    2004
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1991–2004",
+   "links": [
+    "tek-440"
+   ],
+   "split": true
+  },
+  {
+   "id": "56001000",
+   "name": "Afrikaners",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1990,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-281"
+   ],
+   "split": true
+  },
+  {
+   "id": "56002000",
+   "name": "Asians",
+   "iso3": "ZAF",
+   "type": "Urban",
+   "period": [
+    1946,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's area falls outside the map's outline of this country",
+   "links": [
+    "tek-350",
+    "tek-598"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005000",
+   "name": "Blacks",
+   "iso3": "ZAF",
+   "type": "Aggregate",
+   "period": [
+    1946,
+    1994
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1946–1994",
+   "links": [
+    "tek-414",
+    "tek-429",
+    "tek-430"
+   ],
+   "split": true
+  },
+  {
+   "id": "56003000",
+   "name": "Coloreds",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1946,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56004000",
+   "name": "English Speakers",
+   "iso3": "ZAF",
+   "type": "Regional & urban",
+   "period": [
+    1990,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-280"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005800",
+   "name": "Ndebele",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-431"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005310",
+   "name": "Pedi (North Sotho)",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-429"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005900",
+   "name": "San",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-434"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005320",
+   "name": "South Sotho",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-429"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005600",
+   "name": "Swazi",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56005500",
+   "name": "Tsonga",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-414"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005400",
+   "name": "Tswana",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-430"
+   ],
+   "split": true
+  },
+  {
+   "id": "56005700",
+   "name": "Venda",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56005200",
+   "name": "Xhosa",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "56005100",
+   "name": "Zulu",
+   "iso3": "ZAF",
+   "type": "Regionally based",
+   "period": [
+    1995,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62501000",
+   "name": "Azande",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2011
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 2011–2011",
+   "links": [
+    "tek-441"
+   ],
+   "split": true
+  },
+  {
+   "id": "62502000",
+   "name": "Bari",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2011
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 2011–2011",
+   "links": [
+    "tek-1001"
+   ],
+   "split": true
+  },
+  {
+   "id": "62503000",
+   "name": "Beja",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62504000",
+   "name": "Dinka",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2011
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 2011–2011",
+   "links": [
+    "tek-1003"
+   ],
+   "split": true
+  },
+  {
+   "id": "62505000",
+   "name": "Fur",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62514000",
+   "name": "Masalit",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62507000",
+   "name": "Nuba",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62508000",
+   "name": "Nuer",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2011
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 2011–2011",
+   "links": [
+    "tek-1006"
+   ],
+   "split": true
+  },
+  {
+   "id": "62509000",
+   "name": "Other Arab Groups",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "62510000",
+   "name": "Other Northern Groups",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62516000",
+   "name": "Rashaida",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "62512000",
+   "name": "Shaygiyya, Ja'aliyyin and Danagla (Arab)",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "62513000",
+   "name": "Shilluk",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2011,
+    2011
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 2011–2011",
+   "links": [
+    "tek-1008"
+   ],
+   "split": true
+  },
+  {
+   "id": "62515000",
+   "name": "Zaghawa",
+   "iso3": "SDN",
+   "type": "Regionally based",
+   "period": [
+    2012,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-425"
+   ],
+   "split": true
+  },
+  {
+   "id": "51004000",
+   "name": "Maasai",
+   "iso3": "TZA",
+   "type": "Regionally based",
+   "period": [
+    1992,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-436"
+   ],
+   "split": true
+  },
+  {
+   "id": "51001000",
+   "name": "Mainland Africans",
+   "iso3": "TZA",
+   "type": "Aggregate",
+   "period": [
+    1965,
+    2009
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1965–2009",
+   "links": [
+    "tek-427",
+    "tek-437",
+    "tek-909"
+   ],
+   "split": true
+  },
+  {
+   "id": "51001020",
+   "name": "Mainland Muslims",
+   "iso3": "TZA",
+   "type": "Regionally based",
+   "period": [
+    2010,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-427",
+    "tek-437"
+   ],
+   "split": true
+  },
+  {
+   "id": "51001010",
+   "name": "Others Mainland (Christians and traditional religions)",
+   "iso3": "TZA",
+   "type": "Regionally based",
+   "period": [
+    2010,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-909"
+   ],
+   "split": true
+  },
+  {
+   "id": "51002000",
+   "name": "Shirazi (Zanzibar Africans)",
+   "iso3": "TZA",
+   "type": "Regionally based",
+   "period": [
+    1965,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "51003000",
+   "name": "Zanzibar Arabs",
+   "iso3": "TZA",
+   "type": "Regionally based",
+   "period": [
+    1965,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "46101000",
+   "name": "Ewe (and related groups)",
+   "iso3": "TGO",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-405",
+    "tek-409",
+    "tek-421"
+   ],
+   "split": true
+  },
+  {
+   "id": "46102000",
+   "name": "Kabré (and related groups)",
+   "iso3": "TGO",
+   "type": "Regionally based",
+   "period": [
+    1961,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "61601000",
+   "name": "Arabs",
+   "iso3": "TUN",
+   "type": null,
+   "period": null,
+   "has_area": false,
+   "no_area_reason": "Listed in EPR-TEK; no GeoEPR area",
+   "links": [
+    "tek-301"
+   ],
+   "split": true
+  },
+  {
+   "id": "50001000",
+   "name": "Asians",
+   "iso3": "UGA",
+   "type": "Dispersed",
+   "period": [
+    1972,
+    1974
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1972–1974",
+   "links": [
+    "tek-355",
+    "tek-598"
+   ],
+   "split": true
+  },
+  {
+   "id": "50002000",
+   "name": "Baganda",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1963,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50011030",
+   "name": "Banyarwanda",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-442",
+    "tek-444"
+   ],
+   "split": true
+  },
+  {
+   "id": "50004000",
+   "name": "Basoga",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1963,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50007000",
+   "name": "Karamojong",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1972,
+    1986
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1972–1986",
+   "links": [
+    "tek-907"
+   ],
+   "split": true
+  },
+  {
+   "id": "50009120",
+   "name": "Langi/Acholi",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1987,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50011000",
+   "name": "South-Westeners (Ankole, Banyoro, Toro, Banyarwanda)",
+   "iso3": "UGA",
+   "type": "Aggregate",
+   "period": [
+    1963,
+    1990
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1963–1990",
+   "links": [
+    "tek-442",
+    "tek-444"
+   ],
+   "split": true
+  },
+  {
+   "id": "50011090",
+   "name": "South-Westerners (Ankole, Banyoro, Toro)",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1991,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "50009210",
+   "name": "Teso",
+   "iso3": "UGA",
+   "type": "Regionally based",
+   "period": [
+    1987,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "55101000",
+   "name": "Bemba speakers",
+   "iso3": "ZMB",
+   "type": "Regional & urban",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "55102000",
+   "name": "Kaonde (NW Province)",
+   "iso3": "ZMB",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "55103000",
+   "name": "Lozi (Barotse)",
+   "iso3": "ZMB",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "55104000",
+   "name": "Luanda (NW Province)",
+   "iso3": "ZMB",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-412"
+   ],
+   "split": true
+  },
+  {
+   "id": "55105000",
+   "name": "Luvale (NW Province)",
+   "iso3": "ZMB",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [],
+   "split": false
+  },
+  {
+   "id": "55106000",
+   "name": "Nyanja speakers (Easterners)",
+   "iso3": "ZMB",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-438"
+   ],
+   "split": true
+  },
+  {
+   "id": "55107000",
+   "name": "Tonga-Ila-Lenje (Southerners)",
+   "iso3": "ZMB",
+   "type": "Regionally based",
+   "period": [
+    1964,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-433"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201000",
+   "name": "Africans",
+   "iso3": "ZWE",
+   "type": "Aggregate",
+   "period": [
+    1966,
+    1979
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1966–1979",
+   "links": [
+    "tek-419",
+    "tek-431",
+    "tek-432"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201221",
+   "name": "Manyika (Shona sub-group)",
+   "iso3": "ZWE",
+   "type": "Regionally based",
+   "period": [
+    1988,
+    1991
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1988–1991",
+   "links": [
+    "tek-419"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201210",
+   "name": "Ndau (Shona sub-group)",
+   "iso3": "ZWE",
+   "type": "Regionally based",
+   "period": [
+    1982,
+    1991
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1982–1991",
+   "links": [
+    "tek-419"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201100",
+   "name": "Ndebele-Kalanga-(Tonga)",
+   "iso3": "ZWE",
+   "type": "Regionally based",
+   "period": [
+    1980,
+    2021
+   ],
+   "has_area": true,
+   "no_area_reason": null,
+   "links": [
+    "tek-431",
+    "tek-432",
+    "tek-433"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201200",
+   "name": "Shona",
+   "iso3": "ZWE",
+   "type": "Aggregate",
+   "period": [
+    1992,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as aggregate, with no regional area",
+   "links": [
+    "tek-419"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201222",
+   "name": "Shona (minus Manyika & Ndau)",
+   "iso3": "ZWE",
+   "type": "Regionally based",
+   "period": [
+    1988,
+    1991
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1988–1991",
+   "links": [
+    "tek-419"
+   ],
+   "split": true
+  },
+  {
+   "id": "55201220",
+   "name": "Shona (minus Ndau)",
+   "iso3": "ZWE",
+   "type": "Aggregate",
+   "period": [
+    1982,
+    1987
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR's latest entry for this group covers 1982–1987",
+   "links": [
+    "tek-419"
+   ],
+   "split": true
+  },
+  {
+   "id": "55202000",
+   "name": "White Zimbabweans",
+   "iso3": "ZWE",
+   "type": "Dispersed",
+   "period": [
+    1966,
+    2021
+   ],
+   "has_area": false,
+   "no_area_reason": "GeoEPR codes this group as dispersed, with no regional area",
+   "links": [
+    "tek-280",
+    "tek-281"
+   ],
+   "split": true
+  }
+ ],
+ "links": [
+  {
+   "id": "tek-236",
+   "tekid": 236,
+   "members": [
+    "65103000",
+    "62004000"
+   ],
+   "outside_africa": [
+    {
+     "state": "Poland",
+     "group": "European and American Jews"
+    },
+    {
+     "state": "Russia (Soviet Union)",
+     "group": "Jews"
+    },
+    {
+     "state": "Iran (Persia)",
+     "group": "Jews"
+    },
+    {
+     "state": "Israel",
+     "group": "Ashkenazim (Jewish)"
+    },
+    {
+     "state": "Israel",
+     "group": "Mizrahim (Jewish)"
+    },
+    {
+     "state": "Israel",
+     "group": "Russians (Jewish)"
+    },
+    {
+     "state": "Yemen (Arab Republic of Yemen)",
+     "group": "Jewish"
+    }
+   ],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-280",
+   "tekid": 280,
+   "members": [
+    "57105000",
+    "56511000",
+    "56004000",
+    "55202000"
+   ],
+   "outside_africa": [
+    {
+     "state": "United Kingdom",
+     "group": "English"
+    },
+    {
+     "state": "Australia",
+     "group": "Whites"
+    },
+    {
+     "state": "New Zealand",
+     "group": "New Zealanders"
+    }
+   ],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-281",
+   "tekid": 281,
+   "members": [
+    "57105000",
+    "56511000",
+    "56001000",
+    "55202000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-301",
+   "tekid": 301,
+   "members": [
+    "61501000",
+    "48301000",
+    "65101000",
+    "62001000",
+    "43203000",
+    "43501000",
+    "60002000",
+    "62509000",
+    "62512000",
+    "51003000",
+    "61601000"
+   ],
+   "outside_africa": [
+    {
+     "state": "United States of America",
+     "group": "Arab Americans"
+    },
+    {
+     "state": "Iran (Persia)",
+     "group": "Arabs"
+    },
+    {
+     "state": "Iraq",
+     "group": "Sunni Arabs"
+    },
+    {
+     "state": "Syria",
+     "group": "Sunni Arabs"
+    },
+    {
+     "state": "Lebanon",
+     "group": "Sunnis (Arab)"
+    },
+    {
+     "state": "Jordan",
+     "group": "Jordanian Arabs"
+    },
+    {
+     "state": "Israel",
+     "group": "Palestinians (Arab)"
+    },
+    {
+     "state": "Israel",
+     "group": "Israeli Arabs"
+    },
+    {
+     "state": "Israel",
+     "group": "Palestinian Arabs"
+    },
+    {
+     "state": "Saudi Arabia",
+     "group": "Sunni Shafii/Sofi (Hijazi) (Arab)"
+    },
+    {
+     "state": "Saudi Arabia",
+     "group": "Sunni Wahhabi (Najdi) (Arab)"
+    },
+    {
+     "state": "Yemen (Arab Republic of Yemen)",
+     "group": "Southerners"
+    },
+    {
+     "state": "Yemen (Arab Republic of Yemen)",
+     "group": "Sunni Shafi'i (Arab)"
+    },
+    {
+     "state": "Yemen (Arab Republic of Yemen)",
+     "group": "Northern Shafi'i"
+    },
+    {
+     "state": "Yemen (Arab Republic of Yemen)",
+     "group": "Southern Shafi'i"
+    },
+    {
+     "state": "Yemen, People's Republic of",
+     "group": "Southern Yemenis"
+    },
+    {
+     "state": "Kuwait",
+     "group": "Kuwaiti Sunni (Arab)"
+    },
+    {
+     "state": "Bahrain",
+     "group": "Sunni Arabs"
+    },
+    {
+     "state": "Qatar",
+     "group": "Qatari Arabs"
+    },
+    {
+     "state": "United Arab Emirates",
+     "group": "Emirati Arabs"
+    },
+    {
+     "state": "Oman",
+     "group": "Ibadhi Muslims (Arab)"
+    }
+   ],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-350",
+   "tekid": 350,
+   "members": [
+    "59001300",
+    "56002000"
+   ],
+   "outside_africa": [
+    {
+     "state": "India",
+     "group": "Tamil (non-SC/ST/OBCs)"
+    },
+    {
+     "state": "Sri Lanka (Ceylon)",
+     "group": "Indian Tamils"
+    },
+    {
+     "state": "Sri Lanka (Ceylon)",
+     "group": "Sri Lankan Tamils"
+    },
+    {
+     "state": "Malaysia",
+     "group": "East Indians"
+    }
+   ],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-355",
+   "tekid": 355,
+   "members": [
+    "59001100",
+    "50001000"
+   ],
+   "outside_africa": [
+    {
+     "state": "India",
+     "group": "Hindi (Non SC/ST OBCs)"
+    },
+    {
+     "state": "Pakistan",
+     "group": "Hindus"
+    },
+    {
+     "state": "Bangladesh",
+     "group": "Bengali Hindus"
+    },
+    {
+     "state": "Nepal",
+     "group": "Caste Hill Hindu Elite"
+    },
+    {
+     "state": "Singapore",
+     "group": "Indians"
+    },
+    {
+     "state": "Fiji",
+     "group": "Indians"
+    }
+   ],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-398",
+   "tekid": 398,
+   "members": [
+    "43504000",
+    "60003000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-401",
+   "tekid": 401,
+   "members": [
+    "54001000",
+    "48405010",
+    "48405000",
+    "49003000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-402",
+   "tekid": 402,
+   "members": [
+    "43203000",
+    "43502000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-404",
+   "tekid": 404,
+   "members": [
+    "42004000",
+    "43305000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-405",
+   "tekid": 405,
+   "members": [
+    "45202000",
+    "46101000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-406",
+   "tekid": 406,
+   "members": [
+    "43402000",
+    "47506000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-407",
+   "tekid": 407,
+   "members": [
+    "43703000",
+    "42001000",
+    "43801000",
+    "45003000",
+    "45003070",
+    "43201000",
+    "43304000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-409",
+   "tekid": 409,
+   "members": [
+    "43401000",
+    "46101000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-410",
+   "tekid": 410,
+   "members": [
+    "47104000",
+    "48205080",
+    "48205095",
+    "42002000",
+    "43802000",
+    "43201000",
+    "43503000",
+    "47501000",
+    "43302000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-411",
+   "tekid": 411,
+   "members": [
+    "48205095",
+    "48205000",
+    "48205070",
+    "48304000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-412",
+   "tekid": 412,
+   "members": [
+    "54003000",
+    "49011000",
+    "55104000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-413",
+   "tekid": 413,
+   "members": [
+    "54005000",
+    "56509000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-414",
+   "tekid": 414,
+   "members": [
+    "54104000",
+    "56005000",
+    "56005500"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-415",
+   "tekid": 415,
+   "members": [
+    "42003000",
+    "43503000",
+    "43301000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-416",
+   "tekid": 416,
+   "members": [
+    "61502000",
+    "62005000",
+    "62006000",
+    "43202000",
+    "60001000",
+    "43606000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-417",
+   "tekid": 417,
+   "members": [
+    "43702000",
+    "45003000",
+    "45003050",
+    "45003060"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-418",
+   "tekid": 418,
+   "members": [
+    "43602000",
+    "47501000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-419",
+   "tekid": 419,
+   "members": [
+    "54103000",
+    "55201000",
+    "55201221",
+    "55201210",
+    "55201200",
+    "55201222",
+    "55201220"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-420",
+   "tekid": 420,
+   "members": [
+    "43901000",
+    "43703000",
+    "43201000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-421",
+   "tekid": 421,
+   "members": [
+    "43404000",
+    "46101000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-422",
+   "tekid": 422,
+   "members": [
+    "48306000",
+    "62002000",
+    "43605000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-423",
+   "tekid": 423,
+   "members": [
+    "43705000",
+    "45003020",
+    "45003000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-424",
+   "tekid": 424,
+   "members": [
+    "48402000",
+    "48104000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-425",
+   "tekid": 425,
+   "members": [
+    "48302000",
+    "48302200",
+    "62515000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-427",
+   "tekid": 427,
+   "members": [
+    "55301000",
+    "54101000",
+    "51001000",
+    "51001020"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-428",
+   "tekid": 428,
+   "members": [
+    "43203000",
+    "43501000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-429",
+   "tekid": 429,
+   "members": [
+    "57001000",
+    "56005000",
+    "56005310",
+    "56005320"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-430",
+   "tekid": 430,
+   "members": [
+    "57101000",
+    "56005000",
+    "56005400"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-431",
+   "tekid": 431,
+   "members": [
+    "56005800",
+    "55201000",
+    "55201100"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-432",
+   "tekid": 432,
+   "members": [
+    "57102000",
+    "55201000",
+    "55201100"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-433",
+   "tekid": 433,
+   "members": [
+    "55303000",
+    "55107000",
+    "55201100"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-434",
+   "tekid": 434,
+   "members": [
+    "57111000",
+    "56510000",
+    "56005900"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-435",
+   "tekid": 435,
+   "members": [
+    "57104000",
+    "56505000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-436",
+   "tekid": 436,
+   "members": [
+    "50101000",
+    "51004000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-437",
+   "tekid": 437,
+   "members": [
+    "54101000",
+    "51001000",
+    "51001020"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-438",
+   "tekid": 438,
+   "members": [
+    "55302000",
+    "55301000",
+    "55106000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-439",
+   "tekid": 439,
+   "members": [
+    "53007000",
+    "50101000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-440",
+   "tekid": 440,
+   "members": [
+    "52201000",
+    "53008000",
+    "50108000",
+    "52001000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-441",
+   "tekid": 441,
+   "members": [
+    "62601000",
+    "62501000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-442",
+   "tekid": 442,
+   "members": [
+    "51602000",
+    "49013000",
+    "51702000",
+    "50011030",
+    "50011000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-443",
+   "tekid": 443,
+   "members": [
+    "48206040",
+    "48206000",
+    "49006000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-444",
+   "tekid": 444,
+   "members": [
+    "51601000",
+    "51701000",
+    "50011030",
+    "50011000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-445",
+   "tekid": 445,
+   "members": [
+    "52202000",
+    "53103000",
+    "53001000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-598",
+   "tekid": 598,
+   "members": [
+    "56002000",
+    "50001000"
+   ],
+   "outside_africa": [
+    {
+     "state": "India",
+     "group": "Gujarati (non-SC/ST)"
+    }
+   ],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-907",
+   "tekid": 907,
+   "members": [
+    "62618000",
+    "50007000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-908",
+   "tekid": 908,
+   "members": [
+    "53012000",
+    "62619000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-909",
+   "tekid": 909,
+   "members": [
+    "50106000",
+    "51001000",
+    "51001010"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-1001",
+   "tekid": 1001,
+   "members": [
+    "62602000",
+    "62502000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-1003",
+   "tekid": 1003,
+   "members": [
+    "62604000",
+    "62504000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-1006",
+   "tekid": 1006,
+   "members": [
+    "62608000",
+    "62508000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-1007",
+   "tekid": 1007,
+   "members": [
+    "43704000",
+    "45207000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-1008",
+   "tekid": 1008,
+   "members": [
+    "62613000",
+    "62513000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  },
+  {
+   "id": "tek-1010",
+   "tekid": 1010,
+   "members": [
+    "41101000",
+    "48103000"
+   ],
+   "outside_africa": [],
+   "note": "[placeholder]",
+   "sources": []
+  }
+ ]
+}

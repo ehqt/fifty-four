@@ -11,6 +11,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { TopBar } from "./components/Chrome";
 import { MapPage } from "./pages/MapPage";
+import { PeoplePage, PeoplesIndexPage } from "./pages/Peoples";
 import { AboutPage, CountryPage, DisputesPage, NotFoundPage } from "./pages/Reading";
 import { useRoute } from "./router";
 
@@ -23,6 +24,8 @@ function App() {
       {route.page === "about" && <AboutPage />}
       {route.page === "disputes" && <DisputesPage />}
       {route.page === "country" && <CountryPage iso3={route.iso3} />}
+      {route.page === "peoples" && <PeoplesIndexPage />}
+      {route.page === "people" && <PeoplePage id={route.id} />}
       {route.page === "not-found" && <NotFoundPage />}
     </div>
   );

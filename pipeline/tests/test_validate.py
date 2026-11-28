@@ -58,5 +58,17 @@ class RegistryTests(unittest.TestCase):
         self.assertEqual(len(errs), 2)
 
 
+class PeoplesNoteTests(unittest.TestCase):
+    """Rules for the peoples layer's border notes."""
+
+    def test_peoples_notes_are_claims(self):
+        self.assertEqual(validate.CLAIM_FILES["peoples.json"], ("links", ("note",)))
+
+    def test_peoples_link_with_unsourced_note_fails(self):
+        link = {"id": "tek-405", "note": "Some unsourced text.", "sources": []}
+        errs = validate.check_claims("peoples.json", [link], ("note",), SOURCES)
+        self.assertEqual(len(errs), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

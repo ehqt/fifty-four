@@ -7,7 +7,7 @@ import { SNAPSHOT_YEAR } from "../state/url";
 type Source = (typeof registry.sources)[number];
 const SOURCES: Record<string, Source> = Object.fromEntries(registry.sources.map((s) => [s.id, s]));
 
-function Reading({ children }: { children: ReactNode }) {
+export function Reading({ children }: { children: ReactNode }) {
   return (
     <main className="reading">
       <div className="reading-inner">{children}</div>
@@ -58,6 +58,18 @@ export function AboutPage() {
 
       <h2>Methods</h2>
       <p>[placeholder]</p>
+
+      <h3>Peoples vs borders</h3>
+      <p>
+        Group areas come from GeoEPR 2021 and cross-border links from EPR-TEK 2021, both from ETH Zurich's Ethnic
+        Power Relations project. For each country we take each group's latest period; the data runs to 2021, so this
+        lens is as of 2021, not {SNAPSHOT_YEAR}. Areas are simplified and trimmed to the Natural Earth borders drawn
+        on the map. A group is marked as linked across a border when EPR-TEK joins it to a group in another of the
+        54 countries. Groups that GeoEPR codes as statewide, dispersed or otherwise without a regional area are listed
+        but not drawn. These datasets cover politically relevant ethnic groups, not every people, and names are kept
+        as the source spells them. Derived files are published under CC BY-NC-SA 4.0.{" "}
+        <a href={href("/people")} onClick={onLinkClick("/people")}>All linked groups</a>.
+      </p>
 
       <h2>Corrections and takedowns</h2>
       <p>[placeholder]</p>
