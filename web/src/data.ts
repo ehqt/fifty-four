@@ -144,3 +144,43 @@ export function linkTitle(p: PeoplesData, link: KinLink): string {
   const names = [...new Set(link.members.map((m) => p.groups.get(m)?.name ?? m))];
   return names.length <= 3 ? names.join(" / ") : `${names.slice(0, 3).join(" / ")} and ${names.length - 3} more`;
 }
+
+// Events (content lane). The published file holds approved events only; a local
+// preview build (npm run events:preview) also holds drafts, flagged by `preview`.
+
+export type Citation = { id: string; title: string; publisher: string; url: string; revision?: number; revision_date?: string; accessed: string };
+
+export type MapEvent = {
+  id: string;
+  date: string;
+  year: number;
+  type: "independence" | "coup" | "war" | "peace" | "election" | "other";
+  countries: string[];
+  title: string;
+  sentences: { text: string; sources: string[] }[];
+  sources: string[];
+  citations: Citation[];
+  status: "draft" | "verified" | "approved";
+};
+
+export type EventsData = { preview: boolean; events: MapEvent[] };
+
+let eventsCache: Promise<EventsData> | null = null;
+
+export function loadEvents(): Promise<EventsData> {
+  eventsCache ??= fetch(url("events.json"))
+    .then((r) => (r.ok ? (r.json() as Promise<EventsData>) : { preview: false, events: [] }))
+    .catch(() => ({ preview: false, events: [] }));
+  return eventsCache;
+}
+
+/** "24 February 1966", "1991", "August 1982" depending on the date's precision. */
+export function formatEventDate(date: string): string {
+  const parts = date.split("-");
+  if (parts.length === 3) return formatDate(date);
+  if (parts.length === 2) {
+    const [y, m] = parts.map(Number);
+    return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+  }
+  return date;
+}

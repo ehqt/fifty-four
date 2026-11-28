@@ -16,9 +16,10 @@ export type Selection =
   | { kind: "dispute"; id: string }
   | { kind: "group"; id: string } // a GeoEPR group in one country (gwgroupid)
   | { kind: "people"; id: string } // an EPR-TEK cross-border link, e.g. tek-405
+  | { kind: "event"; id: string } // content/events/<id>.md
   | null;
 
-const SEL_KINDS = ["country", "dispute", "group", "people"] as const;
+const SEL_KINDS = ["country", "dispute", "group", "people", "event"] as const;
 const isSelKind = (k: string): k is (typeof SEL_KINDS)[number] => (SEL_KINDS as readonly string[]).includes(k);
 
 export type MapState = { lens: Lens; year: number; sel: Selection };

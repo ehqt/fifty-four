@@ -11,6 +11,8 @@ Rules:
 3. Claims: every claim field (dispute claimants/notes, peoples border
    notes; events and snapshot figures later) is either a [placeholder] or cites at least one
    source id that exists in the registry.
+4. Events: events.json holds approved events only (never a preview build),
+   and every sentence cites a registry source or a content/citations.json id.
 """
 
 import json
@@ -20,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "pipeline" / "sources.json"
 DATA = ROOT / "web" / "public" / "data"
+CITATIONS = ROOT / "content" / "citations.json"
 
 REDISTRIBUTE = {"yes", "no", "pending"}
 PLACEHOLDER = "[placeholder"
@@ -55,7 +58,7 @@ def check_registry(registry: dict) -> list:
 def check_published(manifest: dict, files: list, sources: dict) -> list:
     errors = []
     for name in files:
-        if name != "manifest.json" and name not in manifest and name not in CLAIM_FILES:
+        if name not in ("manifest.json", "events.json") and name not in manifest and name not in CLAIM_FILES:
             errors.append(f"data/{name}: not listed in manifest.json")
     for name, entry in manifest.items():
         if name not in files:
@@ -87,6 +90,28 @@ def check_claims(label: str, records: list, fields: tuple, sources: dict) -> lis
     return errors
 
 
+def check_events(doc: dict, known: set) -> list:
+    """Published events: approved only, never a preview build, every sentence cited."""
+    errors = []
+    if doc.get("preview"):
+        errors.append("events.json is a preview build (drafts included): run npm run events")
+    for e in doc.get("events", []):
+        eid = e.get("id", "?")
+        if e.get("status") != "approved":
+            errors.append(f"events.json/{eid}: status {e.get('status')!r}, only approved events may be published")
+        if not str(e.get("title", "")).strip():
+            errors.append(f"events.json/{eid}: title is empty")
+        if not e.get("sentences"):
+            errors.append(f"events.json/{eid}: no sentences")
+        for sent in e.get("sentences", []):
+            if not sent.get("sources"):
+                errors.append(f"events.json/{eid}: sentence has no source id: {sent.get('text', '')[:60]!r}")
+            for sid in sent.get("sources", []):
+                if sid not in known:
+                    errors.append(f"events.json/{eid}: unknown source id {sid}")
+    return errors
+
+
 def main() -> int:
     registry = json.loads(REGISTRY.read_text())
     sources = {s["id"]: s for s in registry.get("sources", []) if s.get("id")}
@@ -98,6 +123,10 @@ def main() -> int:
     else:
         files = sorted(p.name for p in DATA.iterdir() if p.is_file())
         errors += check_published(json.loads(manifest_path.read_text()), files, sources)
+        events_path = DATA / "events.json"
+        if events_path.exists():
+            cited = {c["id"] for c in json.loads(CITATIONS.read_text())["citations"]} if CITATIONS.exists() else set()
+            errors += check_events(json.loads(events_path.read_text()), set(sources) | cited)
         for name, (key, fields) in CLAIM_FILES.items():
             path = DATA / name
             if path.exists():

@@ -3,7 +3,7 @@ import type { ExpressionSpecification, FeatureIdentifier, MapGeoJSONFeature, Sty
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MultiPolygon, Polygon } from "geojson";
 import { useEffect, useRef, useState } from "react";
-import { isIndependent, kinOf, type MapData, type PeoplesData } from "../data";
+import { isIndependent, kinOf, type MapData, type MapEvent, type PeoplesData } from "../data";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
 maplibregl.setWorkerUrl(new URL(`${import.meta.env.BASE_URL}vendor/maplibre-gl-worker.mjs`, window.location.href).href);
@@ -70,11 +70,13 @@ type Props = {
   peoples: PeoplesData | null;
   lens: Lens;
   year: number;
+  /** Events to pin on the map (already filtered to the slider year). */
+  events: MapEvent[];
   selection: Selection;
   onSelect: (sel: Selection) => void;
 };
 
-export function MapView({ data, peoples, lens, year, selection, onSelect }: Props) {
+export function MapView({ data, peoples, lens, year, events, selection, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const labelsRef = useRef<Map<string, HTMLDivElement>>(new Map());
@@ -232,6 +234,39 @@ export function MapView({ data, peoples, lens, year, selection, onSelect }: Prop
       labelsRef.current.get(iso3)?.classList.toggle("is-not-yet", notYet);
     }
   }, [data, lens, year, ready]);
+
+  // Event markers: one per event, at the first country's label point, stacked if several.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const perCountry = new Map<string, number>();
+    const markers = events.map((ev) => {
+      const iso3 = ev.countries[0];
+      const c = data.countries.features.find((f) => f.properties.iso3 === iso3)?.properties;
+      const n = perCountry.get(iso3) ?? 0;
+      perCountry.set(iso3, n + 1);
+      const el = document.createElement("button");
+      el.className = `event-marker type-${ev.type}`;
+      el.type = "button";
+      el.textContent = ev.title;
+      el.setAttribute("aria-label", `Event: ${ev.title}`);
+      el.dataset.id = ev.id;
+      el.addEventListener("click", (e) => {
+        e.stopPropagation();
+        onSelectRef.current({ kind: "event", id: ev.id });
+      });
+      return new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, -14 - n * 30] })
+        .setLngLat([c?.label_x ?? 0, c?.label_y ?? 0])
+        .addTo(map);
+    });
+    return () => markers.forEach((m) => m.remove());
+  }, [events, ready, data]);
+
+  useEffect(() => {
+    document.querySelectorAll<HTMLElement>(".event-marker").forEach((el) =>
+      el.classList.toggle("is-selected", selection?.kind === "event" && el.dataset.id === selection.id),
+    );
+  }, [selection, events]);
 
   // Reflect the selection (from clicks or the URL) on the map.
   useEffect(() => {

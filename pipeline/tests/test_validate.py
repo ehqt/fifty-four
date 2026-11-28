@@ -70,5 +70,31 @@ class PeoplesNoteTests(unittest.TestCase):
         self.assertEqual(len(errs), 1)
 
 
+
+class EventTests(unittest.TestCase):
+    def event(self, **kw):
+        e = {"id": "gha-1966-x", "status": "approved", "title": "T",
+             "sentences": [{"text": "S.", "sources": ["ne"]}]}
+        e.update(kw)
+        return e
+
+    def test_approved_cited_event_passes(self):
+        self.assertEqual(validate.check_events({"events": [self.event()]}, set(SOURCES)), [])
+
+    def test_draft_event_fails(self):
+        self.assertEqual(len(validate.check_events({"events": [self.event(status="draft")]}, set(SOURCES))), 1)
+
+    def test_preview_build_fails(self):
+        self.assertEqual(len(validate.check_events({"preview": True, "events": []}, set(SOURCES))), 1)
+
+    def test_uncited_sentence_fails(self):
+        e = self.event(sentences=[{"text": "S.", "sources": []}])
+        self.assertEqual(len(validate.check_events({"events": [e]}, set(SOURCES))), 1)
+
+    def test_unknown_citation_fails(self):
+        e = self.event(sentences=[{"text": "S.", "sources": ["nope"]}])
+        self.assertEqual(len(validate.check_events({"events": [e]}, set(SOURCES))), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

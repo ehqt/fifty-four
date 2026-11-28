@@ -1,21 +1,29 @@
-import type { KinLink, MapData, PeoplesData } from "../data";
-import { formatDate, isPlaceholder, linkTitle } from "../data";
+import type { EventsData, KinLink, MapData, MapEvent, PeoplesData } from "../data";
+import { formatDate, formatEventDate, isPlaceholder, linkTitle } from "../data";
 import { href, onLinkClick } from "../router";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
 type Props = {
   data: MapData;
   peoples: PeoplesData | null;
+  events: EventsData | null;
   lens: Lens;
   selection: Selection;
   onSelect: (sel: Selection) => void;
   onClose: () => void;
 };
 
-export function SidePanel({ data, peoples, lens, selection, onSelect, onClose }: Props) {
+export function SidePanel({ data, peoples, events, lens, selection, onSelect, onClose }: Props) {
   if (!selection) return null;
   const countryName = (iso3: string) =>
     data.countries.features.find((f) => f.properties.iso3 === iso3)?.properties.name ?? iso3;
+
+  if (selection.kind === "event") {
+    if (!events) return <aside className="panel" aria-busy="true"><p className="empty">Loading…</p></aside>;
+    const ev = events.events.find((e) => e.id === selection.id);
+    if (!ev) return <Missing onClose={onClose} />;
+    return <EventPanel ev={ev} countryName={countryName} onSelect={onSelect} onClose={onClose} />;
+  }
 
   if (selection.kind === "group" || selection.kind === "people") {
     if (!peoples) return <aside className="panel" aria-busy="true"><p className="empty">Loading…</p></aside>;
@@ -205,6 +213,77 @@ function LinkBlock({
         <span>People page</span><span aria-hidden="true">→</span>
       </a>
     </section>
+  );
+}
+
+const EVENT_TYPE: Record<MapEvent["type"], string> = {
+  independence: "Independence",
+  coup: "Coup",
+  war: "Conflict",
+  peace: "Peace deal",
+  election: "Vote",
+  other: "Event",
+};
+
+function EventPanel({
+  ev, countryName, onSelect, onClose,
+}: {
+  ev: MapEvent;
+  countryName: (iso3: string) => string;
+  onSelect: (sel: Selection) => void;
+  onClose: () => void;
+}) {
+  const number = (id: string) => ev.sources.indexOf(id) + 1;
+  const dataset = ev.sources.filter((id) => !ev.citations.some((c) => c.id === id));
+  return (
+    <aside className="panel" aria-label={`Event: ${ev.title}`}>
+      <div className="panel-head">
+        <div>
+          <div className="kicker peoples">{EVENT_TYPE[ev.type]} · {formatEventDate(ev.date)}</div>
+          <h2>{ev.title}</h2>
+          {ev.status !== "approved" && (
+            <p style={{ marginTop: 10 }}><span className="draft-badge">{ev.status}: not yet reviewed</span></p>
+          )}
+        </div>
+        <CloseButton onClose={onClose} />
+      </div>
+      <ul className="sentences">
+        {ev.sentences.map((s, i) => (
+          <li key={i}>
+            {s.text}
+            <sup>{s.sources.map((id) => <a key={id} href={`#cite-${ev.id}-${number(id)}`}>[{number(id)}]</a>)}</sup>
+          </li>
+        ))}
+      </ul>
+      <div>
+        <div className="section-label">SOURCES</div>
+        <ol className="citations">
+          {ev.sources.map((id) => {
+            const c = ev.citations.find((x) => x.id === id);
+            return (
+              <li key={id} id={`cite-${ev.id}-${number(id)}`}>
+                {c ? (
+                  <><a href={c.url} target="_blank" rel="noreferrer">{c.title}</a> ({c.publisher}{c.revision_date ? `, revision of ${formatDate(c.revision_date)}` : ""})</>
+                ) : dataset.includes(id) && id === "cia-factbook-2026" ? (
+                  "CIA World Factbook, final edition (January 2026)"
+                ) : (
+                  id
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+      <ul className="member-list">
+        {ev.countries.map((iso3) => (
+          <li key={iso3}>
+            <button onClick={() => onSelect({ kind: "country", id: iso3 })}>
+              <span>{countryName(iso3)}</span><span className="country-name">country →</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </aside>
   );
 }
 

@@ -1,0 +1,482 @@
+{
+ "preview": false,
+ "events": [
+  {
+   "id": "ken-1952-emergency",
+   "date": "1952-10-20",
+   "year": 1952,
+   "type": "war",
+   "countries": [
+    "KEN"
+   ],
+   "title": "Colonial state of emergency declared in Kenya",
+   "sentences": [
+    {
+     "text": "On 20 October 1952, Governor Evelyn Baring declared a state of emergency in the British Colony of Kenya.",
+     "sources": [
+      "wp-mau-mau-rebellion"
+     ]
+    },
+    {
+     "text": "The Mau Mau rebellion, an armed conflict between the Kenya Land and Freedom Army (the Mau Mau) and the British colonial authorities, lasted from 1952 to 1960.",
+     "sources": [
+      "wp-mau-mau-rebellion"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-mau-mau-rebellion"
+   ],
+   "citations": [
+    {
+     "id": "wp-mau-mau-rebellion",
+     "title": "Mau Mau rebellion",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Mau_Mau_rebellion&oldid=1386672316",
+     "revision": 1386672316,
+     "revision_date": "2026-11-19",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "gha-1957-independence",
+   "date": "1957-03-06",
+   "year": 1957,
+   "type": "independence",
+   "countries": [
+    "GHA"
+   ],
+   "title": "Ghana becomes independent",
+   "sentences": [
+    {
+     "text": "Ghana became independent from the UK on 6 March 1957.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "A UK act of parliament gave the Gold Coast fully responsible government within the Commonwealth under the name of Ghana.",
+     "sources": [
+      "wp-ghana-independence-act-1957"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-ghana-independence-act-1957"
+   ],
+   "citations": [
+    {
+     "id": "wp-ghana-independence-act-1957",
+     "title": "Ghana Independence Act 1957",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ghana_Independence_Act_1957&oldid=1383284553",
+     "revision": 1383284553,
+     "revision_date": "2026-11-01",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ken-1963-independence",
+   "date": "1963-12-12",
+   "year": 1963,
+   "type": "independence",
+   "countries": [
+    "KEN"
+   ],
+   "title": "Kenya becomes independent",
+   "sentences": [
+    {
+     "text": "Kenya became independent from the UK on 12 December 1963.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "It was declared a republic a year later, on 12 December 1964, with Jomo Kenyatta as head of state.",
+     "sources": [
+      "wp-history-of-kenya"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-history-of-kenya"
+   ],
+   "citations": [
+    {
+     "id": "wp-history-of-kenya",
+     "title": "History of Kenya",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=History_of_Kenya&oldid=1386035666",
+     "revision": 1386035666,
+     "revision_date": "2026-11-16",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "gha-1966-coup",
+   "date": "1966-02-24",
+   "year": 1966,
+   "type": "coup",
+   "countries": [
+    "GHA"
+   ],
+   "title": "Military coup removes President Kwame Nkrumah",
+   "sentences": [
+    {
+     "text": "The military overthrew President Kwame Nkrumah on 24 February 1966, while he was visiting China.",
+     "sources": [
+      "wp-1966-ghanaian-coup"
+     ]
+    },
+    {
+     "text": "An eight-member National Liberation Council of four army and four police officers took power.",
+     "sources": [
+      "wp-1966-ghanaian-coup"
+     ]
+    },
+    {
+     "text": "The council dissolved Nkrumah's Convention People's Party and parliament, and suspended the constitution.",
+     "sources": [
+      "wp-1966-ghanaian-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1966-ghanaian-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1966-ghanaian-coup",
+     "title": "1966 Ghanaian coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1966_Ghanaian_coup_d%27%C3%A9tat&oldid=1370101290",
+     "revision": 1370101290,
+     "revision_date": "2026-08-19",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "gha-1981-coup",
+   "date": "1981-12-31",
+   "year": 1981,
+   "type": "coup",
+   "countries": [
+    "GHA"
+   ],
+   "title": "Jerry Rawlings takes power in a coup",
+   "sentences": [
+    {
+     "text": "On 31 December 1981, Air Force Flight Lieutenant Jerry Rawlings led a coup that overthrew President Hilla Limann.",
+     "sources": [
+      "wp-1981-ghanaian-coup"
+     ]
+    },
+    {
+     "text": "The coup set up the Provisional National Defence Council, with Rawlings as the country's leader.",
+     "sources": [
+      "wp-1981-ghanaian-coup"
+     ]
+    },
+    {
+     "text": "It was the second coup Rawlings had led, after one in 1979.",
+     "sources": [
+      "wp-1981-ghanaian-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1981-ghanaian-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1981-ghanaian-coup",
+     "title": "1981 Ghanaian coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1981_Ghanaian_coup_d%27%C3%A9tat&oldid=1370101776",
+     "revision": 1370101776,
+     "revision_date": "2026-08-19",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ken-1982-coup-attempt",
+   "date": "1982-08-01",
+   "year": 1982,
+   "type": "coup",
+   "countries": [
+    "KEN"
+   ],
+   "title": "Failed coup attempt against President Moi",
+   "sentences": [
+    {
+     "text": "On 1 August 1982, a group of Kenyan military officers tried and failed to overthrow President Daniel arap Moi's government.",
+     "sources": [
+      "wp-1982-kenyan-coup-attempt"
+     ]
+    },
+    {
+     "text": "The rebels seized several air bases and the headquarters of state radio before government forces retook them.",
+     "sources": [
+      "wp-1982-kenyan-coup-attempt"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1982-kenyan-coup-attempt"
+   ],
+   "citations": [
+    {
+     "id": "wp-1982-kenyan-coup-attempt",
+     "title": "1982 Kenyan coup attempt",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1982_Kenyan_coup_attempt&oldid=1385350702",
+     "revision": 1385350702,
+     "revision_date": "2026-11-12",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ken-1991-multiparty",
+   "date": "1991-12",
+   "year": 1991,
+   "type": "other",
+   "countries": [
+    "KEN"
+   ],
+   "title": "Kenya returns to multi-party politics",
+   "sentences": [
+    {
+     "text": "A 1982 constitutional amendment, section 2A, had made Kenya a single-party state under President Daniel arap Moi.",
+     "sources": [
+      "wp-2010-kenyan-referendum"
+     ]
+    },
+    {
+     "text": "In December 1991, parliament repealed the one-party section of the constitution.",
+     "sources": [
+      "wp-history-of-kenya"
+     ]
+    },
+    {
+     "text": "The first multi-party elections were held in 1992.",
+     "sources": [
+      "wp-history-of-kenya"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2010-kenyan-referendum",
+    "wp-history-of-kenya"
+   ],
+   "citations": [
+    {
+     "id": "wp-2010-kenyan-referendum",
+     "title": "2010 Kenyan constitutional referendum",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2010_Kenyan_constitutional_referendum&oldid=1370020807",
+     "revision": 1370020807,
+     "revision_date": "2026-08-18",
+     "accessed": "2026-11-27"
+    },
+    {
+     "id": "wp-history-of-kenya",
+     "title": "History of Kenya",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=History_of_Kenya&oldid=1386035666",
+     "revision": 1386035666,
+     "revision_date": "2026-11-16",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "gha-1992-referendum",
+   "date": "1992-04-28",
+   "year": 1992,
+   "type": "election",
+   "countries": [
+    "GHA"
+   ],
+   "title": "Voters approve a multi-party constitution",
+   "sentences": [
+    {
+     "text": "Ghana held a referendum on a new constitution on 28 April 1992, and 93% of voters approved it.",
+     "sources": [
+      "wp-1992-ghanaian-referendum"
+     ]
+    },
+    {
+     "text": "The constitution reintroduced multi-party politics and divided powers between the president and parliament.",
+     "sources": [
+      "wp-1992-ghanaian-referendum"
+     ]
+    },
+    {
+     "text": "The ban on party politics was lifted on 18 May 1992.",
+     "sources": [
+      "wp-1992-ghanaian-referendum"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1992-ghanaian-referendum"
+   ],
+   "citations": [
+    {
+     "id": "wp-1992-ghanaian-referendum",
+     "title": "1992 Ghanaian constitutional referendum",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1992_Ghanaian_constitutional_referendum&oldid=1367294092",
+     "revision": 1367294092,
+     "revision_date": "2026-08-02",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "gha-2000-election",
+   "date": "2000-12-28",
+   "year": 2000,
+   "type": "election",
+   "countries": [
+    "GHA"
+   ],
+   "title": "First peaceful transfer of power through the ballot box",
+   "sentences": [
+    {
+     "text": "John Kufuor of the New Patriotic Party won the presidential run-off on 28 December 2000 with 57% of the vote, defeating Vice President John Atta Mills of the National Democratic Congress.",
+     "sources": [
+      "wp-2000-ghanaian-election"
+     ]
+    },
+    {
+     "text": "The election was the first peaceful transfer of power through the ballot box in Ghana's history.",
+     "sources": [
+      "wp-2000-ghanaian-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2000-ghanaian-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2000-ghanaian-election",
+     "title": "2000 Ghanaian general election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2000_Ghanaian_general_election&oldid=1367931676",
+     "revision": 1367931676,
+     "revision_date": "2026-08-06",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ken-2008-national-accord",
+   "date": "2008-02-28",
+   "year": 2008,
+   "type": "peace",
+   "countries": [
+    "KEN"
+   ],
+   "title": "Power-sharing deal signed to end post-election crisis",
+   "sentences": [
+    {
+     "text": "A violent crisis followed the declaration of incumbent President Mwai Kibaki as winner of the December 2007 presidential election.",
+     "sources": [
+      "wp-2007-2008-kenyan-crisis"
+     ]
+    },
+    {
+     "text": "Supporters of his main opponent, Raila Odinga, alleged electoral manipulation, and international observers reported manipulation by both parties.",
+     "sources": [
+      "wp-2007-2008-kenyan-crisis"
+     ]
+    },
+    {
+     "text": "Between 800 and 1,500 people were killed and at least 180,000 were displaced.",
+     "sources": [
+      "wp-2007-2008-kenyan-crisis"
+     ]
+    },
+    {
+     "text": "On 28 February 2008, Kibaki and Odinga signed a power-sharing agreement that created the office of prime minister and a coalition government.",
+     "sources": [
+      "wp-2007-2008-kenyan-crisis"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2007-2008-kenyan-crisis"
+   ],
+   "citations": [
+    {
+     "id": "wp-2007-2008-kenyan-crisis",
+     "title": "2007–2008 Kenyan crisis",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2007%E2%80%932008_Kenyan_crisis&oldid=1387852366",
+     "revision": 1387852366,
+     "revision_date": "2026-11-25",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ken-2010-constitution",
+   "date": "2010-08-27",
+   "year": 2010,
+   "type": "other",
+   "countries": [
+    "KEN"
+   ],
+   "title": "New constitution comes into force",
+   "sentences": [
+    {
+     "text": "Kenyan voters approved a new constitution in a referendum on 4 August 2010, with 68.6% voting yes.",
+     "sources": [
+      "wp-2010-kenyan-referendum"
+     ]
+    },
+    {
+     "text": "The constitution came into force on 27 August 2010.",
+     "sources": [
+      "wp-2010-kenyan-referendum"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2010-kenyan-referendum"
+   ],
+   "citations": [
+    {
+     "id": "wp-2010-kenyan-referendum",
+     "title": "2010 Kenyan constitutional referendum",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2010_Kenyan_constitutional_referendum&oldid=1370020807",
+     "revision": 1370020807,
+     "revision_date": "2026-08-18",
+     "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  }
+ ]
+}

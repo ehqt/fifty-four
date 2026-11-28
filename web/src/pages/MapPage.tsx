@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { LensBar, Legend, TimeBar } from "../components/Chrome";
 import { SidePanel } from "../components/SidePanel";
-import { isIndependent, loadMapData, loadPeoples, type MapData, type PeoplesData } from "../data";
+import { isIndependent, loadEvents, loadMapData, loadPeoples, type EventsData, type MapData, type PeoplesData } from "../data";
 import { MapView } from "../map/MapView";
 import { useMapState, type Lens } from "../state/url";
 
@@ -16,12 +16,20 @@ const HOOK: Record<string, { title: string; body: string }> = {
 export function MapPage() {
   const [data, setData] = useState<MapData | null>(null);
   const [peoples, setPeoples] = useState<PeoplesData | null>(null);
+  const [events, setEvents] = useState<EventsData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [state, update] = useMapState();
 
   useEffect(() => {
     loadMapData().then(setData, (e: unknown) => setError(String(e)));
-  }, []);
+    loadEvents().then((ev) => {
+      setEvents(ev);
+      // An event link (?sel=event:id) opens on that event's year.
+      const sel = new URLSearchParams(window.location.search).get("sel") ?? "";
+      const linked = sel.startsWith("event:") ? ev.events.find((e) => e.id === sel.slice(6)) : undefined;
+      if (linked && !new URLSearchParams(window.location.search).has("year")) update({ year: linked.year });
+    });
+  }, [update]);
 
   useEffect(() => {
     if (state.lens !== "peoples" || peoples) return;
@@ -46,13 +54,15 @@ export function MapPage() {
     .filter((c) => data!.independence.get(c.iso3)?.year === state.year)
     .map((c) => c.name)
     .sort();
+  // Markers show on the Nations lens for the slider year (none at the snapshot year unless one happened then).
+  const yearEvents = state.lens === "nations" ? (events?.events ?? []).filter((e) => e.year === state.year) : [];
 
   return (
     <>
       <div className="stage">
         <div className="map-wrap">
           {data && (
-            <MapView data={data} peoples={peoples} lens={state.lens} year={state.year} selection={state.sel} onSelect={(sel) => update({ sel })} />
+            <MapView data={data} peoples={peoples} lens={state.lens} year={state.year} events={yearEvents} selection={state.sel} onSelect={(sel) => update({ sel })} />
           )}
           {error && <p className="empty" style={{ padding: 32 }}>The map data failed to load.</p>}
           <div className="overlay-top">
@@ -70,6 +80,7 @@ export function MapPage() {
           <SidePanel
             data={data}
             peoples={peoples}
+            events={events}
             lens={state.lens}
             selection={state.sel}
             onSelect={(sel) => update({ sel })}
@@ -83,6 +94,8 @@ export function MapPage() {
         independent={independent}
         total={countries.length || 54}
         newThisYear={newThisYear}
+        eventYears={[...new Set((events?.events ?? []).map((e) => e.year))]}
+        eventsThisYear={yearEvents.length}
         disabledNote={`The peoples lens shows GeoEPR as of ${peoples?.dataYear ?? 2021}. Switch to Nations now to use the slider.`}
         onChange={(year) => update({ year })}
       />

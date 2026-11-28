@@ -86,12 +86,14 @@ type TimeBarProps = {
   independent: number;
   total: number;
   newThisYear: string[];
+  eventYears: number[];
+  eventsThisYear: number;
   disabledNote: string;
   onChange: (year: number) => void;
 };
 
 /** Docked independence slider. On phones it collapses to a year button that opens it. */
-export function TimeBar({ year, enabled, independent, total, newThisYear, disabledNote, onChange }: TimeBarProps) {
+export function TimeBar({ year, enabled, independent, total, newThisYear, eventYears, eventsThisYear, disabledNote, onChange }: TimeBarProps) {
   const [open, setOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
   const yearRef = useRef(year);
@@ -115,7 +117,8 @@ export function TimeBar({ year, enabled, independent, total, newThisYear, disabl
 
   const status = enabled
     ? `${independent} of ${total} independent by the end of ${year}.` +
-      (newThisYear.length ? ` New in ${year}: ${newThisYear.join(", ")}.` : "")
+      (newThisYear.length ? ` New in ${year}: ${newThisYear.join(", ")}.` : "") +
+      (eventsThisYear ? ` ${eventsThisYear} event${eventsThisYear > 1 ? "s" : ""} on the map.` : "")
     : disabledNote;
 
   return (
@@ -134,6 +137,11 @@ export function TimeBar({ year, enabled, independent, total, newThisYear, disabl
         {playing ? "❚❚" : "▶"}
       </button>
       <div className="track">
+        <div className="event-ticks" aria-hidden="true">
+          {enabled && eventYears.map((y) => (
+            <span key={y} style={{ left: `${((y - YEAR_MIN) / (SNAPSHOT_YEAR - YEAR_MIN)) * 100}%` }} />
+          ))}
+        </div>
         <input
           type="range"
           min={YEAR_MIN}

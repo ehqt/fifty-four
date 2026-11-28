@@ -215,3 +215,29 @@ button { font: inherit; }
 .legend .swatch.independent { background: #28323f; border: 1px solid #3b4a5c; }
 .legend .swatch.new { background: #4a5b70; }
 .legend .swatch.not-yet { background: #141a21; border: 1px solid #2e3846; }
+
+/* Event markers (slider) */
+.event-marker {
+  max-width: 180px; padding: 5px 10px 5px 22px; border-radius: 999px; position: relative;
+  background: rgba(20, 26, 34, 0.92); border: 1px solid var(--peoples-soft); color: var(--text-strong);
+  font: 600 12px/1.3 var(--font-body); text-align: left; cursor: pointer; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+.event-marker::before {
+  content: ""; position: absolute; left: 9px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px;
+  border-radius: 50%; background: var(--peoples);
+}
+.event-marker:hover, .event-marker.is-selected { background: var(--panel-raised); border-color: var(--text-strong); }
+.event-marker.type-coup::before, .event-marker.type-war::before { background: #e5735c; }
+.event-marker.type-peace::before, .event-marker.type-election::before { background: var(--country-soft); }
+.draft-badge {
+  display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--ink); background: var(--peoples-soft); border-radius: 4px; padding: 3px 7px;
+}
+.sentences { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.sentences li { font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+.sentences sup a { color: var(--peoples); font-size: 11px; margin-left: 2px; }
+.citations { margin: 0; padding-left: 18px; font-size: 12px; line-height: 1.5; color: var(--text-faint); }
+.citations a { color: var(--text-muted); text-decoration: underline; }
+.timebar .event-ticks { position: relative; height: 8px; margin: 0 8px -2px; }
+.timebar .event-ticks span { position: absolute; top: 0; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--peoples-soft); }
