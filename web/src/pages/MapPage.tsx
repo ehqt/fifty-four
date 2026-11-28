@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import { LensBar, Legend, TimeBar } from "../components/Chrome";
 import { SidePanel } from "../components/SidePanel";
-import { loadMapData, loadPeoples, type MapData, type PeoplesData } from "../data";
+import { isIndependent, loadMapData, loadPeoples, type MapData, type PeoplesData } from "../data";
 import { MapView } from "../map/MapView";
 import { useMapState, type Lens } from "../state/url";
 
 const HOOK: Record<string, { title: string; body: string }> = {
-  nations: { title: "Fifty-four countries, one map.", body: "Tap a country to open it. Dashed lines mark contested places." },
+  nations: { title: "Fifty-four countries, one map.", body: "Tap a country to open it. Dashed lines mark contested places. Drag the slider to watch independence spread." },
   peoples: {
     title: "Peoples vs borders.",
     body: "Saffron groups are linked to a group across a border. Tap one to see every country it lives in.",
@@ -40,12 +40,19 @@ export function MapPage() {
   };
   const hook = HOOK[state.lens] ?? HOOK.nations;
 
+  const countries = data?.countries.features.map((f) => f.properties) ?? [];
+  const independent = countries.filter((c) => isIndependent(data!.independence.get(c.iso3), state.year)).length;
+  const newThisYear = countries
+    .filter((c) => data!.independence.get(c.iso3)?.year === state.year)
+    .map((c) => c.name)
+    .sort();
+
   return (
     <>
       <div className="stage">
         <div className="map-wrap">
           {data && (
-            <MapView data={data} peoples={peoples} lens={state.lens} selection={state.sel} onSelect={(sel) => update({ sel })} />
+            <MapView data={data} peoples={peoples} lens={state.lens} year={state.year} selection={state.sel} onSelect={(sel) => update({ sel })} />
           )}
           {error && <p className="empty" style={{ padding: 32 }}>The map data failed to load.</p>}
           <div className="overlay-top">
@@ -57,7 +64,7 @@ export function MapPage() {
               </div>
             )}
           </div>
-          <Legend lens={state.lens} dataYear={peoples?.dataYear} />
+          <Legend lens={state.lens} dataYear={peoples?.dataYear} year={state.year} />
         </div>
         {data && (
           <SidePanel
@@ -70,7 +77,15 @@ export function MapPage() {
           />
         )}
       </div>
-      <TimeBar year={state.year} />
+      <TimeBar
+        year={state.year}
+        enabled={state.lens === "nations"}
+        independent={independent}
+        total={countries.length || 54}
+        newThisYear={newThisYear}
+        disabledNote={`The peoples lens shows GeoEPR as of ${peoples?.dataYear ?? 2021}. Switch to Nations now to use the slider.`}
+        onChange={(year) => update({ year })}
+      />
     </>
   );
 }

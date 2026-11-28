@@ -27,6 +27,7 @@ PLACEHOLDER = "[placeholder"
 CLAIM_FILES = {
     "disputes.json": ("disputes", ("claimants", "note")),
     "peoples.json": ("links", ("note",)),  # how the border came to cut through a people
+    "independence.json": ("countries", ("text",)),  # Factbook independence text per country
 }
 
 
@@ -72,7 +73,7 @@ def check_published(manifest: dict, files: list, sources: dict) -> list:
 def check_claims(label: str, records: list, fields: tuple, sources: dict) -> list:
     errors = []
     for r in records:
-        rid = r.get("id", "?")
+        rid = r.get("id") or r.get("iso3", "?")
         cited = r.get("sources", [])
         for sid in cited:
             if sid not in sources:

@@ -32,6 +32,13 @@ def safe_extract(zip_path: Path, dest: Path) -> None:
         zf.extractall(dest)
 
 
+def download(url: str, path: Path) -> Path:
+    req = urllib.request.Request(url, headers={"User-Agent": "fifty-four-pipeline/0.1"})
+    with urllib.request.urlopen(req, timeout=120) as resp, open(path, "wb") as out:
+        shutil.copyfileobj(resp, out)
+    return path
+
+
 def fetch(source: dict, lock: dict) -> None:
     if source["redistribute"] == "pending" and not source["downloads"]:
         print(f"skip {source['id']}: license pending, nothing to download")
@@ -41,17 +48,24 @@ def fetch(source: dict, lock: dict) -> None:
         if dest.exists():
             shutil.rmtree(dest)
         dest.mkdir(parents=True)
-        archive = dest / Path(dl["url"]).name
-        req = urllib.request.Request(dl["url"], headers={"User-Agent": "fifty-four-pipeline/0.1"})
-        with urllib.request.urlopen(req, timeout=120) as resp, open(archive, "wb") as out:
-            shutil.copyfileobj(resp, out)
-        digest = hashlib.sha256(archive.read_bytes()).hexdigest()
-        if archive.suffix == ".zip":
-            safe_extract(archive, dest)
+        if "files" in dl:
+            # Several files under one base URL; the lock digest covers each file's digest.
+            parts = []
+            for name in dl["files"]:
+                path = download(dl["url"] + name, dest / name)
+                parts.append(f"{name} {hashlib.sha256(path.read_bytes()).hexdigest()}")
+            digest = hashlib.sha256("\n".join(parts).encode()).hexdigest()
+            size = sum((dest / n).stat().st_size for n in dl["files"])
+        else:
+            archive = download(dl["url"], dest / Path(dl["url"]).name)
+            digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+            size = archive.stat().st_size
+            if archive.suffix == ".zip":
+                safe_extract(archive, dest)
         lock[f"{source['id']}/{dl['name']}"] = {
             "url": dl["url"],
             "sha256": digest,
-            "bytes": archive.stat().st_size,
+            "bytes": size,
             "accessed": datetime.date.today().isoformat(),
         }
         print(f"ok {source['id']}/{dl['name']} {digest[:12]}")

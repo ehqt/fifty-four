@@ -22,12 +22,22 @@ export type Dispute = {
   sources: string[];
 };
 
+export type Independence = {
+  iso3: string;
+  date: string | null; // ISO date; null = no colonial independence date (Ethiopia)
+  year: number | null;
+  text: string; // the Factbook's full "Independence" entry
+  rule: string;
+  sources: string[];
+};
+
 export type MapData = {
   countries: FeatureCollection<Polygon | MultiPolygon, CountryProps>;
   land: FeatureCollection<Polygon | MultiPolygon, AreaProps>;
   disputes: FeatureCollection<Polygon | MultiPolygon, AreaProps>;
   context: FeatureCollection<Polygon | MultiPolygon>;
   disputeInfo: Dispute[];
+  independence: Map<string, Independence>;
 };
 
 const url = (file: string) => `${import.meta.env.BASE_URL}data/${file}`;
@@ -36,9 +46,10 @@ let cache: Promise<MapData> | null = null;
 
 export function loadMapData(): Promise<MapData> {
   cache ??= (async () => {
-    const [topo, disputes] = await Promise.all([
+    const [topo, disputes, independence] = await Promise.all([
       fetch(url("map.topojson")).then((r) => r.json() as Promise<Topology>),
       fetch(url("disputes.json")).then((r) => r.json() as Promise<{ disputes: Dispute[] }>),
+      fetch(url("independence.json")).then((r) => r.json() as Promise<{ countries: Independence[] }>),
     ]);
     const layer = <P,>(name: string) =>
       feature(topo, topo.objects[name]) as unknown as FeatureCollection<Polygon | MultiPolygon, P>;
@@ -48,9 +59,18 @@ export function loadMapData(): Promise<MapData> {
       disputes: layer<AreaProps>("disputes"),
       context: layer<Record<string, never>>("context"),
       disputeInfo: disputes.disputes,
+      independence: new Map(independence.countries.map((c) => [c.iso3, c])),
     };
   })();
   return cache;
+}
+
+/** Independent by the end of `year`? Countries with no date (Ethiopia) always are. */
+export const isIndependent = (ind: Independence | undefined, year: number) => !ind?.year || ind.year <= year;
+
+export function formatDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
 
 export const isPlaceholder = (v: string) => v.includes("[placeholder");

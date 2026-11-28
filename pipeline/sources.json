@@ -11,10 +11,22 @@
       "redistribute": "yes",
       "notes": "De facto boundaries by default. Treats Somaliland as a sovereign state; we override that in the build (dashed line, not a country).",
       "downloads": [
-        {"name": "ne_50m_admin_0_countries", "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip"},
-        {"name": "ne_10m_admin_0_countries", "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip"},
-        {"name": "ne_10m_admin_0_disputed_areas", "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip"},
-        {"name": "ne_10m_admin_0_boundary_lines_disputed_areas", "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_boundary_lines_disputed_areas.zip"}
+        {
+          "name": "ne_50m_admin_0_countries",
+          "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip"
+        },
+        {
+          "name": "ne_10m_admin_0_countries",
+          "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip"
+        },
+        {
+          "name": "ne_10m_admin_0_disputed_areas",
+          "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip"
+        },
+        {
+          "name": "ne_10m_admin_0_boundary_lines_disputed_areas",
+          "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_boundary_lines_disputed_areas.zip"
+        }
       ]
     },
     {
@@ -26,6 +38,80 @@
       "attribution": "Wikidata (CC0).",
       "redistribute": "yes",
       "downloads": []
+    },
+    {
+      "id": "cia-factbook-2026",
+      "title": "The World Factbook, final edition (CIA, January 2026), via the factbook.json mirror",
+      "homepage": "https://github.com/factbook/factbook.json",
+      "license": "Public domain (US government work); mirror CC0 1.0",
+      "license_url": "https://github.com/factbook/factbook.json/blob/master/LICENSE.md",
+      "attribution": "The World Factbook, Central Intelligence Agency (public domain), final edition January 2026, as mirrored by factbook.json.",
+      "redistribute": "yes",
+      "notes": "The CIA stopped publishing the Factbook on 2026-02-04. Pinned to mirror commit 783ed27 (auto-update week 4, 2026-01-22), the last data update. Used for independence dates (Government > Independence). Files are named by FIPS 10-4 codes, not ISO.",
+      "downloads": [
+        {
+          "name": "africa",
+          "url": "https://raw.githubusercontent.com/factbook/factbook.json/783ed27f7a1116663c10e7b39d162d0c4500505d/africa/",
+          "files": [
+            "ag.json",
+            "ao.json",
+            "bc.json",
+            "bn.json",
+            "by.json",
+            "cd.json",
+            "cf.json",
+            "cg.json",
+            "cm.json",
+            "cn.json",
+            "ct.json",
+            "cv.json",
+            "dj.json",
+            "eg.json",
+            "ek.json",
+            "er.json",
+            "et.json",
+            "ga.json",
+            "gb.json",
+            "gh.json",
+            "gv.json",
+            "iv.json",
+            "ke.json",
+            "li.json",
+            "lt.json",
+            "ly.json",
+            "ma.json",
+            "mi.json",
+            "ml.json",
+            "mo.json",
+            "mp.json",
+            "mr.json",
+            "mz.json",
+            "ng.json",
+            "ni.json",
+            "od.json",
+            "pu.json",
+            "rw.json",
+            "se.json",
+            "sf.json",
+            "sg.json",
+            "sh.json",
+            "sl.json",
+            "so.json",
+            "su.json",
+            "to.json",
+            "tp.json",
+            "ts.json",
+            "tz.json",
+            "ug.json",
+            "uv.json",
+            "wa.json",
+            "wi.json",
+            "wz.json",
+            "za.json",
+            "zi.json"
+          ]
+        }
+      ]
     },
     {
       "id": "wb-wdi",
@@ -81,7 +167,10 @@
       "redistribute": "no",
       "notes": "No permission obtained (Eric chose not to ask, 2026-11-27). Local/private use only; must never reach the published site or the repo. Licensed alternative: geoepr-2021.",
       "downloads": [
-        {"name": "murdock_shapefile_v2", "url": "https://nathannunn.sites.olt.ubc.ca/files/2025/04/Murdock_shapefile_v2_2024.zip"}
+        {
+          "name": "murdock_shapefile_v2",
+          "url": "https://nathannunn.sites.olt.ubc.ca/files/2025/04/Murdock_shapefile_v2_2024.zip"
+        }
       ]
     },
     {
@@ -94,8 +183,14 @@
       "redistribute": "yes",
       "notes": "Ethnic layer (decision 0001). Non-commercial site, so permitted; every derived file must be published under CC BY-NC-SA 4.0. Released 2021-06-08, WGS84.",
       "downloads": [
-        {"name": "geoepr_2021_geojson", "url": "https://icr.ethz.ch/data/epr/geoepr/GeoEPR-2021.geojson"},
-        {"name": "geoepr_2021_codebook", "url": "https://icr.ethz.ch/data/epr/geoepr/EPR_2021_Codebook_GeoEPR.pdf"}
+        {
+          "name": "geoepr_2021_geojson",
+          "url": "https://icr.ethz.ch/data/epr/geoepr/GeoEPR-2021.geojson"
+        },
+        {
+          "name": "geoepr_2021_codebook",
+          "url": "https://icr.ethz.ch/data/epr/geoepr/EPR_2021_Codebook_GeoEPR.pdf"
+        }
       ]
     },
     {
@@ -108,8 +203,14 @@
       "redistribute": "yes",
       "notes": "Links GeoEPR groups across borders, used to join one people split between countries. Derived files CC BY-NC-SA 4.0.",
       "downloads": [
-        {"name": "tek_2021_csv", "url": "https://icr.ethz.ch/data/epr/tek/TEK-2021.csv"},
-        {"name": "tek_2021_codebook", "url": "https://icr.ethz.ch/data/epr/tek/EPR_2021_Codebook_TEK.pdf"}
+        {
+          "name": "tek_2021_csv",
+          "url": "https://icr.ethz.ch/data/epr/tek/TEK-2021.csv"
+        },
+        {
+          "name": "tek_2021_codebook",
+          "url": "https://icr.ethz.ch/data/epr/tek/EPR_2021_Codebook_TEK.pdf"
+        }
       ]
     },
     {

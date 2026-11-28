@@ -1,4 +1,10 @@
 {
+  "cia-factbook-2026/africa": {
+    "accessed": "2026-11-27",
+    "bytes": 2371271,
+    "sha256": "01030b010309d3119ad232d2268c90508d87f06d82daf010f90cb13b5aa6a953",
+    "url": "https://raw.githubusercontent.com/factbook/factbook.json/783ed27f7a1116663c10e7b39d162d0c4500505d/africa/"
+  },
   "epr-tek-2021/tek_2021_codebook": {
     "accessed": "2026-11-27",
     "bytes": 1220049,

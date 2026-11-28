@@ -3,8 +3,8 @@ import type { ExpressionSpecification, FeatureIdentifier, MapGeoJSONFeature, Sty
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MultiPolygon, Polygon } from "geojson";
 import { useEffect, useRef, useState } from "react";
-import { kinOf, type MapData, type PeoplesData } from "../data";
-import type { Lens, Selection } from "../state/url";
+import { isIndependent, kinOf, type MapData, type PeoplesData } from "../data";
+import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
 maplibregl.setWorkerUrl(new URL(`${import.meta.env.BASE_URL}vendor/maplibre-gl-worker.mjs`, window.location.href).href);
 
@@ -17,6 +17,8 @@ const C = {
   country: "#1F6F68",
   dash: "#D9DEE5",
   otherLand: "#232C38",
+  notYet: "#141A21",
+  newThisYear: "#4A5B70",
   peoples: "#F2A93B",
   peoplesSoft: "#FFD58A",
   unsplit: "#9AA6B4",
@@ -67,11 +69,12 @@ type Props = {
   data: MapData;
   peoples: PeoplesData | null;
   lens: Lens;
+  year: number;
   selection: Selection;
   onSelect: (sel: Selection) => void;
 };
 
-export function MapView({ data, peoples, lens, selection, onSelect }: Props) {
+export function MapView({ data, peoples, lens, year, selection, onSelect }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const labelsRef = useRef<Map<string, HTMLDivElement>>(new Map());
@@ -120,7 +123,7 @@ export function MapView({ data, peoples, lens, selection, onSelect }: Props) {
         type: "fill",
         source: "countries",
         paint: {
-          "fill-color": ["case", state("selected"), C.country, state("hover"), C.landHover, C.land],
+          "fill-color": ["case", state("selected"), C.country, state("hover"), C.landHover, state("notYet"), C.notYet, state("newThisYear"), C.newThisYear, C.land],
         },
       });
       map.addLayer({
@@ -215,6 +218,20 @@ export function MapView({ data, peoples, lens, selection, onSelect }: Props) {
       if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", lens === "peoples" ? "visible" : "none");
     }
   }, [lens, ready, peoplesReady]);
+
+  // Independence slider: countries not yet independent in `year` step back (nations lens only).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    for (const f of data.countries.features) {
+      const iso3 = f.properties.iso3;
+      const ind = data.independence.get(iso3);
+      const notYet = lens === "nations" && !isIndependent(ind, year);
+      const newThisYear = lens === "nations" && year !== SNAPSHOT_YEAR && ind?.year === year;
+      map.setFeatureState({ source: "countries", id: iso3 }, { notYet, newThisYear });
+      labelsRef.current.get(iso3)?.classList.toggle("is-not-yet", notYet);
+    }
+  }, [data, lens, year, ready]);
 
   // Reflect the selection (from clicks or the URL) on the map.
   useEffect(() => {

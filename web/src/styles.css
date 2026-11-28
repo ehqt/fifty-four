@@ -94,6 +94,7 @@ button { font: inherit; }
   pointer-events: none; text-shadow: 0 0 3px var(--ground), 0 0 6px var(--ground);
 }
 .map-label.is-selected { color: var(--text-strong); font-weight: 700; }
+.map-label.is-not-yet { opacity: 0.35; }
 
 /* Side panel */
 .panel {
@@ -115,7 +116,7 @@ button { font: inherit; }
 .facts dd { margin: 0; color: var(--text); }
 .section-label { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 8px; }
 .panel p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-soft); }
-.as-of { font-size: 12px; color: var(--text-faint); }
+.as-of, .panel .as-of { font-size: 12px; line-height: 1.5; color: var(--text-faint); }
 .button-link {
   display: flex; justify-content: space-between; align-items: center; padding: 14px 18px;
   border: 1px solid var(--line-strong); border-radius: 10px; color: var(--text); font-weight: 600; font-size: 15px;
@@ -130,7 +131,16 @@ button { font: inherit; }
 .timebar .year-label { font-size: 12px; color: var(--text-muted); }
 .timebar .year { font-family: var(--font-head); font-size: 28px; font-weight: 700; color: var(--text-strong); }
 .timebar input[type="range"] { width: 100%; accent-color: var(--peoples); margin: 0; }
-.timebar .ticks { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-faint); }
+.timebar .ticks { display: flex; justify-content: space-between; }
+.timebar .ticks button { background: none; border: 0; padding: 2px 0; font-size: 12px; color: var(--text-faint); cursor: pointer; }
+.timebar .ticks button:hover:not(:disabled) { color: var(--text); }
+.timebar .ticks button:disabled { cursor: default; }
+.timebar .play {
+  width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--panel-raised);
+  color: var(--text-strong); cursor: pointer; font-size: 13px; flex-shrink: 0;
+}
+.timebar .play:disabled { color: var(--text-faint); cursor: not-allowed; }
+.timebar input[type="range"]:disabled { opacity: 0.4; }
 .timebar .track { flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .timebar .note { flex: 0 1 260px; font-size: 13px; line-height: 1.45; color: var(--text-muted); }
 .timebar .year-button { display: none; }
@@ -165,7 +175,11 @@ button { font: inherit; }
   }
   .panel h2 { font-size: 28px; }
   .timebar { padding: 10px var(--gutter); }
-  .timebar .track, .timebar .note, .timebar .year-wrap { display: none; }
+  .timebar .track, .timebar .note, .timebar .year-wrap, .timebar .play { display: none; }
+  .timebar.is-open .track, .timebar.is-open .note { display: flex; }
+  .timebar.is-open .play { display: block; }
+  .timebar.is-open .track { flex-basis: 100%; order: 2; }
+  .timebar.is-open .note { flex-basis: 100%; order: 3; font-size: 12px; }
   .timebar .year-button {
     display: inline-flex; align-items: baseline; gap: 8px; background: var(--panel-raised);
     border: 1px solid var(--line-strong); color: var(--text-strong); border-radius: 999px; padding: 8px 14px;
@@ -198,3 +212,6 @@ button { font: inherit; }
 .member-list .country-name { color: var(--text-muted); white-space: nowrap; }
 .member-list .no-area { font-size: 12px; color: var(--text-faint); padding: 0 0 6px; }
 .link-block { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+.legend .swatch.independent { background: #28323f; border: 1px solid #3b4a5c; }
+.legend .swatch.new { background: #4a5b70; }
+.legend .swatch.not-yet { background: #141a21; border: 1px solid #2e3846; }

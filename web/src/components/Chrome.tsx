@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { href, onLinkClick, type Route } from "../router";
 import { ENABLED_LENSES, LENSES, SNAPSHOT_YEAR, YEAR_MIN, type Lens } from "../state/url";
 
@@ -50,9 +51,16 @@ export function LensBar({ lens, onChange }: { lens: Lens; onChange: (l: Lens) =>
   );
 }
 
-export function Legend({ lens, dataYear }: { lens: Lens; dataYear?: number }) {
+export function Legend({ lens, dataYear, year }: { lens: Lens; dataYear?: number; year: number }) {
   return (
     <div className="legend" aria-label="Legend">
+      {lens === "nations" && year !== SNAPSHOT_YEAR && (
+        <>
+          <div><span className="swatch independent" aria-hidden="true" />Independent</div>
+          <div><span className="swatch new" aria-hidden="true" />Independent in {year}</div>
+          <div><span className="swatch not-yet" aria-hidden="true" />Not yet independent</div>
+        </>
+      )}
       {lens === "peoples" && (
         <>
           <div><span className="swatch split" aria-hidden="true" />Group linked across a border</div>
@@ -63,6 +71,7 @@ export function Legend({ lens, dataYear }: { lens: Lens; dataYear?: number }) {
       <div className="credit">
         Borders: Natural Earth
         {lens === "peoples" && <><br />Groups: GeoEPR / EPR-TEK, as of {dataYear ?? "…"}</>}
+        {lens === "nations" && year !== SNAPSHOT_YEAR && <><br />Dates: CIA World Factbook</>}
       </div>
     </div>
   );
@@ -70,31 +79,84 @@ export function Legend({ lens, dataYear }: { lens: Lens; dataYear?: number }) {
 
 const TICKS = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2025];
 
-/** Docked slider. Shown in M1 but inactive; M3 wires independence dates and events. */
-export function TimeBar({ year }: { year: number }) {
+type TimeBarProps = {
+  year: number;
+  enabled: boolean;
+  /** Computed from independence.json for `year`. */
+  independent: number;
+  total: number;
+  newThisYear: string[];
+  disabledNote: string;
+  onChange: (year: number) => void;
+};
+
+/** Docked independence slider. On phones it collapses to a year button that opens it. */
+export function TimeBar({ year, enabled, independent, total, newThisYear, disabledNote, onChange }: TimeBarProps) {
+  const [open, setOpen] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const yearRef = useRef(year);
+  yearRef.current = year;
+
+  useEffect(() => {
+    if (!playing) return;
+    if (yearRef.current >= SNAPSHOT_YEAR) onChange(YEAR_MIN);
+    const t = window.setInterval(() => {
+      const next = yearRef.current + 1;
+      if (next > SNAPSHOT_YEAR) return setPlaying(false);
+      onChange(next);
+    }, 450);
+    return () => window.clearInterval(t);
+    // onChange is stable (useMapState's update)
+  }, [playing]);
+
+  useEffect(() => {
+    if (!enabled) setPlaying(false);
+  }, [enabled]);
+
+  const status = enabled
+    ? `${independent} of ${total} independent by the end of ${year}.` +
+      (newThisYear.length ? ` New in ${year}: ${newThisYear.join(", ")}.` : "")
+    : disabledNote;
+
   return (
-    <section className="timebar" aria-label="Time slider">
+    <section className={`timebar${open ? " is-open" : ""}`} aria-label="Time slider">
       <div className="year-wrap">
         <div className="year-label">Showing</div>
         <div className="year">{year}</div>
       </div>
+      <button
+        className="play"
+        onClick={() => setPlaying((p) => !p)}
+        disabled={!enabled}
+        aria-label={playing ? "Pause" : "Play through the years"}
+        title={playing ? "Pause" : "Play"}
+      >
+        {playing ? "❚❚" : "▶"}
+      </button>
       <div className="track">
         <input
           type="range"
           min={YEAR_MIN}
           max={SNAPSHOT_YEAR}
+          step={1}
           value={year}
-          disabled
-          aria-label="Year (coming soon)"
-          readOnly
+          disabled={!enabled}
+          aria-label="Year"
+          aria-valuetext={`${year}: ${independent} of ${total} countries independent`}
+          onChange={(e) => {
+            setPlaying(false);
+            onChange(Number(e.target.value));
+          }}
         />
         <div className="ticks" aria-hidden="true">
-          {TICKS.map((t) => <span key={t}>{t}</span>)}
+          {TICKS.map((t) => (
+            <button key={t} tabIndex={-1} disabled={!enabled} onClick={() => onChange(t)}>{t}</button>
+          ))}
         </div>
       </div>
-      <div className="note">The independence slider arrives in a later release.</div>
-      <button className="year-button" disabled aria-label={`Showing ${year}. Year picker coming soon`}>
-        {year} <small>year</small>
+      <div className="note" aria-live="polite">{status}</div>
+      <button className="year-button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-label={`Showing ${year}. Change year`}>
+        {year} <small>{open ? "close" : "year"}</small>
       </button>
     </section>
   );

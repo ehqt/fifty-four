@@ -59,6 +59,14 @@ export function AboutPage() {
       <h2>Methods</h2>
       <p>[placeholder]</p>
 
+      <h3>Independence slider</h3>
+      <p>
+        Dates come from the final edition of the CIA World Factbook (January 2026), which is in the public domain.
+        The slider uses the first date in each country's Factbook entry; the country panel quotes the whole entry,
+        so where the Factbook gives several dates you can see them all. Ethiopia's entry has no colonial
+        independence date, so it is shown as independent throughout.
+      </p>
+
       <h3>Peoples vs borders</h3>
       <p>
         Group areas come from GeoEPR 2021 and cross-border links from EPR-TEK 2021, both from ETH Zurich's Ethnic

@@ -1,5 +1,5 @@
 import type { KinLink, MapData, PeoplesData } from "../data";
-import { isPlaceholder, linkTitle } from "../data";
+import { formatDate, isPlaceholder, linkTitle } from "../data";
 import { href, onLinkClick } from "../router";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
@@ -29,6 +29,7 @@ export function SidePanel({ data, peoples, lens, selection, onSelect, onClose }:
   if (selection.kind === "country") {
     const c = data.countries.features.find((f) => f.properties.iso3 === selection.id)?.properties;
     if (!c) return <Missing onClose={onClose} />;
+    const ind = data.independence.get(c.iso3);
     const groups = lens === "peoples" && peoples
       ? [...peoples.groups.values()].filter((g) => g.iso3 === c.iso3)
       : null;
@@ -46,8 +47,13 @@ export function SidePanel({ data, peoples, lens, selection, onSelect, onClose }:
           <dl className="facts">
             <dt>Capital</dt><dd>[placeholder]</dd>
             <dt>Population</dt><dd>[placeholder]</dd>
-            <dt>Independence</dt><dd>[placeholder]</dd>
+            <dt>Independence</dt><dd>{ind?.date ? formatDate(ind.date) : ind ? "No colonial independence date" : "[placeholder]"}</dd>
           </dl>
+          {ind && (
+            <p className="as-of" style={{ marginTop: 10 }}>
+              Independence, as the CIA World Factbook gives it: “{ind.text}”
+            </p>
+          )}
           <p className="as-of" style={{ marginTop: 10 }}>As of {SNAPSHOT_YEAR}</p>
         </div>
         {groups && (

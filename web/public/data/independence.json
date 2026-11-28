@@ -1,0 +1,599 @@
+{
+ "source": "cia-factbook-2026",
+ "countries": [
+  {
+   "iso3": "AGO",
+   "date": "1975-11-11",
+   "year": 1975,
+   "text": "11 November 1975 (from Portugal)",
+   "rule": "first date in Factbook text",
+   "fips": "ao",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BDI",
+   "date": "1962-07-01",
+   "year": 1962,
+   "text": "1 July 1962 (from UN trusteeship under Belgian administration)",
+   "rule": "first date in Factbook text",
+   "fips": "by",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BEN",
+   "date": "1960-08-01",
+   "year": 1960,
+   "text": "1 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "bn",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BFA",
+   "date": "1960-08-05",
+   "year": 1960,
+   "text": "5 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "uv",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BWA",
+   "date": "1966-09-30",
+   "year": 1966,
+   "text": "30 September 1966 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "bc",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CAF",
+   "date": "1960-08-13",
+   "year": 1960,
+   "text": "13 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "ct",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CIV",
+   "date": "1960-08-07",
+   "year": 1960,
+   "text": "7 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "iv",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CMR",
+   "date": "1960-01-01",
+   "year": 1960,
+   "text": "1 January 1960 (from French-administered UN trusteeship)",
+   "rule": "first date in Factbook text",
+   "fips": "cm",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "COD",
+   "date": "1960-06-30",
+   "year": 1960,
+   "text": "30 June 1960 (from Belgium)",
+   "rule": "first date in Factbook text",
+   "fips": "cg",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "COG",
+   "date": "1960-08-15",
+   "year": 1960,
+   "text": "15 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "cf",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "COM",
+   "date": "1975-07-06",
+   "year": 1975,
+   "text": "6 July 1975 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "cn",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CPV",
+   "date": "1975-07-05",
+   "year": 1975,
+   "text": "5 July 1975 (from Portugal)",
+   "rule": "first date in Factbook text",
+   "fips": "cv",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "DJI",
+   "date": "1977-06-27",
+   "year": 1977,
+   "text": "27 June 1977 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "dj",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "DZA",
+   "date": "1962-07-05",
+   "year": 1962,
+   "text": "5 July 1962 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "ag",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "EGY",
+   "date": "1922-02-28",
+   "year": 1922,
+   "text": "28 February 1922 (from UK protectorate status; the military-led revolution that began on 23 July 1952 led to a republic being declared on 18 June 1953 and all British troops withdrawn on 18 June 1956)",
+   "rule": "first date in Factbook text",
+   "fips": "eg",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ERI",
+   "date": "1993-05-24",
+   "year": 1993,
+   "text": "24 May 1993 (from Ethiopia)",
+   "rule": "first date in Factbook text",
+   "fips": "er",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ETH",
+   "date": null,
+   "year": null,
+   "text": "oldest independent country in Africa and one of the oldest in the world, at least 2,000 years; may be traced to the Aksumite Kingdom, which appeared in the first century B.C.",
+   "rule": "no date in Factbook text",
+   "fips": "et",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GAB",
+   "date": "1960-08-17",
+   "year": 1960,
+   "text": "17 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "gb",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GHA",
+   "date": "1957-03-06",
+   "year": 1957,
+   "text": "6 March 1957 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "gh",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GIN",
+   "date": "1958-10-02",
+   "year": 1958,
+   "text": "2 October 1958 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "gv",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GMB",
+   "date": "1965-02-18",
+   "year": 1965,
+   "text": "18 February 1965 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "ga",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GNB",
+   "date": "1973-09-24",
+   "year": 1973,
+   "text": "24 September 1973 (declared); 10 September 1974 (from Portugal)",
+   "rule": "first date in Factbook text",
+   "fips": "pu",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GNQ",
+   "date": "1968-10-12",
+   "year": 1968,
+   "text": "12 October 1968 (from Spain)",
+   "rule": "first date in Factbook text",
+   "fips": "ek",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "KEN",
+   "date": "1963-12-12",
+   "year": 1963,
+   "text": "12 December 1963 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "ke",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "LBR",
+   "date": "1847-07-26",
+   "year": 1847,
+   "text": "26 July 1847",
+   "rule": "first date in Factbook text",
+   "fips": "li",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "LBY",
+   "date": "1951-12-24",
+   "year": 1951,
+   "text": "24 December 1951 (from UN trusteeship)",
+   "rule": "first date in Factbook text",
+   "fips": "ly",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "LSO",
+   "date": "1966-10-04",
+   "year": 1966,
+   "text": "4 October 1966 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "lt",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MAR",
+   "date": "1956-03-02",
+   "year": 1956,
+   "text": "2 March 1956 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "mo",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MDG",
+   "date": "1960-06-26",
+   "year": 1960,
+   "text": "26 June 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "ma",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MLI",
+   "date": "1960-09-22",
+   "year": 1960,
+   "text": "22 September 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "ml",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MOZ",
+   "date": "1975-06-25",
+   "year": 1975,
+   "text": "25 June 1975 (from Portugal)",
+   "rule": "first date in Factbook text",
+   "fips": "mz",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MRT",
+   "date": "1960-11-28",
+   "year": 1960,
+   "text": "28 November 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "mr",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MUS",
+   "date": "1968-03-12",
+   "year": 1968,
+   "text": "12 March 1968 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "mp",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MWI",
+   "date": "1964-07-06",
+   "year": 1964,
+   "text": "6 July 1964 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "mi",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "NAM",
+   "date": "1990-03-21",
+   "year": 1990,
+   "text": "21 March 1990 (from South African mandate)",
+   "rule": "first date in Factbook text",
+   "fips": "wa",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "NER",
+   "date": "1960-08-03",
+   "year": 1960,
+   "text": "3 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "ng",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "NGA",
+   "date": "1960-10-01",
+   "year": 1960,
+   "text": "1 October 1960 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "ni",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "RWA",
+   "date": "1962-07-01",
+   "year": 1962,
+   "text": "1 July 1962 (from Belgium-administered UN trusteeship)",
+   "rule": "first date in Factbook text",
+   "fips": "rw",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SDN",
+   "date": "1956-01-01",
+   "year": 1956,
+   "text": "1 January 1956 (from Egypt and the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "su",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SEN",
+   "date": "1960-04-04",
+   "year": 1960,
+   "text": "4 April 1960 (from France); 20 August 1960 (full independence after federation with Mali is dissolved)",
+   "rule": "first date in Factbook text",
+   "fips": "sg",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SLE",
+   "date": "1961-04-27",
+   "year": 1961,
+   "text": "27 April 1961 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "sl",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SOM",
+   "date": "1960-07-01",
+   "year": 1960,
+   "text": "1 July 1960 (from a merger of British Somaliland, which became independent from the UK on 26 June 1960, and Italian Somaliland, which became independent from the Italian-administered UN trusteeship on 1 July 1960 to form the Somali Republic)",
+   "rule": "first date in Factbook text",
+   "fips": "so",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SSD",
+   "date": "2011-07-09",
+   "year": 2011,
+   "text": "9 July 2011 (from Sudan)",
+   "rule": "first date in Factbook text",
+   "fips": "od",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "STP",
+   "date": "1975-07-12",
+   "year": 1975,
+   "text": "12 July 1975 (from Portugal)",
+   "rule": "first date in Factbook text",
+   "fips": "tp",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SWZ",
+   "date": "1968-09-06",
+   "year": 1968,
+   "text": "6 September 1968 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "wz",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SYC",
+   "date": "1976-06-29",
+   "year": 1976,
+   "text": "29 June 1976 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "se",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TCD",
+   "date": "1960-08-11",
+   "year": 1960,
+   "text": "11 August 1960 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "cd",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TGO",
+   "date": "1960-04-27",
+   "year": 1960,
+   "text": "27 April 1960 (from French-administered UN trusteeship)",
+   "rule": "first date in Factbook text",
+   "fips": "to",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TUN",
+   "date": "1956-03-20",
+   "year": 1956,
+   "text": "20 March 1956 (from France)",
+   "rule": "first date in Factbook text",
+   "fips": "ts",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TZA",
+   "date": "1964-04-26",
+   "year": 1964,
+   "text": "26 April 1964 (Tanganyika united with Zanzibar to form the United Republic of Tanganyika and Zanzibar); 29 October 1964 (renamed United Republic of Tanzania); notable earlier dates: 9 December 1961 (Tanganyika became independent from UK-administered UN trusteeship); 10 December 1963 (Zanzibar became independent from UK)",
+   "rule": "first date in Factbook text",
+   "fips": "tz",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "UGA",
+   "date": "1962-10-09",
+   "year": 1962,
+   "text": "9 October 1962 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "ug",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ZAF",
+   "date": "1910-05-31",
+   "year": 1910,
+   "text": "31 May 1910 (Union of South Africa formed from four British colonies: Cape Colony, Natal, Transvaal, and Orange Free State); 22 August 1934 (Status of the Union Act); 31 May 1961 (republic declared); 27 April 1994 (majority rule)",
+   "rule": "first date in Factbook text",
+   "fips": "sf",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ZMB",
+   "date": "1964-10-24",
+   "year": 1964,
+   "text": "24 October 1964 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "za",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ZWE",
+   "date": "1980-04-18",
+   "year": 1980,
+   "text": "18 April 1980 (from the UK)",
+   "rule": "first date in Factbook text",
+   "fips": "zi",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  }
+ ]
+}

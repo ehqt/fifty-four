@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "data": "uv run --project pipeline python pipeline/build_map.py && uv run --project pipeline python pipeline/build_peoples.py",
+    "data": "uv run --project pipeline python pipeline/build_map.py && uv run --project pipeline python pipeline/build_peoples.py && python3 -I pipeline/build_independence.py",
     "validate": "python3 -I pipeline/validate.py",
     "dev": "vite",
     "build": "npm run validate && tsc --noEmit && vite build",

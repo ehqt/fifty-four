@@ -37,5 +37,13 @@
       "raw/geoepr-2021/geoepr_2021_geojson/GeoEPR-2021.geojson",
       "raw/epr-tek-2021/tek_2021_csv/TEK-2021.csv"
     ]
+  },
+  "independence.json": {
+    "sources": [
+      "cia-factbook-2026"
+    ],
+    "derived_from": [
+      "raw/cia-factbook-2026/africa"
+    ]
   }
 }
