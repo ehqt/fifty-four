@@ -81,6 +81,52 @@
    "status": "approved"
   },
   {
+   "id": "tgo-1960-independence",
+   "date": "1960-04-27",
+   "year": 1960,
+   "type": "independence",
+   "countries": [
+    "TGO"
+   ],
+   "title": "Togo becomes independent",
+   "sentences": [
+    {
+     "text": "Togo became independent from French-administered UN trusteeship on 27 April 1960.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "id": "ner-1960-independence",
+   "date": "1960-08-03",
+   "year": 1960,
+   "type": "independence",
+   "countries": [
+    "NER"
+   ],
+   "title": "Niger becomes independent",
+   "sentences": [
+    {
+     "text": "Niger became independent from France on 3 August 1960.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
    "id": "sen-1960-independence",
    "date": "1960-08-20",
    "year": 1960,
@@ -150,6 +196,80 @@
    "status": "approved"
   },
   {
+   "id": "tza-1961-tanganyika-independence",
+   "date": "1961-12-09",
+   "year": 1961,
+   "type": "independence",
+   "countries": [
+    "TZA"
+   ],
+   "title": "Tanganyika becomes independent",
+   "sentences": [
+    {
+     "text": "Tanganyika became independent from UK-administered UN trusteeship on 9 December 1961.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "id": "tgo-1963-coup",
+   "date": "1963-01-13",
+   "year": 1963,
+   "type": "coup",
+   "countries": [
+    "TGO"
+   ],
+   "title": "President Sylvanus Olympio killed in a military coup",
+   "sentences": [
+    {
+     "text": "On 13 January 1963, coup leaders including Emmanuel Bodjollé, Étienne Eyadéma and Kléber Dadjo took over government buildings and arrested most of the cabinet in Togo.",
+     "sources": [
+      "wp-1963-togolese-coup"
+     ]
+    },
+    {
+     "text": "Togo's first president, Sylvanus Olympio, was assassinated outside the American embassy in Lomé.",
+     "sources": [
+      "wp-1963-togolese-coup"
+     ]
+    },
+    {
+     "text": "It was the first coup d'état in the French and British colonies of Africa that achieved independence in the 1950s and 1960s.",
+     "sources": [
+      "wp-1963-togolese-coup"
+     ]
+    },
+    {
+     "text": "The coup leaders brought together Nicolas Grunitzky and Antoine Meatchi, exiled opponents of Olympio, to form a new government.",
+     "sources": [
+      "wp-1963-togolese-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1963-togolese-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1963-togolese-coup",
+     "title": "1963 Togolese coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1963_Togolese_coup_d%27%C3%A9tat&oldid=1382978848",
+     "revision": 1382978848,
+     "revision_date": "2026-10-31",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "ken-1963-independence",
    "date": "1963-12-12",
    "year": 1963,
@@ -187,6 +307,81 @@
      "accessed": "2026-11-27"
     }
    ],
+   "status": "approved"
+  },
+  {
+   "id": "tza-1964-zanzibar-revolution",
+   "date": "1964-01-12",
+   "year": 1964,
+   "type": "coup",
+   "countries": [
+    "TZA"
+   ],
+   "title": "Revolution overthrows the Sultan of Zanzibar",
+   "sentences": [
+    {
+     "text": "Zanzibar became independent from the United Kingdom on 10 December 1963.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "The Zanzibar Revolution began on 12 January 1964 and led to the overthrow of the Sultan, Jamshid bin Abdullah, and his mainly Arab government by the island's majority Black African population.",
+     "sources": [
+      "wp-zanzibar-revolution"
+     ]
+    },
+    {
+     "text": "The insurgents carried out a massacre of Arabs and killed Arab and Indian civilians; the death toll is disputed, with estimates ranging from several hundred to 20,000, and an estimated 10,000 people escaped from the island.",
+     "sources": [
+      "wp-zanzibar-revolution"
+     ]
+    },
+    {
+     "text": "Abeid Karume of the Afro-Shirazi Party became the country's new president.",
+     "sources": [
+      "wp-zanzibar-revolution"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-zanzibar-revolution"
+   ],
+   "citations": [
+    {
+     "id": "wp-zanzibar-revolution",
+     "title": "Zanzibar Revolution",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Zanzibar_Revolution&oldid=1388111715",
+     "revision": 1388111715,
+     "revision_date": "2026-11-26",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "tza-1964-union",
+   "date": "1964-04-26",
+   "year": 1964,
+   "type": "other",
+   "countries": [
+    "TZA"
+   ],
+   "title": "Tanganyika and Zanzibar unite",
+   "sentences": [
+    {
+     "text": "On 26 April 1964, Tanganyika united with Zanzibar to form the United Republic of Tanganyika and Zanzibar, which was renamed the United Republic of Tanzania on 29 October 1964.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
    "status": "approved"
   },
   {
@@ -286,6 +481,90 @@
    "status": "approved"
   },
   {
+   "id": "tgo-1967-coup",
+   "date": "1967-01-13",
+   "year": 1967,
+   "type": "coup",
+   "countries": [
+    "TGO"
+   ],
+   "title": "Étienne Eyadéma takes power in a bloodless coup",
+   "sentences": [
+    {
+     "text": "On 13 January 1967, Lieutenant Colonel Étienne Eyadéma, later General Gnassingbé Eyadéma, ousted Togo's second president, Nicolas Grunitzky, in a bloodless coup.",
+     "sources": [
+      "wp-1967-togolese-coup"
+     ]
+    },
+    {
+     "text": "Political parties were banned and all constitutional processes were suspended.",
+     "sources": [
+      "wp-1967-togolese-coup"
+     ]
+    },
+    {
+     "text": "Eyadéma assumed the presidency on 14 April 1967.",
+     "sources": [
+      "wp-1967-togolese-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1967-togolese-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1967-togolese-coup",
+     "title": "1967 Togolese coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1967_Togolese_coup_d%27%C3%A9tat&oldid=1370101337",
+     "revision": 1370101337,
+     "revision_date": "2026-08-19",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "tza-1967-arusha-declaration",
+   "date": "1967-02-05",
+   "year": 1967,
+   "type": "other",
+   "countries": [
+    "TZA"
+   ],
+   "title": "Nyerere issues the Arusha Declaration",
+   "sentences": [
+    {
+     "text": "On 5 February 1967, in the town of Arusha, President Julius Nyerere issued the Arusha Declaration.",
+     "sources": [
+      "wp-arusha-declaration"
+     ]
+    },
+    {
+     "text": "It is known as Tanzania's most prominent political statement of African socialism, 'Ujamaa'.",
+     "sources": [
+      "wp-arusha-declaration"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-arusha-declaration"
+   ],
+   "citations": [
+    {
+     "id": "wp-arusha-declaration",
+     "title": "Arusha Declaration",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Arusha_Declaration&oldid=1369245517",
+     "revision": 1369245517,
+     "revision_date": "2026-08-13",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "nga-1967-civil-war",
    "date": "1967-07-06",
    "year": 1967,
@@ -331,6 +610,51 @@
      "url": "https://en.wikipedia.org/w/index.php?title=Nigerian_Civil_War&oldid=1387610382",
      "revision": 1387610382,
      "revision_date": "2026-11-24",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ner-1974-coup",
+   "date": "1974-04-15",
+   "year": 1974,
+   "type": "coup",
+   "countries": [
+    "NER"
+   ],
+   "title": "Military coup overthrows President Hamani Diori",
+   "sentences": [
+    {
+     "text": "On 15 April 1974, Lieutenant-Colonel Seyni Kountché led a military coup that ended the fourteen-year rule of President Hamani Diori.",
+     "sources": [
+      "wp-1974-nigerien-coup"
+     ]
+    },
+    {
+     "text": "The largely bloodless coup overthrew Niger's first postcolonial government, after the Sahel drought of 1968 to 1972 had aggravated tensions in the single-party government.",
+     "sources": [
+      "wp-1974-nigerien-coup"
+     ]
+    },
+    {
+     "text": "A Supreme Military Council was established on 17 April 1974 with Kountché as president, and the government that followed survived until 1991.",
+     "sources": [
+      "wp-1974-nigerien-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1974-nigerien-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1974-nigerien-coup",
+     "title": "1974 Nigerien coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1974_Nigerien_coup_d%27%C3%A9tat&oldid=1370101519",
+     "revision": 1370101519,
+     "revision_date": "2026-08-19",
      "accessed": "2026-11-28"
     }
    ],
@@ -572,6 +896,90 @@
    "status": "approved"
   },
   {
+   "id": "ner-1993-election",
+   "date": "1993-03-27",
+   "year": 1993,
+   "type": "election",
+   "countries": [
+    "NER"
+   ],
+   "title": "First multi-candidate presidential election since independence",
+   "sentences": [
+    {
+     "text": "Niger held presidential elections on 27 February 1993, with a second round on 27 March, the first multi-candidate presidential elections since independence in 1960.",
+     "sources": [
+      "wp-1993-nigerien-election"
+     ]
+    },
+    {
+     "text": "Mamadou Tandja won the most votes in the first round but lost the second round to Mahamane Ousmane of the Democratic and Social Convention.",
+     "sources": [
+      "wp-1993-nigerien-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1993-nigerien-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-1993-nigerien-election",
+     "title": "1993 Nigerien presidential election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1993_Nigerien_presidential_election&oldid=1348373403",
+     "revision": 1348373403,
+     "revision_date": "2026-04-12",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "tza-1995-election",
+   "date": "1995-10-29",
+   "year": 1995,
+   "type": "election",
+   "countries": [
+    "TZA"
+   ],
+   "title": "First multi-party general elections",
+   "sentences": [
+    {
+     "text": "Tanzania's general elections of 29 October 1995 were the first multi-party general elections after the ban on parties other than Chama Cha Mapinduzi (CCM) was lifted in 1992.",
+     "sources": [
+      "wp-1995-tanzanian-election"
+     ]
+    },
+    {
+     "text": "The National Electoral Commission declared the results null and void because ballots had not reached many polling places, and the elections were re-run on 29 November.",
+     "sources": [
+      "wp-1995-tanzanian-election"
+     ]
+    },
+    {
+     "text": "The CCM retained control, with its candidate Benjamin Mkapa winning the presidential election.",
+     "sources": [
+      "wp-1995-tanzanian-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1995-tanzanian-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-1995-tanzanian-election",
+     "title": "1995 Tanzanian general election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1995_Tanzanian_general_election&oldid=1320516447",
+     "revision": 1320516447,
+     "revision_date": "2025-11-05",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "nga-1999-civilian-rule",
    "date": "1999-05-29",
    "year": 1999,
@@ -689,6 +1097,69 @@
    "status": "approved"
   },
   {
+   "id": "tgo-2005-succession",
+   "date": "2005-02-05",
+   "year": 2005,
+   "type": "other",
+   "countries": [
+    "TGO"
+   ],
+   "title": "President Eyadéma dies and his son Faure Gnassingbé succeeds him",
+   "sentences": [
+    {
+     "text": "Long-time president Gnassingbé Eyadéma died on 5 February 2005, and the military named his son, Faure Gnassingbé, as president, saying it acted to ensure stability.",
+     "sources": [
+      "wp-2005-togolese-election"
+     ]
+    },
+    {
+     "text": "The National Assembly then elected Gnassingbé its president and changed the constitution so that elections would not need to be held within 60 days.",
+     "sources": [
+      "wp-2005-togolese-election"
+     ]
+    },
+    {
+     "text": "Many branded this an unconstitutional coup, holding that the president of the National Assembly should have taken power under the constitution.",
+     "sources": [
+      "wp-2005-togolese-election"
+     ]
+    },
+    {
+     "text": "Under heavy pressure from other countries in the region, Gnassingbé stepped down on 25 February.",
+     "sources": [
+      "wp-2005-togolese-election"
+     ]
+    },
+    {
+     "text": "According to the official results of the election held on 24 April 2005, Gnassingbé won slightly more than 60% of the vote, and violence after the results were announced led thousands to flee into neighbouring countries.",
+     "sources": [
+      "wp-2005-togolese-election"
+     ]
+    },
+    {
+     "text": "Opposition candidate Emmanuel Bob-Akitani declared himself president, claiming to have taken 70% of the vote.",
+     "sources": [
+      "wp-2005-togolese-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2005-togolese-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2005-togolese-election",
+     "title": "2005 Togolese presidential election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2005_Togolese_presidential_election&oldid=1382775368",
+     "revision": 1382775368,
+     "revision_date": "2026-10-30",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "ken-2008-national-accord",
    "date": "2008-02-28",
    "year": 2008,
@@ -735,6 +1206,51 @@
      "revision": 1387852366,
      "revision_date": "2026-11-25",
      "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ner-2010-coup",
+   "date": "2010-02-18",
+   "year": 2010,
+   "type": "coup",
+   "countries": [
+    "NER"
+   ],
+   "title": "Soldiers depose President Mamadou Tandja",
+   "sentences": [
+    {
+     "text": "On 18 February 2010, soldiers attacked the presidential palace in Niamey and captured President Mamadou Tandja.",
+     "sources": [
+      "wp-2010-nigerien-coup"
+     ]
+    },
+    {
+     "text": "The coup followed a year-long political crisis over Tandja's efforts to extend his mandate beyond December 2009, including a constitutional referendum in August 2009 that extended it by three years.",
+     "sources": [
+      "wp-2010-nigerien-coup"
+     ]
+    },
+    {
+     "text": "The soldiers formed the Supreme Council for the Restoration of Democracy, headed by Salou Djibo.",
+     "sources": [
+      "wp-2010-nigerien-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2010-nigerien-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-2010-nigerien-coup",
+     "title": "2010 Nigerien coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2010_Nigerien_coup_d%27%C3%A9tat&oldid=1370102719",
+     "revision": 1370102719,
+     "revision_date": "2026-08-19",
+     "accessed": "2026-11-28"
     }
    ],
    "status": "approved"
@@ -869,6 +1385,57 @@
      "url": "https://en.wikipedia.org/w/index.php?title=2015_Nigerian_general_election&oldid=1388467570",
      "revision": 1388467570,
      "revision_date": "2026-11-28",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ner-2023-coup",
+   "date": "2023-07-26",
+   "year": 2023,
+   "type": "coup",
+   "countries": [
+    "NER"
+   ],
+   "title": "Presidential guard detains President Mohamed Bazoum",
+   "sentences": [
+    {
+     "text": "On 26 July 2023, the presidential guard detained President Mohamed Bazoum, and its commander, General Abdourahamane Tiani, proclaimed himself leader of a military junta.",
+     "sources": [
+      "wp-2023-nigerien-coup"
+     ]
+    },
+    {
+     "text": "The officers said they had toppled the government \"due to the deteriorating security situation and bad governance\".",
+     "sources": [
+      "wp-2023-nigerien-coup"
+     ]
+    },
+    {
+     "text": "It was the fifth military coup since independence from France in 1960, and the first since 2010.",
+     "sources": [
+      "wp-2023-nigerien-coup"
+     ]
+    },
+    {
+     "text": "The West African bloc ECOWAS condemned the coup and threatened military intervention against the junta.",
+     "sources": [
+      "wp-2023-nigerien-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2023-nigerien-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-2023-nigerien-coup",
+     "title": "2023 Nigerien coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2023_Nigerien_coup_d%27%C3%A9tat&oldid=1377214349",
+     "revision": 1377214349,
+     "revision_date": "2026-09-28",
      "accessed": "2026-11-28"
     }
    ],
