@@ -81,6 +81,51 @@
    "status": "approved"
   },
   {
+   "id": "zaf-1960-sharpeville",
+   "date": "1960-03-21",
+   "year": 1960,
+   "type": "other",
+   "countries": [
+    "ZAF"
+   ],
+   "title": "Police open fire on protesters at Sharpeville",
+   "sentences": [
+    {
+     "text": "On 21 March 1960, police opened fire on a crowd outside the police station in Sharpeville who were protesting against apartheid and its pass laws.",
+     "sources": [
+      "wp-sharpeville-massacre"
+     ]
+    },
+    {
+     "text": "About 5,000 people had gathered in response to a call by the Pan-Africanist Congress to leave their pass-books at home.",
+     "sources": [
+      "wp-sharpeville-massacre"
+     ]
+    },
+    {
+     "text": "Apartheid-era police records gave 69 people killed and 180 injured; more recent research has shown that at least 91 people were killed and at least 238 wounded.",
+     "sources": [
+      "wp-sharpeville-massacre"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-sharpeville-massacre"
+   ],
+   "citations": [
+    {
+     "id": "wp-sharpeville-massacre",
+     "title": "Sharpeville massacre",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Sharpeville_massacre&oldid=1387324377",
+     "revision": 1387324377,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "tgo-1960-independence",
    "date": "1960-04-27",
    "year": 1960,
@@ -92,6 +137,35 @@
    "sentences": [
     {
      "text": "Togo became independent from French-administered UN trusteeship on 27 April 1960.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "id": "som-1960-independence",
+   "date": "1960-07-01",
+   "year": 1960,
+   "type": "independence",
+   "countries": [
+    "SOM"
+   ],
+   "title": "Somalia becomes independent",
+   "sentences": [
+    {
+     "text": "British Somaliland became independent from the UK on 26 June 1960, and Italian Somaliland became independent from Italian-administered UN trusteeship on 1 July 1960.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "The two merged on 1 July 1960 to form the Somali Republic.",
      "sources": [
       "cia-factbook-2026"
      ]
@@ -184,6 +258,29 @@
    "sentences": [
     {
      "text": "Nigeria became independent from the United Kingdom on 1 October 1960.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "id": "zaf-1961-republic",
+   "date": "1961-05-31",
+   "year": 1961,
+   "type": "other",
+   "countries": [
+    "ZAF"
+   ],
+   "title": "South Africa declared a republic",
+   "sentences": [
+    {
+     "text": "South Africa was declared a republic on 31 May 1961.",
      "sources": [
       "cia-factbook-2026"
      ]
@@ -616,6 +713,51 @@
    "status": "approved"
   },
   {
+   "id": "som-1969-coup",
+   "date": "1969-10-21",
+   "year": 1969,
+   "type": "coup",
+   "countries": [
+    "SOM"
+   ],
+   "title": "Siad Barre takes power in a military coup",
+   "sentences": [
+    {
+     "text": "After the assassination of President Abdirashid Shermarke, the army under General Siad Barre seized Mogadishu in a bloodless takeover on 21 October 1969.",
+     "sources": [
+      "wp-1969-somali-coup"
+     ]
+    },
+    {
+     "text": "The coup deposed acting President Sheikh Mukhtar Hussein and Prime Minister Mohammad Egal and began 21 years of military rule under Barre.",
+     "sources": [
+      "wp-1969-somali-coup"
+     ]
+    },
+    {
+     "text": "The Somali Republic was replaced by the socialist Somali Democratic Republic, which governed until its collapse in 1991.",
+     "sources": [
+      "wp-1969-somali-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1969-somali-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1969-somali-coup",
+     "title": "1969 Somali coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1969_Somali_coup_d%27%C3%A9tat&oldid=1376717992",
+     "revision": 1376717992,
+     "revision_date": "2026-09-25",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "ner-1974-coup",
    "date": "1974-04-15",
    "year": 1974,
@@ -655,6 +797,154 @@
      "url": "https://en.wikipedia.org/w/index.php?title=1974_Nigerien_coup_d%27%C3%A9tat&oldid=1370101519",
      "revision": 1370101519,
      "revision_date": "2026-08-19",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "eth-1974-revolution",
+   "date": "1974-09-12",
+   "year": 1974,
+   "type": "coup",
+   "countries": [
+    "ETH"
+   ],
+   "title": "Military committee deposes Emperor Haile Selassie",
+   "sentences": [
+    {
+     "text": "The Ethiopian Revolution is generally considered to have begun on 12 January 1974, when soldiers mutinied in Negele Borana, and strikes followed with demands for human rights, social change and agrarian reform.",
+     "sources": [
+      "wp-ethiopian-revolution"
+     ]
+    },
+    {
+     "text": "The Coordinating Committee of the Armed Forces, later called the Derg, formed on 27 June 1974.",
+     "sources": [
+      "wp-ethiopian-revolution"
+     ]
+    },
+    {
+     "text": "On 12 September 1974, the committee arrested Haile Selassie in a coup, which ended the revolution.",
+     "sources": [
+      "wp-ethiopian-revolution"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-ethiopian-revolution"
+   ],
+   "citations": [
+    {
+     "id": "wp-ethiopian-revolution",
+     "title": "Ethiopian Revolution",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ethiopian_Revolution&oldid=1371442307",
+     "revision": 1371442307,
+     "revision_date": "2026-08-26",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "zaf-1976-soweto-uprising",
+   "date": "1976-06-16",
+   "year": 1976,
+   "type": "other",
+   "countries": [
+    "ZAF"
+   ],
+   "title": "Students rise up in Soweto",
+   "sentences": [
+    {
+     "text": "On 16 June 1976, black school children began protests in Soweto against the introduction of Afrikaans as the medium of instruction in black schools.",
+     "sources": [
+      "wp-soweto-uprising"
+     ]
+    },
+    {
+     "text": "An estimated 20,000 students took part, and they were met with police brutality; many were shot and killed.",
+     "sources": [
+      "wp-soweto-uprising"
+     ]
+    },
+    {
+     "text": "The uprising sparked unrest across South Africa, with 575 deaths by the end of February 1977, and 16 June is now a public holiday, Youth Day.",
+     "sources": [
+      "wp-soweto-uprising"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-soweto-uprising"
+   ],
+   "citations": [
+    {
+     "id": "wp-soweto-uprising",
+     "title": "Soweto uprising",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Soweto_uprising&oldid=1383084794",
+     "revision": 1383084794,
+     "revision_date": "2026-10-31",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "eth-1977-ogaden-war",
+   "date": "1977-07",
+   "year": 1977,
+   "type": "war",
+   "countries": [
+    "ETH",
+    "SOM"
+   ],
+   "title": "Ogaden War between Somalia and Ethiopia",
+   "sentences": [
+    {
+     "text": "The Ogaden War was fought between Somalia and Ethiopia from July 1977 to March 1978 over control of the Ogaden region.",
+     "sources": [
+      "wp-ogaden-war"
+     ]
+    },
+    {
+     "text": "Somalia launched an invasion in support of the Western Somali Liberation Front insurgency.",
+     "sources": [
+      "wp-ogaden-war"
+     ]
+    },
+    {
+     "text": "Ethiopia's leader Mengistu held that the Ogaden was an \"integral part\" of Ethiopia, while Somalia's President Barre said he sought self-determination for Somalis under Ethiopian occupation, not annexation.",
+     "sources": [
+      "wp-ogaden-war"
+     ]
+    },
+    {
+     "text": "The Soviet Union withdrew its support for Somalia and backed Ethiopia instead.",
+     "sources": [
+      "wp-ogaden-war"
+     ]
+    },
+    {
+     "text": "On 23 March 1978, the Ethiopian government declared that the last border post had been regained, ending the war.",
+     "sources": [
+      "wp-ogaden-war"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-ogaden-war"
+   ],
+   "citations": [
+    {
+     "id": "wp-ogaden-war",
+     "title": "Ogaden War",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ogaden_War&oldid=1386032750",
+     "revision": 1386032750,
+     "revision_date": "2026-11-16",
      "accessed": "2026-11-28"
     }
    ],
@@ -791,6 +1081,129 @@
      "revision": 1385350702,
      "revision_date": "2026-11-12",
      "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "zaf-1990-mandela-released",
+   "date": "1990-02-11",
+   "year": 1990,
+   "type": "other",
+   "countries": [
+    "ZAF"
+   ],
+   "title": "Nelson Mandela released from prison",
+   "sentences": [
+    {
+     "text": "In February 1990, in his speech at the opening of Parliament, President F. W. de Klerk announced the repeal of the ban on the ANC and other political organisations, and Nelson Mandela's release.",
+     "sources": [
+      "wp-negotiations-end-apartheid"
+     ]
+    },
+    {
+     "text": "Mandela was released on 11 February 1990, after 27 years in prison.",
+     "sources": [
+      "wp-negotiations-end-apartheid"
+     ]
+    },
+    {
+     "text": "The negotiations to end apartheid followed between 1990 and 1993.",
+     "sources": [
+      "wp-negotiations-end-apartheid"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-negotiations-end-apartheid"
+   ],
+   "citations": [
+    {
+     "id": "wp-negotiations-end-apartheid",
+     "title": "Negotiations to end apartheid in South Africa",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Negotiations_to_end_apartheid_in_South_Africa&oldid=1387918091",
+     "revision": 1387918091,
+     "revision_date": "2026-11-26",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "som-1991-barre-overthrown",
+   "date": "1991-01",
+   "year": 1991,
+   "type": "war",
+   "countries": [
+    "SOM"
+   ],
+   "title": "Clan-based rebels overthrow Siad Barre",
+   "sentences": [
+    {
+     "text": "Resistance to the military government of Siad Barre grew in the 1980s, and from 1988 the army fought several armed rebel groups.",
+     "sources": [
+      "wp-somali-civil-war"
+     ]
+    },
+    {
+     "text": "By January 1991, United Somali Congress rebels had toppled Barre's hold on the government.",
+     "sources": [
+      "wp-somali-civil-war"
+     ]
+    },
+    {
+     "text": "The Somali Civil War that grew out of this resistance is ongoing.",
+     "sources": [
+      "wp-somali-civil-war"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-somali-civil-war"
+   ],
+   "citations": [
+    {
+     "id": "wp-somali-civil-war",
+     "title": "Somali Civil War",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Somali_Civil_War&oldid=1387334480",
+     "revision": 1387334480,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "eth-1991-fall-of-the-derg",
+   "date": "1991-05-28",
+   "year": 1991,
+   "type": "war",
+   "countries": [
+    "ETH"
+   ],
+   "title": "Rebel coalition defeats the Derg",
+   "sentences": [
+    {
+     "text": "On 28 May 1991 in Addis Ababa, the rebel coalition Ethiopian People's Revolutionary Democratic Front (EPRDF) defeated the ruling military junta, the Derg, ending the Ethiopian Civil War.",
+     "sources": [
+      "wp-fall-of-the-derg"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-fall-of-the-derg"
+   ],
+   "citations": [
+    {
+     "id": "wp-fall-of-the-derg",
+     "title": "Fall of the Derg regime",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Fall_of_the_Derg_regime&oldid=1380406818",
+     "revision": 1380406818,
+     "revision_date": "2026-10-15",
+     "accessed": "2026-11-28"
     }
    ],
    "status": "approved"
@@ -935,6 +1348,76 @@
    "status": "approved"
   },
   {
+   "id": "eth-1993-eritrea-independence",
+   "date": "1993-05-24",
+   "year": 1993,
+   "type": "independence",
+   "countries": [
+    "ETH",
+    "ERI"
+   ],
+   "title": "Eritrea becomes independent from Ethiopia",
+   "sentences": [
+    {
+     "text": "Eritrea became independent from Ethiopia on 24 May 1993.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "id": "zaf-1994-election",
+   "date": "1994-04-27",
+   "year": 1994,
+   "type": "election",
+   "countries": [
+    "ZAF"
+   ],
+   "title": "First election in which citizens of all races could vote",
+   "sentences": [
+    {
+     "text": "The general elections of 26 to 29 April 1994 were the first in South Africa in which citizens of all races could vote.",
+     "sources": [
+      "wp-1994-south-african-election"
+     ]
+    },
+    {
+     "text": "The CIA World Factbook dates majority rule to 27 April 1994.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "The African National Congress won 62 percent of the vote, and the new National Assembly elected Nelson Mandela as President, the country's first black chief executive.",
+     "sources": [
+      "wp-1994-south-african-election"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-1994-south-african-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-1994-south-african-election",
+     "title": "1994 South African general election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1994_South_African_general_election&oldid=1375901580",
+     "revision": 1375901580,
+     "revision_date": "2026-09-20",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "tza-1995-election",
    "date": "1995-10-29",
    "year": 1995,
@@ -974,6 +1457,70 @@
      "url": "https://en.wikipedia.org/w/index.php?title=1995_Tanzanian_general_election&oldid=1320516447",
      "revision": 1320516447,
      "revision_date": "2025-11-05",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "eth-1998-eritrean-war",
+   "date": "1998-05-06",
+   "year": 1998,
+   "type": "war",
+   "countries": [
+    "ETH",
+    "ERI"
+   ],
+   "title": "War between Ethiopia and Eritrea",
+   "sentences": [
+    {
+     "text": "Disagreements about where the new border between Eritrea and Ethiopia should be led relations to deteriorate, and eventually to full-scale war.",
+     "sources": [
+      "wp-eritrean-ethiopian-war"
+     ]
+    },
+    {
+     "text": "On 6 May 1998, after armed incidents in which several Eritrean officials were killed near Badme, an Eritrean mechanised force entered the Badme region, and on 13 May the Ethiopian parliament declared war on Eritrea.",
+     "sources": [
+      "wp-eritrean-ethiopian-war"
+     ]
+    },
+    {
+     "text": "Accounts differ on who started the war: Eritrea said it began with an unprovoked Ethiopian attack, while Ethiopia accused Eritrea of invading and occupying disputed border areas.",
+     "sources": [
+      "wp-eritrean-ethiopian-war"
+     ]
+    },
+    {
+     "text": "The two countries reportedly suffered between 70,000 and 300,000 deaths combined, and 600,000 people were displaced.",
+     "sources": [
+      "wp-eritrean-ethiopian-war"
+     ]
+    },
+    {
+     "text": "The war officially ended with the Algiers Agreement on 12 December 2000, but the border conflict continued for nearly two decades.",
+     "sources": [
+      "wp-eritrean-ethiopian-war"
+     ]
+    },
+    {
+     "text": "A border ruling awarded some territory to each side, including Badme to Eritrea, and in 2018 Ethiopia agreed to fully implement the peace treaty.",
+     "sources": [
+      "wp-eritrean-ethiopian-war"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-eritrean-ethiopian-war"
+   ],
+   "citations": [
+    {
+     "id": "wp-eritrean-ethiopian-war",
+     "title": "Eritrean–Ethiopian War",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Eritrean%E2%80%93Ethiopian_War&oldid=1386602309",
+     "revision": 1386602309,
+     "revision_date": "2026-11-19",
      "accessed": "2026-11-28"
     }
    ],
@@ -1385,6 +1932,63 @@
      "url": "https://en.wikipedia.org/w/index.php?title=2015_Nigerian_general_election&oldid=1388467570",
      "revision": 1388467570,
      "revision_date": "2026-11-28",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "eth-2020-tigray-war",
+   "date": "2020-11-03",
+   "year": 2020,
+   "type": "war",
+   "countries": [
+    "ETH"
+   ],
+   "title": "War in Tigray",
+   "sentences": [
+    {
+     "text": "The Tigray war, from 3 November 2020 to 3 November 2022, was fought mainly in Ethiopia's Tigray Region between forces allied with the federal government and Eritrea on one side and the Tigray People's Liberation Front (TPLF) on the other.",
+     "sources": [
+      "wp-tigray-war"
+     ]
+    },
+    {
+     "text": "After years of rising tensions, fighting began when TPLF forces attacked the Northern Command headquarters of the Ethiopian National Defense Force.",
+     "sources": [
+      "wp-tigray-war"
+     ]
+    },
+    {
+     "text": "The TPLF said the attack was carried out in self-defence or pre-emptive self-defence, and Prime Minister Abiy Ahmed described the federal counterattack as a \"law enforcement operation\".",
+     "sources": [
+      "wp-tigray-war"
+     ]
+    },
+    {
+     "text": "Estimates of the death toll vary widely, from about 100,000 to as many as 800,000.",
+     "sources": [
+      "wp-tigray-war"
+     ]
+    },
+    {
+     "text": "On 2 November 2022, the Ethiopian government and Tigrayan leaders signed a peace accord mediated by the African Union; Eritrea was not a party to it.",
+     "sources": [
+      "wp-tigray-war"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-tigray-war"
+   ],
+   "citations": [
+    {
+     "id": "wp-tigray-war",
+     "title": "Tigray war",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tigray_war&oldid=1388154749",
+     "revision": 1388154749,
+     "revision_date": "2026-11-26",
      "accessed": "2026-11-28"
     }
    ],
