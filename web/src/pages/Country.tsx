@@ -18,7 +18,7 @@ import {
   type PeoplesData,
   type SnapshotData,
 } from "../data";
-import { href, onLinkClick } from "../router";
+import { href, onLinkClick, useTitle } from "../router";
 import { Reading } from "./Reading";
 
 type Loaded = { map: MapData; snapshot: SnapshotData; events: EventsData; peoples: PeoplesData; connections: ConnectionsData; texts: Map<string, CountryText> };
@@ -35,6 +35,8 @@ export function CountryPage({ iso3 }: { iso3: string }) {
       () => setD("error"),
     );
   }, []);
+  const pageName = d && d !== "error" ? d.map.countries.features.find((f) => f.properties.iso3 === iso3)?.properties.name_long ?? null : null;
+  useTitle(pageName);
   if (d === "error") return <Reading><h1>Country</h1><p>The data failed to load.</p></Reading>;
   if (!d) return <Reading><p>Loading…</p></Reading>;
 

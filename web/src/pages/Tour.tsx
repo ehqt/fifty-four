@@ -11,7 +11,7 @@ import {
   type Tour,
 } from "../data";
 import { MapView } from "../map/MapView";
-import { href, onLinkClick } from "../router";
+import { href, onLinkClick, useTitle } from "../router";
 import type { Selection } from "../state/url";
 import { Reading } from "./Reading";
 
@@ -25,35 +25,6 @@ function toSelection(sel: string | null): Selection {
 
 function Link({ to, children }: { to: string; children: React.ReactNode }) {
   return <a href={href(to)} onClick={onLinkClick(to)}>{children}</a>;
-}
-
-export function ToursIndexPage() {
-  const [tours, setTours] = useState<Tour[] | null>(null);
-  useEffect(() => {
-    loadTours().then(setTours, () => setTours([]));
-  }, []);
-  return (
-    <Reading>
-      <h1>Guided tours</h1>
-      <p>Short walks across the map. Each step moves the map and shows one sourced caption.</p>
-      {tours === null ? (
-        <p>Loading…</p>
-      ) : tours.length === 0 ? (
-        <p>[placeholder] Tours are being written.</p>
-      ) : (
-        <ul className="kin-list">
-          {tours.map((t) => (
-            <li key={t.slug}>
-              <Link to={`/tour/${t.slug}`}>{t.title}</Link>
-              <span>
-                {t.steps.length} steps{t.status !== "approved" ? ` · ${t.status}: not yet reviewed` : ""}
-              </span>
-            </li>
-          ))}
-        </ul>
-      )}
-    </Reading>
-  );
 }
 
 const readStep = () => Math.max(0, (Number(new URLSearchParams(window.location.search).get("step")) || 1) - 1);
@@ -96,6 +67,7 @@ export function TourPage({ slug }: { slug: string }) {
     return () => window.removeEventListener("keydown", onKey);
   });
 
+  useTitle(t?.title ?? null);
   const s = t?.steps[index];
   const selection = useMemo(() => toSelection(s?.sel ?? null), [s?.sel]);
   if (tour === "missing") {

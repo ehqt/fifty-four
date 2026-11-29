@@ -302,3 +302,11 @@ button { font: inherit; }
 @media (max-width: 720px) {
   .tour-card { left: 0; right: 0; bottom: 0; width: auto; border-radius: 12px 12px 0 0; max-height: 55%; }
 }
+
+/* Phone: event markers shrink to dots (the title stays in aria-label and the panel);
+   the disabled "Stories" item leaves the crowded nav. */
+@media (max-width: 720px) {
+  .event-marker:not(.is-selected) { font-size: 0; width: 22px; height: 22px; padding: 0; }
+  .event-marker:not(.is-selected)::before { left: 6.5px; }
+  .nav span { display: none; }
+}

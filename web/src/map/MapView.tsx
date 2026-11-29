@@ -84,6 +84,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const labelsRef = useRef<Map<string, HTMLDivElement>>(new Map());
+  const layoutLabels = useRef<() => void>(() => {});
   const marked = useRef<{ target: FeatureIdentifier; key: string }[]>([]);
   const lensRef = useRef(lens);
   lensRef.current = lens;
@@ -158,7 +159,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
         },
       });
 
-      addLabels(map, data, labelsRef.current);
+      layoutLabels.current = addLabels(map, data, labelsRef.current);
       wireInteraction(map, onSelectRef, lensRef);
       setReady(true);
     });
@@ -325,12 +326,13 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
     labelsRef.current.forEach((el, iso3) =>
       el.classList.toggle("is-selected", selection?.kind === "country" && selection.id === iso3),
     );
+    layoutLabels.current();
   }, [selection, ready, peoples, peoplesReady]);
 
   return <div ref={container} className="map" role="region" aria-label="Map of Africa. Select a country, contested area or group." />;
 }
 
-function addLabels(map: maplibregl.Map, data: MapData, labels: Map<string, HTMLDivElement>) {
+function addLabels(map: maplibregl.Map, data: MapData, labels: Map<string, HTMLDivElement>): () => void {
   for (const f of data.countries.features) {
     const { iso3, name, label_x, label_y, labelrank } = f.properties;
     const el = document.createElement("div");
@@ -340,15 +342,33 @@ function addLabels(map: maplibregl.Map, data: MapData, labels: Map<string, HTMLD
     labels.set(iso3, el);
     new maplibregl.Marker({ element: el }).setLngLat([label_x, label_y]).addTo(map);
   }
+  const points = new Map(data.countries.features.map((f) => [f.properties.iso3, [f.properties.label_x, f.properties.label_y] as [number, number]]));
+  // Show labels in order of prominence (selected first, then Natural Earth's LABELRANK,
+  // lower = more prominent) and drop any that would overlap one already shown.
   const update = () => {
     const z = map.getZoom();
-    labels.forEach((el) => {
-      // Natural Earth's LABELRANK: lower = more prominent.
-      el.style.display = Number(el.dataset.rank) <= z + 0.6 ? "" : "none";
-    });
+    const order = [...labels.entries()].sort(([, a], [, b]) =>
+      Number(b.classList.contains("is-selected")) - Number(a.classList.contains("is-selected")) ||
+      Number(a.dataset.rank) - Number(b.dataset.rank));
+    const placed: { l: number; r: number; t: number; b: number }[] = [];
+    for (const [iso3, el] of order) {
+      if (Number(el.dataset.rank) > z + 0.6 && !el.classList.contains("is-selected")) {
+        el.style.visibility = "hidden";
+        continue;
+      }
+      const p = map.project(points.get(iso3)!);
+      const w = (el.dataset.w ? Number(el.dataset.w) : (el.dataset.w = String(el.offsetWidth || el.textContent!.length * 6), Number(el.dataset.w))) + 6;
+      const box = { l: p.x - w / 2, r: p.x + w / 2, t: p.y - 9, b: p.y + 9 };
+      const hit = placed.some((o) => box.l < o.r && box.r > o.l && box.t < o.b && box.b > o.t);
+      el.style.visibility = hit ? "hidden" : "visible";
+      if (!hit) placed.push(box);
+    }
   };
+  map.on("zoomend", update);
+  map.on("moveend", update);
   map.on("zoom", update);
   update();
+  return update;
 }
 
 function wireInteraction(

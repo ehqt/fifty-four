@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { isPlaceholder, loadMapData, loadPeoples, linkTitle, type MapData, type PeoplesData } from "../data";
-import { href, onLinkClick } from "../router";
+import { href, onLinkClick, useTitle } from "../router";
 import { Reading } from "./Reading";
 
 function useData(): { map: MapData; peoples: PeoplesData } | null | "error" {
@@ -64,6 +64,8 @@ export function PeoplesIndexPage() {
 
 export function PeoplePage({ id }: { id: string }) {
   const d = useData();
+  const found = d && d !== "error" ? d.peoples.links.get(id) : undefined;
+  useTitle(d && d !== "error" && found ? linkTitle(d.peoples, found) : null);
   if (d === "error") return <Reading><h1>People</h1><p>The data failed to load.</p></Reading>;
   if (!d) return <Reading><h1>People</h1><p>Loading…</p></Reading>;
   const { map, peoples } = d;

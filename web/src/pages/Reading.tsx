@@ -58,7 +58,13 @@ export function AboutPage() {
       </p>
 
       <h2>Methods</h2>
-      <p>[placeholder]</p>
+      <p>
+        Every figure and sentence on the site cites a source. Data comes from the datasets above and is rebuilt by a
+        small open pipeline. Written texts (events, country summaries, tours and contested-area notes) cite pinned
+        revisions of Wikipedia articles (CC BY-SA 4.0) or the CIA World Factbook, and each text lists its sources.
+        Every text is drafted, then checked sentence by sentence against its sources by a separate reviewer, then
+        approved by the editor before it is published. The build refuses any text that is unsourced or unapproved.
+      </p>
 
       <h3>Independence slider</h3>
       <p>
@@ -90,7 +96,11 @@ export function AboutPage() {
       </p>
 
       <h2>Corrections and takedowns</h2>
-      <p>[placeholder]</p>
+      <p>
+        To report an error, or to ask for something to be removed, open an issue at{" "}
+        <a href="https://github.com/ehqt/fifty-four/issues">github.com/ehqt/fifty-four/issues</a>. Corrections and
+        takedown requests are handled within days, and corrected texts go through the same checks as new ones.
+      </p>
     </Reading>
   );
 }

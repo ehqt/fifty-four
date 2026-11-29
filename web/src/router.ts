@@ -61,3 +61,10 @@ export function onLinkClick(path: string) {
     navigate(path);
   };
 }
+
+/** Keep the tab title in step with client-side navigation (static pages set it on first load). */
+export function useTitle(title: string | null): void {
+  useEffect(() => {
+    if (title) document.title = title === "Fifty-Four" ? "Fifty-Four · Modern Africa, mapped" : `${title} · Fifty-Four`;
+  }, [title]);
+}
