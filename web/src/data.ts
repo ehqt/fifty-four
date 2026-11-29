@@ -184,3 +184,54 @@ export function formatEventDate(date: string): string {
   }
   return date;
 }
+
+// Country snapshot (as of the snapshot year): capital from the CIA Factbook,
+// indicators from World Bank WDI. One record per figure; "[placeholder]" when unsourced.
+
+export type SnapshotField = { key: string; label: string; unit: string | null; indicator?: string };
+export type SnapshotFact = {
+  id: string;
+  iso3: string;
+  field: string;
+  value: number | string;
+  year: number | null;
+  indicator?: string;
+  sources: string[];
+};
+export type SnapshotData = { year: number; fields: SnapshotField[]; byCountry: Map<string, Map<string, SnapshotFact>> };
+
+let snapshotCache: Promise<SnapshotData> | null = null;
+
+export function loadSnapshot(): Promise<SnapshotData> {
+  snapshotCache ??= fetch(url("snapshot.json"))
+    .then((r) => r.json() as Promise<{ snapshot_year: number; fields: SnapshotField[]; facts: SnapshotFact[] }>)
+    .then((d) => {
+      const byCountry = new Map<string, Map<string, SnapshotFact>>();
+      for (const f of d.facts) {
+        if (!byCountry.has(f.iso3)) byCountry.set(f.iso3, new Map());
+        byCountry.get(f.iso3)!.set(f.field, f);
+      }
+      return { year: d.snapshot_year, fields: d.fields, byCountry };
+    });
+  return snapshotCache;
+}
+
+/** "57.5 million", "32%", "US$2,363"; placeholders pass through. */
+export function formatFact(fact: SnapshotFact | undefined): string {
+  if (!fact) return "[placeholder]";
+  const v = fact.value;
+  if (typeof v === "string") return v;
+  switch (fact.field) {
+    case "population":
+      return v >= 1e6 ? `${(v / 1e6).toLocaleString("en-GB", { maximumFractionDigits: 1 })} million` : v.toLocaleString("en-GB");
+    case "gdp_per_person":
+      return `US$${Math.round(v).toLocaleString("en-GB")}`;
+    case "median_age":
+      return `${v.toLocaleString("en-GB", { maximumFractionDigits: 1 })} years`;
+    case "urban":
+    case "internet":
+      return `${Math.round(v)}%`;
+    default:
+      return v.toLocaleString("en-GB");
+  }
+}

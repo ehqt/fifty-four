@@ -57,7 +57,7 @@ def fetch(source: dict, lock: dict) -> None:
             digest = hashlib.sha256("\n".join(parts).encode()).hexdigest()
             size = sum((dest / n).stat().st_size for n in dl["files"])
         else:
-            archive = download(dl["url"], dest / Path(dl["url"]).name)
+            archive = download(dl["url"], dest / dl.get("filename", Path(dl["url"]).name))
             digest = hashlib.sha256(archive.read_bytes()).hexdigest()
             size = archive.stat().st_size
             if archive.suffix == ".zip":

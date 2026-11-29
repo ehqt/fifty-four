@@ -67,6 +67,14 @@ export function AboutPage() {
         independence date, so it is shown as independent throughout.
       </p>
 
+      <h3>Country snapshot</h3>
+      <p>
+        Each country page shows figures as of {SNAPSHOT_YEAR}. Population, urban share, GDP per person and internet
+        use come from the World Bank's World Development Indicators (CC BY 4.0); capitals and median age from the
+        final CIA World Factbook. Where a {SNAPSHOT_YEAR} figure is missing we show the latest from 2020 on, with its
+        year in brackets; anything older is left as a placeholder.
+      </p>
+
       <h3>Peoples vs borders</h3>
       <p>
         Group areas come from GeoEPR 2021 and cross-border links from EPR-TEK 2021, both from ETH Zurich's Ethnic
@@ -103,16 +111,6 @@ export function DisputesPage() {
           <p>{d.note}</p>
         </section>
       ))}
-    </Reading>
-  );
-}
-
-export function CountryPage({ iso3 }: { iso3: string }) {
-  return (
-    <Reading>
-      <h1>{iso3}</h1>
-      <p>Country pages are in progress. [placeholder]</p>
-      <p><a href={href(`/?sel=country:${iso3}`)} onClick={onLinkClick(`/?sel=country:${iso3}`)}>See it on the map</a></p>
     </Reading>
   );
 }

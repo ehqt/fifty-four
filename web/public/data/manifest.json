@@ -45,5 +45,18 @@
     "derived_from": [
       "raw/cia-factbook-2026/africa"
     ]
+  },
+  "snapshot.json": {
+    "sources": [
+      "cia-factbook-2026",
+      "wb-wdi"
+    ],
+    "derived_from": [
+      "raw/cia-factbook-2026/africa",
+      "raw/wb-wdi/SP.POP.TOTL",
+      "raw/wb-wdi/SP.URB.TOTL.IN.ZS",
+      "raw/wb-wdi/NY.GDP.PCAP.CD",
+      "raw/wb-wdi/IT.NET.USER.ZS"
+    ]
   }
 }

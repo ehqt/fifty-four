@@ -12,7 +12,8 @@ import { createRoot } from "react-dom/client";
 import { TopBar } from "./components/Chrome";
 import { MapPage } from "./pages/MapPage";
 import { PeoplePage, PeoplesIndexPage } from "./pages/Peoples";
-import { AboutPage, CountryPage, DisputesPage, NotFoundPage } from "./pages/Reading";
+import { CountryPage } from "./pages/Country";
+import { AboutPage, DisputesPage, NotFoundPage } from "./pages/Reading";
 import { useRoute } from "./router";
 
 function App() {

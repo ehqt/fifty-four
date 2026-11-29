@@ -241,3 +241,25 @@ button { font: inherit; }
 .citations a { color: var(--text-muted); text-decoration: underline; }
 .timebar .event-ticks { position: relative; height: 8px; margin: 0 8px -2px; }
 .timebar .event-ticks span { position: absolute; top: 0; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--peoples-soft); }
+
+/* Country page */
+.reading .kicker.country { color: var(--country); }
+.snapshot { margin: 24px 0 8px; padding: 20px; border: 1px solid #d5dad4; border-radius: 8px; background: #fff; }
+.snapshot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px 24px; margin: 0; }
+.snapshot-grid dt { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+.snapshot-grid dd { margin: 4px 0 0; font-family: var(--font-head); font-size: 18px; color: var(--ink); overflow-wrap: anywhere; }
+.fact-year { font-family: var(--font-body, inherit); font-size: 13px; color: var(--ink-soft); }
+.reading .snapshot-note { font-size: 13px; line-height: 1.55; margin-top: 14px; }
+.timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid #d5dad4; }
+.timeline > li { position: relative; padding: 0 0 24px 20px; }
+.timeline > li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--country); }
+.timeline-date { font-size: 13px; font-weight: 600; color: var(--country); }
+.timeline h3 { font-family: var(--font-head); font-size: 18px; margin: 2px 0 6px; }
+.reading .timeline h3 a { color: var(--ink); text-decoration: none; }
+.reading .timeline h3 a:hover { text-decoration: underline; }
+.reading .timeline .citations { font-size: 12px; margin: 4px 0 0; padding-left: 20px; }
+.reading .timeline .citations li { font-size: 12px; line-height: 1.5; }
+.reading .timeline sup { font-size: 10px; color: var(--ink-soft); }
+.kin-list { list-style: none; padding: 0; margin: 0; }
+.kin-list li { display: flex; flex-direction: column; padding: 10px 0; border-bottom: 1px solid #d5dad4; }
+.reading .kin-list span { font-size: 14px; color: var(--ink-soft); }

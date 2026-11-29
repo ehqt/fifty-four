@@ -1,5 +1,5 @@
-import type { EventsData, KinLink, MapData, MapEvent, PeoplesData } from "../data";
-import { formatDate, formatEventDate, isPlaceholder, linkTitle } from "../data";
+import type { EventsData, KinLink, MapData, MapEvent, PeoplesData, SnapshotData } from "../data";
+import { formatDate, formatEventDate, formatFact, isPlaceholder, linkTitle } from "../data";
 import { href, onLinkClick } from "../router";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
@@ -7,13 +7,14 @@ type Props = {
   data: MapData;
   peoples: PeoplesData | null;
   events: EventsData | null;
+  snapshot: SnapshotData | null;
   lens: Lens;
   selection: Selection;
   onSelect: (sel: Selection) => void;
   onClose: () => void;
 };
 
-export function SidePanel({ data, peoples, events, lens, selection, onSelect, onClose }: Props) {
+export function SidePanel({ data, peoples, events, snapshot, lens, selection, onSelect, onClose }: Props) {
   if (!selection) return null;
   const countryName = (iso3: string) =>
     data.countries.features.find((f) => f.properties.iso3 === iso3)?.properties.name ?? iso3;
@@ -53,8 +54,8 @@ export function SidePanel({ data, peoples, events, lens, selection, onSelect, on
         <div>
           <div className="section-label">SNAPSHOT</div>
           <dl className="facts">
-            <dt>Capital</dt><dd>[placeholder]</dd>
-            <dt>Population</dt><dd>[placeholder]</dd>
+            <dt>Capital</dt><dd>{formatFact(snapshot?.byCountry.get(c.iso3)?.get("capital"))}</dd>
+            <dt>Population</dt><dd>{formatFact(snapshot?.byCountry.get(c.iso3)?.get("population"))}</dd>
             <dt>Independence</dt><dd>{ind?.date ? formatDate(ind.date) : ind ? "No colonial independence date" : "[placeholder]"}</dd>
           </dl>
           {ind && (
@@ -62,7 +63,9 @@ export function SidePanel({ data, peoples, events, lens, selection, onSelect, on
               Independence, as the CIA World Factbook gives it: “{ind.text}”
             </p>
           )}
-          <p className="as-of" style={{ marginTop: 10 }}>As of {SNAPSHOT_YEAR}</p>
+          <p className="as-of" style={{ marginTop: 10 }}>
+            As of {SNAPSHOT_YEAR}. Capital: CIA World Factbook. Population: World Bank WDI.
+          </p>
         </div>
         {groups && (
           <div>

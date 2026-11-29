@@ -58,5 +58,29 @@
     "bytes": 799734,
     "sha256": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139",
     "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip"
+  },
+  "wb-wdi/IT.NET.USER.ZS": {
+    "accessed": "2026-11-29",
+    "bytes": 692014,
+    "sha256": "054fa3dc2e931b5fb92ca5c20ae29e34d1d57a87c6b364dbb7d5e608d1fdbeeb",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&date=2015:2025&per_page=20000"
+  },
+  "wb-wdi/NY.GDP.PCAP.CD": {
+    "accessed": "2026-11-29",
+    "bytes": 652675,
+    "sha256": "6b00757607667461712797713c60377197aea8523fb32f699941c455bfc209cf",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2015:2025&per_page=20000"
+  },
+  "wb-wdi/SP.POP.TOTL": {
+    "accessed": "2026-11-29",
+    "bytes": 588710,
+    "sha256": "9742c9aeaaed337bc05f628d7be5ecf704e720639adbaa74264acb9ad00dfa77",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2015:2025&per_page=20000"
+  },
+  "wb-wdi/SP.URB.TOTL.IN.ZS": {
+    "accessed": "2026-11-29",
+    "bytes": 696193,
+    "sha256": "46b61c4c96d81d72879169358faeb419642101cf14c27aed2b80622dcbe21566",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2015:2025&per_page=20000"
   }
 }

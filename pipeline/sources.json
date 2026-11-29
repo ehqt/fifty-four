@@ -47,7 +47,7 @@
       "license_url": "https://github.com/factbook/factbook.json/blob/master/LICENSE.md",
       "attribution": "The World Factbook, Central Intelligence Agency (public domain), final edition January 2026, as mirrored by factbook.json.",
       "redistribute": "yes",
-      "notes": "The CIA stopped publishing the Factbook on 2026-02-04. Pinned to mirror commit 783ed27 (auto-update week 4, 2026-01-22), the last data update. Used for independence dates (Government > Independence). Files are named by FIPS 10-4 codes, not ISO.",
+      "notes": "The CIA stopped publishing the Factbook on 2026-02-04. Pinned to mirror commit 783ed27 (auto-update week 4, 2026-01-22), the last data update. Used for independence dates (Government > Independence), capitals (Government > Capital) and median age (People and Society > Median age, 2025 est.). Files are named by FIPS 10-4 codes, not ISO.",
       "downloads": [
         {
           "name": "africa",
@@ -121,8 +121,29 @@
       "license_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
       "attribution": "The World Bank: World Development Indicators: <data source per indicator>.",
       "redistribute": "yes",
-      "notes": "Check each indicator's metadata; third-party indicators may not be redistributable.",
-      "downloads": []
+      "notes": "Check each indicator's metadata; third-party indicators may not be redistributable. Indicators used (all CC BY 4.0 per their metadata, 2026-11-29): SP.POP.TOTL (from UN WPP), SP.URB.TOTL.IN.ZS (UN WUP), NY.GDP.PCAP.CD, IT.NET.USER.ZS (ITU). The API serves the current release; the lock records the sha256 of what we built from.",
+      "downloads": [
+        {
+          "name": "SP.POP.TOTL",
+          "filename": "SP.POP.TOTL.json",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2015:2025&per_page=20000"
+        },
+        {
+          "name": "SP.URB.TOTL.IN.ZS",
+          "filename": "SP.URB.TOTL.IN.ZS.json",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2015:2025&per_page=20000"
+        },
+        {
+          "name": "NY.GDP.PCAP.CD",
+          "filename": "NY.GDP.PCAP.CD.json",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2015:2025&per_page=20000"
+        },
+        {
+          "name": "IT.NET.USER.ZS",
+          "filename": "IT.NET.USER.ZS.json",
+          "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&date=2015:2025&per_page=20000"
+        }
+      ]
     },
     {
       "id": "un-wpp-2024",
@@ -132,7 +153,7 @@
       "license_url": "https://desapublications.un.org/publications/world-population-prospects-2024-summary-results",
       "attribution": "United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024.",
       "redistribute": "pending",
-      "notes": "Confirm the license on the dataset download page before use.",
+      "notes": "Confirm the license on the dataset download page before use. Checked 2026-11-29: the WPP site, data portal and publication page state no license for the data files (only generic un.org footer terms), so median age comes from the CIA Factbook instead (docs/decisions/0004-country-snapshot.md).",
       "downloads": []
     },
     {

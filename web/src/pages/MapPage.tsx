@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { LensBar, Legend, TimeBar } from "../components/Chrome";
 import { SidePanel } from "../components/SidePanel";
-import { isIndependent, loadEvents, loadMapData, loadPeoples, type EventsData, type MapData, type PeoplesData } from "../data";
+import { isIndependent, loadEvents, loadMapData, loadPeoples, loadSnapshot, type EventsData, type MapData, type PeoplesData, type SnapshotData } from "../data";
 import { MapView } from "../map/MapView";
 import { useMapState, type Lens } from "../state/url";
 
@@ -17,11 +17,13 @@ export function MapPage() {
   const [data, setData] = useState<MapData | null>(null);
   const [peoples, setPeoples] = useState<PeoplesData | null>(null);
   const [events, setEvents] = useState<EventsData | null>(null);
+  const [snapshot, setSnapshot] = useState<SnapshotData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [state, update] = useMapState();
 
   useEffect(() => {
     loadMapData().then(setData, (e: unknown) => setError(String(e)));
+    loadSnapshot().then(setSnapshot, () => setSnapshot(null));
     loadEvents().then((ev) => {
       setEvents(ev);
       // An event link (?sel=event:id) opens on that event's year.
@@ -81,6 +83,7 @@ export function MapPage() {
             data={data}
             peoples={peoples}
             events={events}
+            snapshot={snapshot}
             lens={state.lens}
             selection={state.sel}
             onSelect={(sel) => update({ sel })}

@@ -1,0 +1,3485 @@
+{
+ "snapshot_year": 2025,
+ "fields": [
+  {
+   "key": "capital",
+   "label": "Capital",
+   "unit": null
+  },
+  {
+   "key": "population",
+   "label": "Population",
+   "unit": "people",
+   "indicator": "SP.POP.TOTL"
+  },
+  {
+   "key": "urban",
+   "label": "Urban population",
+   "unit": "% of total",
+   "indicator": "SP.URB.TOTL.IN.ZS"
+  },
+  {
+   "key": "gdp_per_person",
+   "label": "GDP per person",
+   "unit": "current US$",
+   "indicator": "NY.GDP.PCAP.CD"
+  },
+  {
+   "key": "internet",
+   "label": "Internet use",
+   "unit": "% of population",
+   "indicator": "IT.NET.USER.ZS"
+  },
+  {
+   "key": "median_age",
+   "label": "Median age",
+   "unit": "years"
+  }
+ ],
+ "facts": [
+  {
+   "id": "AGO/capital",
+   "iso3": "AGO",
+   "field": "capital",
+   "value": "Luanda",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "AGO/population",
+   "iso3": "AGO",
+   "field": "population",
+   "value": 39040039,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "AGO/urban",
+   "iso3": "AGO",
+   "field": "urban",
+   "value": 71.4615915176085,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "AGO/gdp_per_person",
+   "iso3": "AGO",
+   "field": "gdp_per_person",
+   "value": 3129.47662331063,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "AGO/internet",
+   "iso3": "AGO",
+   "field": "internet",
+   "value": 40.70479965,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "AGO/median_age",
+   "iso3": "AGO",
+   "field": "median_age",
+   "value": 16.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BDI/capital",
+   "iso3": "BDI",
+   "field": "capital",
+   "value": "Gitega (political capital), Bujumbura (commercial capital)",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BDI/population",
+   "iso3": "BDI",
+   "field": "population",
+   "value": 14390003,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BDI/urban",
+   "iso3": "BDI",
+   "field": "urban",
+   "value": 25.6870184681663,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BDI/gdp_per_person",
+   "iso3": "BDI",
+   "field": "gdp_per_person",
+   "value": 233.823013385395,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BDI/internet",
+   "iso3": "BDI",
+   "field": "internet",
+   "value": 8.595999718,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BDI/median_age",
+   "iso3": "BDI",
+   "field": "median_age",
+   "value": 17.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BEN/capital",
+   "iso3": "BEN",
+   "field": "capital",
+   "value": "Porto-Novo (constitutional capital); Cotonou (seat of government)",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BEN/population",
+   "iso3": "BEN",
+   "field": "population",
+   "value": 14814460,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BEN/urban",
+   "iso3": "BEN",
+   "field": "urban",
+   "value": 53.3620073968188,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BEN/gdp_per_person",
+   "iso3": "BEN",
+   "field": "gdp_per_person",
+   "value": 1658.27312662991,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BEN/internet",
+   "iso3": "BEN",
+   "field": "internet",
+   "value": 33.98379898,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BEN/median_age",
+   "iso3": "BEN",
+   "field": "median_age",
+   "value": 17.2,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BFA/capital",
+   "iso3": "BFA",
+   "field": "capital",
+   "value": "Ouagadougou",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BFA/population",
+   "iso3": "BFA",
+   "field": "population",
+   "value": 24074580,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BFA/urban",
+   "iso3": "BFA",
+   "field": "urban",
+   "value": 28.9226360719085,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BFA/gdp_per_person",
+   "iso3": "BFA",
+   "field": "gdp_per_person",
+   "value": 1147.57131635601,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BFA/internet",
+   "iso3": "BFA",
+   "field": "internet",
+   "value": 28.25270081,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BFA/median_age",
+   "iso3": "BFA",
+   "field": "median_age",
+   "value": 19.0,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BWA/capital",
+   "iso3": "BWA",
+   "field": "capital",
+   "value": "Gaborone",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "BWA/population",
+   "iso3": "BWA",
+   "field": "population",
+   "value": 2562122,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BWA/urban",
+   "iso3": "BWA",
+   "field": "urban",
+   "value": 67.9559561532102,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BWA/gdp_per_person",
+   "iso3": "BWA",
+   "field": "gdp_per_person",
+   "value": 7778.1151090571,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BWA/internet",
+   "iso3": "BWA",
+   "field": "internet",
+   "value": 57.45950036,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "BWA/median_age",
+   "iso3": "BWA",
+   "field": "median_age",
+   "value": 25.8,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CAF/capital",
+   "iso3": "CAF",
+   "field": "capital",
+   "value": "Bangui",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CAF/population",
+   "iso3": "CAF",
+   "field": "population",
+   "value": 5513282,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CAF/urban",
+   "iso3": "CAF",
+   "field": "urban",
+   "value": 44.5532156681816,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CAF/gdp_per_person",
+   "iso3": "CAF",
+   "field": "gdp_per_person",
+   "value": 556.131398031455,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CAF/internet",
+   "iso3": "CAF",
+   "field": "internet",
+   "value": 13.78250027,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CAF/median_age",
+   "iso3": "CAF",
+   "field": "median_age",
+   "value": 20.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CIV/capital",
+   "iso3": "CIV",
+   "field": "capital",
+   "value": "Yamoussoukro (legislative capital), Abidjan (administrative and economic capital)",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CIV/population",
+   "iso3": "CIV",
+   "field": "population",
+   "value": 32711547,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CIV/urban",
+   "iso3": "CIV",
+   "field": "urban",
+   "value": 54.5489501450761,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CIV/gdp_per_person",
+   "iso3": "CIV",
+   "field": "gdp_per_person",
+   "value": 3050.10202257321,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CIV/internet",
+   "iso3": "CIV",
+   "field": "internet",
+   "value": 41.43219902,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CIV/median_age",
+   "iso3": "CIV",
+   "field": "median_age",
+   "value": 20.0,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CMR/capital",
+   "iso3": "CMR",
+   "field": "capital",
+   "value": "Yaounde",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CMR/population",
+   "iso3": "CMR",
+   "field": "population",
+   "value": 29879337,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CMR/urban",
+   "iso3": "CMR",
+   "field": "urban",
+   "value": 55.6692041661323,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CMR/gdp_per_person",
+   "iso3": "CMR",
+   "field": "gdp_per_person",
+   "value": 1972.3815800786,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CMR/internet",
+   "iso3": "CMR",
+   "field": "internet",
+   "value": 46.25880051,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CMR/median_age",
+   "iso3": "CMR",
+   "field": "median_age",
+   "value": 19.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "COD/capital",
+   "iso3": "COD",
+   "field": "capital",
+   "value": "Kinshasa",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "COD/population",
+   "iso3": "COD",
+   "field": "population",
+   "value": 112832473,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COD/urban",
+   "iso3": "COD",
+   "field": "urban",
+   "value": 45.1135633042151,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COD/gdp_per_person",
+   "iso3": "COD",
+   "field": "gdp_per_person",
+   "value": 806.776000708534,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COD/internet",
+   "iso3": "COD",
+   "field": "internet",
+   "value": 19.67350006,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COD/median_age",
+   "iso3": "COD",
+   "field": "median_age",
+   "value": 16.9,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "COG/capital",
+   "iso3": "COG",
+   "field": "capital",
+   "value": "Brazzaville",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "COG/population",
+   "iso3": "COG",
+   "field": "population",
+   "value": 6484437,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COG/urban",
+   "iso3": "COG",
+   "field": "urban",
+   "value": 64.1236534817412,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COG/gdp_per_person",
+   "iso3": "COG",
+   "field": "gdp_per_person",
+   "value": 2514.73393584747,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COG/internet",
+   "iso3": "COG",
+   "field": "internet",
+   "value": 47.25159836,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COG/median_age",
+   "iso3": "COG",
+   "field": "median_age",
+   "value": 20.9,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "COM/capital",
+   "iso3": "COM",
+   "field": "capital",
+   "value": "Moroni",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "COM/population",
+   "iso3": "COM",
+   "field": "population",
+   "value": 882847,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COM/urban",
+   "iso3": "COM",
+   "field": "urban",
+   "value": 33.941547481361,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COM/gdp_per_person",
+   "iso3": "COM",
+   "field": "gdp_per_person",
+   "value": 2055.75921566281,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COM/internet",
+   "iso3": "COM",
+   "field": "internet",
+   "value": 32.51750183,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "COM/median_age",
+   "iso3": "COM",
+   "field": "median_age",
+   "value": 23.1,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CPV/capital",
+   "iso3": "CPV",
+   "field": "capital",
+   "value": "Praia",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "CPV/population",
+   "iso3": "CPV",
+   "field": "population",
+   "value": 527326,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CPV/urban",
+   "iso3": "CPV",
+   "field": "urban",
+   "value": 77.6300668010068,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CPV/gdp_per_person",
+   "iso3": "CPV",
+   "field": "gdp_per_person",
+   "value": 5796.47207860911,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CPV/internet",
+   "iso3": "CPV",
+   "field": "internet",
+   "value": 74.73519897,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "CPV/median_age",
+   "iso3": "CPV",
+   "field": "median_age",
+   "value": 29.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "DJI/capital",
+   "iso3": "DJI",
+   "field": "capital",
+   "value": "Djibouti",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "DJI/population",
+   "iso3": "DJI",
+   "field": "population",
+   "value": 1184076,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DJI/urban",
+   "iso3": "DJI",
+   "field": "urban",
+   "value": 72.9758660686475,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DJI/gdp_per_person",
+   "iso3": "DJI",
+   "field": "gdp_per_person",
+   "value": 3905.604954681,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DJI/internet",
+   "iso3": "DJI",
+   "field": "internet",
+   "value": 65.29889679,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DJI/median_age",
+   "iso3": "DJI",
+   "field": "median_age",
+   "value": 26.7,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "DZA/capital",
+   "iso3": "DZA",
+   "field": "capital",
+   "value": "Algiers",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "DZA/population",
+   "iso3": "DZA",
+   "field": "population",
+   "value": 47435312,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DZA/urban",
+   "iso3": "DZA",
+   "field": "urban",
+   "value": 75.8187358069877,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DZA/gdp_per_person",
+   "iso3": "DZA",
+   "field": "gdp_per_person",
+   "value": 6051.00322704182,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DZA/internet",
+   "iso3": "DZA",
+   "field": "internet",
+   "value": 77.4178009,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "DZA/median_age",
+   "iso3": "DZA",
+   "field": "median_age",
+   "value": 29.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "EGY/capital",
+   "iso3": "EGY",
+   "field": "capital",
+   "value": "Cairo",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "EGY/population",
+   "iso3": "EGY",
+   "field": "population",
+   "value": 118365995,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "EGY/urban",
+   "iso3": "EGY",
+   "field": "urban",
+   "value": 42.9043204925248,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "EGY/gdp_per_person",
+   "iso3": "EGY",
+   "field": "gdp_per_person",
+   "value": 3085.80712036204,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "EGY/internet",
+   "iso3": "EGY",
+   "field": "internet",
+   "value": 74.64839935,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "EGY/median_age",
+   "iso3": "EGY",
+   "field": "median_age",
+   "value": 24.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ERI/capital",
+   "iso3": "ERI",
+   "field": "capital",
+   "value": "Asmara",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ERI/population",
+   "iso3": "ERI",
+   "field": "population",
+   "value": 3607003,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ERI/urban",
+   "iso3": "ERI",
+   "field": "urban",
+   "value": 34.5404504255216,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ERI/gdp_per_person",
+   "iso3": "ERI",
+   "field": "gdp_per_person",
+   "value": "[placeholder]",
+   "year": null,
+   "sources": []
+  },
+  {
+   "id": "ERI/internet",
+   "iso3": "ERI",
+   "field": "internet",
+   "value": 14.34939957,
+   "year": 2020,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ERI/median_age",
+   "iso3": "ERI",
+   "field": "median_age",
+   "value": 21.7,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ETH/capital",
+   "iso3": "ETH",
+   "field": "capital",
+   "value": "Addis Ababa",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ETH/population",
+   "iso3": "ETH",
+   "field": "population",
+   "value": 135472051,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ETH/urban",
+   "iso3": "ETH",
+   "field": "urban",
+   "value": 24.1096952088946,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ETH/gdp_per_person",
+   "iso3": "ETH",
+   "field": "gdp_per_person",
+   "value": 932.729352775179,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ETH/internet",
+   "iso3": "ETH",
+   "field": "internet",
+   "value": 21.94129944,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ETH/median_age",
+   "iso3": "ETH",
+   "field": "median_age",
+   "value": 20.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GAB/capital",
+   "iso3": "GAB",
+   "field": "capital",
+   "value": "Libreville",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GAB/population",
+   "iso3": "GAB",
+   "field": "population",
+   "value": 2593130,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GAB/urban",
+   "iso3": "GAB",
+   "field": "urban",
+   "value": 92.0876666682068,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GAB/gdp_per_person",
+   "iso3": "GAB",
+   "field": "gdp_per_person",
+   "value": 8263.03321595,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GAB/internet",
+   "iso3": "GAB",
+   "field": "internet",
+   "value": 68.72090149,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GAB/median_age",
+   "iso3": "GAB",
+   "field": "median_age",
+   "value": 22.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GHA/capital",
+   "iso3": "GHA",
+   "field": "capital",
+   "value": "Accra",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GHA/population",
+   "iso3": "GHA",
+   "field": "population",
+   "value": 35064272,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GHA/urban",
+   "iso3": "GHA",
+   "field": "urban",
+   "value": 58.9246861473125,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GHA/gdp_per_person",
+   "iso3": "GHA",
+   "field": "gdp_per_person",
+   "value": 3257.1588903576,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GHA/internet",
+   "iso3": "GHA",
+   "field": "internet",
+   "value": 72.17569733,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GHA/median_age",
+   "iso3": "GHA",
+   "field": "median_age",
+   "value": 21.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GIN/capital",
+   "iso3": "GIN",
+   "field": "capital",
+   "value": "Conakry",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GIN/population",
+   "iso3": "GIN",
+   "field": "population",
+   "value": 15099727,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GIN/urban",
+   "iso3": "GIN",
+   "field": "urban",
+   "value": 38.5165334466562,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GIN/gdp_per_person",
+   "iso3": "GIN",
+   "field": "gdp_per_person",
+   "value": 1877.2541220972,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GIN/internet",
+   "iso3": "GIN",
+   "field": "internet",
+   "value": 33.30469894,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GIN/median_age",
+   "iso3": "GIN",
+   "field": "median_age",
+   "value": 19.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GMB/capital",
+   "iso3": "GMB",
+   "field": "capital",
+   "value": "Banjul",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GMB/population",
+   "iso3": "GMB",
+   "field": "population",
+   "value": 2822093,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GMB/urban",
+   "iso3": "GMB",
+   "field": "urban",
+   "value": 64.9884861325581,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GMB/gdp_per_person",
+   "iso3": "GMB",
+   "field": "gdp_per_person",
+   "value": 919.060423427951,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GMB/internet",
+   "iso3": "GMB",
+   "field": "internet",
+   "value": 49.49430084,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GMB/median_age",
+   "iso3": "GMB",
+   "field": "median_age",
+   "value": 20.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GNB/capital",
+   "iso3": "GNB",
+   "field": "capital",
+   "value": "Bissau",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GNB/population",
+   "iso3": "GNB",
+   "field": "population",
+   "value": 2249515,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNB/urban",
+   "iso3": "GNB",
+   "field": "urban",
+   "value": 46.6510315281292,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNB/gdp_per_person",
+   "iso3": "GNB",
+   "field": "gdp_per_person",
+   "value": 1123.76679992349,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNB/internet",
+   "iso3": "GNB",
+   "field": "internet",
+   "value": 29.77739906,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNB/median_age",
+   "iso3": "GNB",
+   "field": "median_age",
+   "value": 18.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GNQ/capital",
+   "iso3": "GNQ",
+   "field": "capital",
+   "value": "Malabo",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "GNQ/population",
+   "iso3": "GNQ",
+   "field": "population",
+   "value": 1938431,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNQ/urban",
+   "iso3": "GNQ",
+   "field": "urban",
+   "value": 71.5761028458697,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNQ/gdp_per_person",
+   "iso3": "GNQ",
+   "field": "gdp_per_person",
+   "value": 6615.25245207167,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNQ/internet",
+   "iso3": "GNQ",
+   "field": "internet",
+   "value": 63.29930115,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "GNQ/median_age",
+   "iso3": "GNQ",
+   "field": "median_age",
+   "value": 22.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "KEN/capital",
+   "iso3": "KEN",
+   "field": "capital",
+   "value": "Nairobi",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "KEN/population",
+   "iso3": "KEN",
+   "field": "population",
+   "value": 57532493,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "KEN/urban",
+   "iso3": "KEN",
+   "field": "urban",
+   "value": 32.2121192871745,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "KEN/gdp_per_person",
+   "iso3": "KEN",
+   "field": "gdp_per_person",
+   "value": 2362.86091198611,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "KEN/internet",
+   "iso3": "KEN",
+   "field": "internet",
+   "value": 34.97622513,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "KEN/median_age",
+   "iso3": "KEN",
+   "field": "median_age",
+   "value": 21.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "LBR/capital",
+   "iso3": "LBR",
+   "field": "capital",
+   "value": "Monrovia",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "LBR/population",
+   "iso3": "LBR",
+   "field": "population",
+   "value": 5731206,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBR/urban",
+   "iso3": "LBR",
+   "field": "urban",
+   "value": 56.0819747159338,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBR/gdp_per_person",
+   "iso3": "LBR",
+   "field": "gdp_per_person",
+   "value": 915.328972645548,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBR/internet",
+   "iso3": "LBR",
+   "field": "internet",
+   "value": 32.23360062,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBR/median_age",
+   "iso3": "LBR",
+   "field": "median_age",
+   "value": 20.1,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "LBY/capital",
+   "iso3": "LBY",
+   "field": "capital",
+   "value": "Tripoli (Tarabulus)",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "LBY/population",
+   "iso3": "LBY",
+   "field": "population",
+   "value": 7458555,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBY/urban",
+   "iso3": "LBY",
+   "field": "urban",
+   "value": 87.9112413015221,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBY/gdp_per_person",
+   "iso3": "LBY",
+   "field": "gdp_per_person",
+   "value": 6448.82415074121,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBY/internet",
+   "iso3": "LBY",
+   "field": "internet",
+   "value": 81.95449829,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LBY/median_age",
+   "iso3": "LBY",
+   "field": "median_age",
+   "value": 26.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "LSO/capital",
+   "iso3": "LSO",
+   "field": "capital",
+   "value": "Maseru",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "LSO/population",
+   "iso3": "LSO",
+   "field": "population",
+   "value": 2363325,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LSO/urban",
+   "iso3": "LSO",
+   "field": "urban",
+   "value": 44.6695855817109,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LSO/gdp_per_person",
+   "iso3": "LSO",
+   "field": "gdp_per_person",
+   "value": 1088.96276223185,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LSO/internet",
+   "iso3": "LSO",
+   "field": "internet",
+   "value": 51.79660034,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "LSO/median_age",
+   "iso3": "LSO",
+   "field": "median_age",
+   "value": 24.0,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MAR/capital",
+   "iso3": "MAR",
+   "field": "capital",
+   "value": "Rabat",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MAR/population",
+   "iso3": "MAR",
+   "field": "population",
+   "value": 38430770,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MAR/urban",
+   "iso3": "MAR",
+   "field": "urban",
+   "value": 63.1278612260269,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MAR/gdp_per_person",
+   "iso3": "MAR",
+   "field": "gdp_per_person",
+   "value": 4672.46826171875,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MAR/internet",
+   "iso3": "MAR",
+   "field": "internet",
+   "value": 91.2,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MAR/median_age",
+   "iso3": "MAR",
+   "field": "median_age",
+   "value": 30.9,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MDG/capital",
+   "iso3": "MDG",
+   "field": "capital",
+   "value": "Antananarivo",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MDG/population",
+   "iso3": "MDG",
+   "field": "population",
+   "value": 32740678,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MDG/urban",
+   "iso3": "MDG",
+   "field": "urban",
+   "value": 32.9017070836898,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MDG/gdp_per_person",
+   "iso3": "MDG",
+   "field": "gdp_per_person",
+   "value": 599.265294255357,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MDG/internet",
+   "iso3": "MDG",
+   "field": "internet",
+   "value": 18.67790031,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MDG/median_age",
+   "iso3": "MDG",
+   "field": "median_age",
+   "value": 20.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MLI/capital",
+   "iso3": "MLI",
+   "field": "capital",
+   "value": "Bamako",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MLI/population",
+   "iso3": "MLI",
+   "field": "population",
+   "value": 25198821,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MLI/urban",
+   "iso3": "MLI",
+   "field": "urban",
+   "value": 32.2127137183989,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MLI/gdp_per_person",
+   "iso3": "MLI",
+   "field": "gdp_per_person",
+   "value": 1193.27601004701,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MLI/internet",
+   "iso3": "MLI",
+   "field": "internet",
+   "value": 36.80149841,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MLI/median_age",
+   "iso3": "MLI",
+   "field": "median_age",
+   "value": 16.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MOZ/capital",
+   "iso3": "MOZ",
+   "field": "capital",
+   "value": "Maputo",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MOZ/population",
+   "iso3": "MOZ",
+   "field": "population",
+   "value": 35631653,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MOZ/urban",
+   "iso3": "MOZ",
+   "field": "urban",
+   "value": 37.2077944927189,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MOZ/gdp_per_person",
+   "iso3": "MOZ",
+   "field": "gdp_per_person",
+   "value": 626.914419215727,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MOZ/internet",
+   "iso3": "MOZ",
+   "field": "internet",
+   "value": 20.52729988,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MOZ/median_age",
+   "iso3": "MOZ",
+   "field": "median_age",
+   "value": 17.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MRT/capital",
+   "iso3": "MRT",
+   "field": "capital",
+   "value": "Nouakchott",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MRT/population",
+   "iso3": "MRT",
+   "field": "population",
+   "value": 5315065,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MRT/urban",
+   "iso3": "MRT",
+   "field": "urban",
+   "value": 61.4888190537696,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MRT/gdp_per_person",
+   "iso3": "MRT",
+   "field": "gdp_per_person",
+   "value": 2197.51046251309,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MRT/internet",
+   "iso3": "MRT",
+   "field": "internet",
+   "value": 45.77939987,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MRT/median_age",
+   "iso3": "MRT",
+   "field": "median_age",
+   "value": 18.6,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MUS/capital",
+   "iso3": "MUS",
+   "field": "capital",
+   "value": "Port Louis",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MUS/population",
+   "iso3": "MUS",
+   "field": "population",
+   "value": 1243741,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MUS/urban",
+   "iso3": "MUS",
+   "field": "urban",
+   "value": 39.0369663368524,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MUS/gdp_per_person",
+   "iso3": "MUS",
+   "field": "gdp_per_person",
+   "value": 12991.2935987166,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MUS/internet",
+   "iso3": "MUS",
+   "field": "internet",
+   "value": 73.30793533,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MUS/median_age",
+   "iso3": "MUS",
+   "field": "median_age",
+   "value": 40.0,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MWI/capital",
+   "iso3": "MWI",
+   "field": "capital",
+   "value": "Lilongwe",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "MWI/population",
+   "iso3": "MWI",
+   "field": "population",
+   "value": 22216120,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MWI/urban",
+   "iso3": "MWI",
+   "field": "urban",
+   "value": 17.5949868386317,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MWI/gdp_per_person",
+   "iso3": "MWI",
+   "field": "gdp_per_person",
+   "value": 671.506847203876,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MWI/internet",
+   "iso3": "MWI",
+   "field": "internet",
+   "value": 18.96159935,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "MWI/median_age",
+   "iso3": "MWI",
+   "field": "median_age",
+   "value": 19.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "NAM/capital",
+   "iso3": "NAM",
+   "field": "capital",
+   "value": "Windhoek",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "NAM/population",
+   "iso3": "NAM",
+   "field": "population",
+   "value": 3092816,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NAM/urban",
+   "iso3": "NAM",
+   "field": "urban",
+   "value": 50.8666984399326,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NAM/gdp_per_person",
+   "iso3": "NAM",
+   "field": "gdp_per_person",
+   "value": 4875.92558158247,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NAM/internet",
+   "iso3": "NAM",
+   "field": "internet",
+   "value": 64.87460327,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NAM/median_age",
+   "iso3": "NAM",
+   "field": "median_age",
+   "value": 23.1,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "NER/capital",
+   "iso3": "NER",
+   "field": "capital",
+   "value": "Niamey",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "NER/population",
+   "iso3": "NER",
+   "field": "population",
+   "value": 27917831,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NER/urban",
+   "iso3": "NER",
+   "field": "urban",
+   "value": 18.3740697195469,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NER/gdp_per_person",
+   "iso3": "NER",
+   "field": "gdp_per_person",
+   "value": 775.353622143879,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NER/internet",
+   "iso3": "NER",
+   "field": "internet",
+   "value": 15.55760002,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NER/median_age",
+   "iso3": "NER",
+   "field": "median_age",
+   "value": 15.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "NGA/capital",
+   "iso3": "NGA",
+   "field": "capital",
+   "value": "Abuja",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "NGA/population",
+   "iso3": "NGA",
+   "field": "population",
+   "value": 237527782,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NGA/urban",
+   "iso3": "NGA",
+   "field": "urban",
+   "value": 63.7754180467872,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NGA/gdp_per_person",
+   "iso3": "NGA",
+   "field": "gdp_per_person",
+   "value": 1224.25410237743,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NGA/internet",
+   "iso3": "NGA",
+   "field": "internet",
+   "value": 41.21139908,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "NGA/median_age",
+   "iso3": "NGA",
+   "field": "median_age",
+   "value": 19.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "RWA/capital",
+   "iso3": "RWA",
+   "field": "capital",
+   "value": "Kigali",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "RWA/population",
+   "iso3": "RWA",
+   "field": "population",
+   "value": 14569341,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "RWA/urban",
+   "iso3": "RWA",
+   "field": "urban",
+   "value": 30.9133840928162,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "RWA/gdp_per_person",
+   "iso3": "RWA",
+   "field": "gdp_per_person",
+   "value": 1123.73874633225,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "RWA/internet",
+   "iso3": "RWA",
+   "field": "internet",
+   "value": 31.70330048,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "RWA/median_age",
+   "iso3": "RWA",
+   "field": "median_age",
+   "value": 21.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SDN/capital",
+   "iso3": "SDN",
+   "field": "capital",
+   "value": "Khartoum",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SDN/population",
+   "iso3": "SDN",
+   "field": "population",
+   "value": 51662147,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SDN/urban",
+   "iso3": "SDN",
+   "field": "urban",
+   "value": 34.9349444966605,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SDN/gdp_per_person",
+   "iso3": "SDN",
+   "field": "gdp_per_person",
+   "value": 1164.53991699219,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SDN/internet",
+   "iso3": "SDN",
+   "field": "internet",
+   "value": "[placeholder]",
+   "year": null,
+   "sources": []
+  },
+  {
+   "id": "SDN/median_age",
+   "iso3": "SDN",
+   "field": "median_age",
+   "value": 19.5,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SEN/capital",
+   "iso3": "SEN",
+   "field": "capital",
+   "value": "Dakar",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SEN/population",
+   "iso3": "SEN",
+   "field": "population",
+   "value": 18931966,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SEN/urban",
+   "iso3": "SEN",
+   "field": "urban",
+   "value": 55.7672494455246,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SEN/gdp_per_person",
+   "iso3": "SEN",
+   "field": "gdp_per_person",
+   "value": 1954.71174194867,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SEN/internet",
+   "iso3": "SEN",
+   "field": "internet",
+   "value": 60.11780167,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SEN/median_age",
+   "iso3": "SEN",
+   "field": "median_age",
+   "value": 19.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SLE/capital",
+   "iso3": "SLE",
+   "field": "capital",
+   "value": "Freetown",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SLE/population",
+   "iso3": "SLE",
+   "field": "population",
+   "value": 8819794,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SLE/urban",
+   "iso3": "SLE",
+   "field": "urban",
+   "value": 45.9267781356681,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SLE/gdp_per_person",
+   "iso3": "SLE",
+   "field": "gdp_per_person",
+   "value": 846.296172499617,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SLE/internet",
+   "iso3": "SLE",
+   "field": "internet",
+   "value": 25.10499954,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SLE/median_age",
+   "iso3": "SLE",
+   "field": "median_age",
+   "value": 19.7,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SOM/capital",
+   "iso3": "SOM",
+   "field": "capital",
+   "value": "Mogadishu",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SOM/population",
+   "iso3": "SOM",
+   "field": "population",
+   "value": 19654739,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SOM/urban",
+   "iso3": "SOM",
+   "field": "urban",
+   "value": 55.1399062872976,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SOM/gdp_per_person",
+   "iso3": "SOM",
+   "field": "gdp_per_person",
+   "value": 661.173877723116,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SOM/internet",
+   "iso3": "SOM",
+   "field": "internet",
+   "value": 27.94020081,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SOM/median_age",
+   "iso3": "SOM",
+   "field": "median_age",
+   "value": 15.7,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SSD/capital",
+   "iso3": "SSD",
+   "field": "capital",
+   "value": "Juba",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SSD/population",
+   "iso3": "SSD",
+   "field": "population",
+   "value": 12188788,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SSD/urban",
+   "iso3": "SSD",
+   "field": "urban",
+   "value": 21.6843599017401,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SSD/gdp_per_person",
+   "iso3": "SSD",
+   "field": "gdp_per_person",
+   "value": "[placeholder]",
+   "year": null,
+   "sources": []
+  },
+  {
+   "id": "SSD/internet",
+   "iso3": "SSD",
+   "field": "internet",
+   "value": "[placeholder]",
+   "year": null,
+   "sources": []
+  },
+  {
+   "id": "SSD/median_age",
+   "iso3": "SSD",
+   "field": "median_age",
+   "value": 18.7,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "STP/capital",
+   "iso3": "STP",
+   "field": "capital",
+   "value": "Sao Tome",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "STP/population",
+   "iso3": "STP",
+   "field": "population",
+   "value": 240254,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "STP/urban",
+   "iso3": "STP",
+   "field": "urban",
+   "value": 69.1721865415984,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "STP/gdp_per_person",
+   "iso3": "STP",
+   "field": "gdp_per_person",
+   "value": 4084.40062145233,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "STP/internet",
+   "iso3": "STP",
+   "field": "internet",
+   "value": 59.11759949,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "STP/median_age",
+   "iso3": "STP",
+   "field": "median_age",
+   "value": 21.2,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SWZ/capital",
+   "iso3": "SWZ",
+   "field": "capital",
+   "value": "Mbabane (administrative capital); Lobamba (royal and legislative capital)",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SWZ/population",
+   "iso3": "SWZ",
+   "field": "population",
+   "value": 1256174,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SWZ/urban",
+   "iso3": "SWZ",
+   "field": "urban",
+   "value": 26.7213709706525,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SWZ/gdp_per_person",
+   "iso3": "SWZ",
+   "field": "gdp_per_person",
+   "value": 4108.25221093363,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SWZ/internet",
+   "iso3": "SWZ",
+   "field": "internet",
+   "value": 63.40309906,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SWZ/median_age",
+   "iso3": "SWZ",
+   "field": "median_age",
+   "value": 24.8,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SYC/capital",
+   "iso3": "SYC",
+   "field": "capital",
+   "value": "Victoria",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "SYC/population",
+   "iso3": "SYC",
+   "field": "population",
+   "value": 122730,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SYC/urban",
+   "iso3": "SYC",
+   "field": "urban",
+   "value": 45.4828390704609,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SYC/gdp_per_person",
+   "iso3": "SYC",
+   "field": "gdp_per_person",
+   "value": 19449.3836346926,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SYC/internet",
+   "iso3": "SYC",
+   "field": "internet",
+   "value": 87.81800079,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "SYC/median_age",
+   "iso3": "SYC",
+   "field": "median_age",
+   "value": 39.2,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TCD/capital",
+   "iso3": "TCD",
+   "field": "capital",
+   "value": "N'Djamena",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TCD/population",
+   "iso3": "TCD",
+   "field": "population",
+   "value": 21003705,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TCD/urban",
+   "iso3": "TCD",
+   "field": "urban",
+   "value": 27.5658786336865,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TCD/gdp_per_person",
+   "iso3": "TCD",
+   "field": "gdp_per_person",
+   "value": 1022.33559390754,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TCD/internet",
+   "iso3": "TCD",
+   "field": "internet",
+   "value": 12.62689972,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TCD/median_age",
+   "iso3": "TCD",
+   "field": "median_age",
+   "value": 16.9,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TGO/capital",
+   "iso3": "TGO",
+   "field": "capital",
+   "value": "Lome",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TGO/population",
+   "iso3": "TGO",
+   "field": "population",
+   "value": 8591626,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TGO/urban",
+   "iso3": "TGO",
+   "field": "urban",
+   "value": 44.3949892074399,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TGO/gdp_per_person",
+   "iso3": "TGO",
+   "field": "gdp_per_person",
+   "value": 1383.89974929887,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TGO/internet",
+   "iso3": "TGO",
+   "field": "internet",
+   "value": 39.48320007,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TGO/median_age",
+   "iso3": "TGO",
+   "field": "median_age",
+   "value": 20.9,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TUN/capital",
+   "iso3": "TUN",
+   "field": "capital",
+   "value": "Tunis",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TUN/population",
+   "iso3": "TUN",
+   "field": "population",
+   "value": 12348573,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TUN/urban",
+   "iso3": "TUN",
+   "field": "urban",
+   "value": 70.7029326009864,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TUN/gdp_per_person",
+   "iso3": "TUN",
+   "field": "gdp_per_person",
+   "value": 4656.63818386852,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TUN/internet",
+   "iso3": "TUN",
+   "field": "internet",
+   "value": 76.5,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TUN/median_age",
+   "iso3": "TUN",
+   "field": "median_age",
+   "value": 34.1,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TZA/capital",
+   "iso3": "TZA",
+   "field": "capital",
+   "value": "Dodoma",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "TZA/population",
+   "iso3": "TZA",
+   "field": "population",
+   "value": 70545865,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TZA/urban",
+   "iso3": "TZA",
+   "field": "urban",
+   "value": 36.8833115936643,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TZA/gdp_per_person",
+   "iso3": "TZA",
+   "field": "gdp_per_person",
+   "value": 1318.81921386719,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TZA/internet",
+   "iso3": "TZA",
+   "field": "internet",
+   "value": 31.16209984,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "TZA/median_age",
+   "iso3": "TZA",
+   "field": "median_age",
+   "value": 18.8,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "UGA/capital",
+   "iso3": "UGA",
+   "field": "capital",
+   "value": "Kampala",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "UGA/population",
+   "iso3": "UGA",
+   "field": "population",
+   "value": 51384894,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "UGA/urban",
+   "iso3": "UGA",
+   "field": "urban",
+   "value": 31.9399557536617,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "UGA/gdp_per_person",
+   "iso3": "UGA",
+   "field": "gdp_per_person",
+   "value": 1206.30450825002,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "UGA/internet",
+   "iso3": "UGA",
+   "field": "internet",
+   "value": 8.949831061,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "UGA/median_age",
+   "iso3": "UGA",
+   "field": "median_age",
+   "value": 16.4,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ZAF/capital",
+   "iso3": "ZAF",
+   "field": "capital",
+   "value": "Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital)",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ZAF/population",
+   "iso3": "ZAF",
+   "field": "population",
+   "value": 64747319,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZAF/urban",
+   "iso3": "ZAF",
+   "field": "urban",
+   "value": 63.8154011002522,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZAF/gdp_per_person",
+   "iso3": "ZAF",
+   "field": "gdp_per_person",
+   "value": 6597.71450918774,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZAF/internet",
+   "iso3": "ZAF",
+   "field": "internet",
+   "value": 78.35759735,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZAF/median_age",
+   "iso3": "ZAF",
+   "field": "median_age",
+   "value": 30.7,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ZMB/capital",
+   "iso3": "ZMB",
+   "field": "capital",
+   "value": "Lusaka",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ZMB/population",
+   "iso3": "ZMB",
+   "field": "population",
+   "value": 21913874,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZMB/urban",
+   "iso3": "ZMB",
+   "field": "urban",
+   "value": 45.9171510161461,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZMB/gdp_per_person",
+   "iso3": "ZMB",
+   "field": "gdp_per_person",
+   "value": 1317.87771619597,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZMB/internet",
+   "iso3": "ZMB",
+   "field": "internet",
+   "value": 17.10099983,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZMB/median_age",
+   "iso3": "ZMB",
+   "field": "median_age",
+   "value": 19.0,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ZWE/capital",
+   "iso3": "ZWE",
+   "field": "capital",
+   "value": "Harare",
+   "year": null,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "id": "ZWE/population",
+   "iso3": "ZWE",
+   "field": "population",
+   "value": 16950795,
+   "year": 2025,
+   "indicator": "SP.POP.TOTL",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZWE/urban",
+   "iso3": "ZWE",
+   "field": "urban",
+   "value": 40.4951287431452,
+   "year": 2025,
+   "indicator": "SP.URB.TOTL.IN.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZWE/gdp_per_person",
+   "iso3": "ZWE",
+   "field": "gdp_per_person",
+   "value": 3021.43019873632,
+   "year": 2025,
+   "indicator": "NY.GDP.PCAP.CD",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZWE/internet",
+   "iso3": "ZWE",
+   "field": "internet",
+   "value": 41.64279938,
+   "year": 2024,
+   "indicator": "IT.NET.USER.ZS",
+   "sources": [
+    "wb-wdi"
+   ]
+  },
+  {
+   "id": "ZWE/median_age",
+   "iso3": "ZWE",
+   "field": "median_age",
+   "value": 21.3,
+   "year": 2025,
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  }
+ ]
+}
