@@ -1,0 +1,235 @@
+{
+ "preview": false,
+ "countries": [
+  {
+   "iso3": "ETH",
+   "summary": [
+    {
+     "text": "Home to more than 80 ethnic groups, Ethiopia defeated Italian forces at Adwa in 1896, and the CIA World Factbook calls it the oldest independent country in Africa, though Italy occupied it from 1936 to 1941.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "eth-1974-revolution",
+    "eth-1991-fall-of-the-derg",
+    "eth-1993-eritrea-independence",
+    "eth-2018-eritrea-peace",
+    "eth-2020-tigray-war"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "GHA",
+   "summary": [
+    {
+     "text": "Formed from the Gold Coast colony and the Togoland trust territory, Ghana in 1957 became the first Sub-Saharan country in colonial Africa to gain independence.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "gha-1957-independence",
+    "gha-1966-coup",
+    "gha-1981-coup",
+    "gha-1992-referendum",
+    "gha-2000-election"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "KEN",
+   "summary": [
+    {
+     "text": "A British colony named after its highest mountain, Kenya became independent in 1963 and in 2010 adopted a constitution that devolved power to 47 counties.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "ken-1952-emergency",
+    "ken-1963-independence",
+    "ken-1991-multiparty",
+    "ken-2008-national-accord",
+    "ken-2010-constitution"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "NER",
+   "summary": [
+    {
+     "text": "A French colony until 1960, Niger has had periods of single-party, military and elected rule, and a military junta has held power since July 2023.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "ner-1960-independence",
+    "ner-1974-coup",
+    "ner-1993-election",
+    "ner-2021-transition",
+    "ner-2023-coup"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "NGA",
+   "summary": [
+    {
+     "text": "Created when Britain amalgamated its northern and southern territories in 1914, Nigeria became independent in 1960 and, after decades of mostly military rule, has had civilian government since 1999.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "nga-1960-independence",
+    "nga-1966-coup",
+    "nga-1967-civil-war",
+    "nga-1999-civilian-rule",
+    "nga-2015-election"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "SEN",
+   "summary": [
+    {
+     "text": "Once a French colony and briefly part of the Mali Federation in 1960, Senegal is described by the CIA World Factbook as one of the most stable democracies in Africa.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "sen-1960-independence",
+    "sen-1982-casamance",
+    "sen-2000-election",
+    "sen-2012-election",
+    "sen-2024-election"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "SOM",
+   "summary": [
+    {
+     "text": "Formed in 1960 when British Somaliland and Italian Somaliland joined, Somalia saw its state collapse in 1991, and a federal government was established in Mogadishu in 2012, though al-Shabaab still controls large portions of the country.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "som-1960-independence",
+    "som-1969-coup",
+    "eth-1977-ogaden-war",
+    "som-1991-barre-overthrown",
+    "som-2012-federal-government"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "TGO",
+   "summary": [
+    {
+     "text": "A German protectorate and then French-ruled, Togo became independent in 1960; Gnassingbé Eyadéma ruled from 1967 until his death in 2005, when the military installed his son Faure Gnassingbé as president.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "tgo-1960-independence",
+    "tgo-1963-coup",
+    "tgo-1967-coup",
+    "tgo-2005-succession",
+    "tgo-2007-election"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "TZA",
+   "summary": [
+    {
+     "text": "Tanganyika, independent in 1961, and Zanzibar, independent in 1963, united in 1964 to form Tanzania, where trade across the Indian Ocean and the African interior gave much of east Africa Swahili as a common language.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "tza-1961-tanganyika-independence",
+    "tza-1964-union",
+    "tza-1967-arusha-declaration",
+    "tza-1995-election",
+    "tza-2021-samia-suluhu-hassan"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "iso3": "ZAF",
+   "summary": [
+    {
+     "text": "Ruled under apartheid from 1948, South Africa held its first multi-racial elections in 1994, which brought majority rule under an ANC-led government.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "key_events": [
+    "zaf-1960-sharpeville",
+    "zaf-1976-soweto-uprising",
+    "zaf-1990-mandela-released",
+    "zaf-1994-election",
+    "zaf-1996-truth-commission"
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  }
+ ]
+}

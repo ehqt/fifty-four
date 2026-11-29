@@ -270,3 +270,11 @@ button { font: inherit; }
 .reading .chips li { font-size: 14px; line-height: 1.4; }
 .chips strong { color: var(--ink); font-weight: 600; }
 .reading .chips span { font-size: 13px; color: var(--ink-soft); }
+
+.reading .lede { font-size: 19px; line-height: 1.55; color: var(--ink); margin: 4px 0 12px; }
+.reading .lede-source { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 6px; }
+.timeline-compact { list-style: none; padding: 0; margin: 0; }
+.timeline-compact li { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 8px 0; border-bottom: 1px solid #d5dad4; }
+.reading .timeline-compact li { font-size: 15px; }
+.reading .timeline-compact span { color: var(--ink-soft); font-size: 14px; }
+@media (max-width: 560px) { .timeline-compact li { grid-template-columns: 1fr; gap: 2px; } }

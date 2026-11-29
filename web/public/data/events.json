@@ -1463,6 +1463,51 @@
    "status": "approved"
   },
   {
+   "id": "zaf-1996-truth-commission",
+   "date": "1996",
+   "year": 1996,
+   "type": "other",
+   "countries": [
+    "ZAF"
+   ],
+   "title": "Truth and Reconciliation Commission begins hearings",
+   "sentences": [
+    {
+     "text": "The Truth and Reconciliation Commission, authorised by Nelson Mandela and chaired by Desmond Tutu, began its hearings in 1996.",
+     "sources": [
+      "wp-truth-and-reconciliation-commission"
+     ]
+    },
+    {
+     "text": "It took statements from victims of gross human rights violations, and could grant amnesty to perpetrators of politically motivated crimes who made full disclosure.",
+     "sources": [
+      "wp-truth-and-reconciliation-commission"
+     ]
+    },
+    {
+     "text": "It heard reports and amnesty applications from all sides, from the apartheid state to the liberation forces, including the African National Congress.",
+     "sources": [
+      "wp-truth-and-reconciliation-commission"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-truth-and-reconciliation-commission"
+   ],
+   "citations": [
+    {
+     "id": "wp-truth-and-reconciliation-commission",
+     "title": "Truth and Reconciliation Commission (South Africa)",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Truth_and_Reconciliation_Commission_%28South_Africa%29&oldid=1369002851",
+     "revision": 1369002851,
+     "revision_date": "2026-08-12",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "eth-1998-eritrean-war",
    "date": "1998-05-06",
    "year": 1998,
@@ -1707,6 +1752,57 @@
    "status": "approved"
   },
   {
+   "id": "tgo-2007-election",
+   "date": "2007-10-14",
+   "year": 2007,
+   "type": "election",
+   "countries": [
+    "TGO"
+   ],
+   "title": "All major parties take part in parliamentary elections",
+   "sentences": [
+    {
+     "text": "Togo held parliamentary elections on 14 October 2007 for the 81 seats in the National Assembly.",
+     "sources": [
+      "wp-2007-togolese-election"
+     ]
+    },
+    {
+     "text": "They were the first parliamentary elections since multiparty politics began in the early 1990s in which all major parties took part.",
+     "sources": [
+      "wp-2007-togolese-election"
+     ]
+    },
+    {
+     "text": "The ruling Rally of the Togolese People won 50 seats, the Union of the Forces of Change 27 and the Action Committee for Renewal four.",
+     "sources": [
+      "wp-2007-togolese-election"
+     ]
+    },
+    {
+     "text": "The Union of the Forces of Change disputed the results, which its secretary-general called \"neither credible nor acceptable\".",
+     "sources": [
+      "wp-2007-togolese-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2007-togolese-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2007-togolese-election",
+     "title": "2007 Togolese parliamentary election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2007_Togolese_parliamentary_election&oldid=1375392488",
+     "revision": 1375392488,
+     "revision_date": "2026-09-17",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "ken-2008-national-accord",
    "date": "2008-02-28",
    "year": 2008,
@@ -1893,6 +1989,52 @@
    "status": "approved"
   },
   {
+   "id": "som-2012-federal-government",
+   "date": "2012-08-20",
+   "year": 2012,
+   "type": "other",
+   "countries": [
+    "SOM"
+   ],
+   "title": "Federal Government of Somalia replaces the transitional government",
+   "sentences": [
+    {
+     "text": "On 20 August 2012, the Federal Government of Somalia replaced the Transitional Federal Government with the adoption of the Constitution of Somalia.",
+     "sources": [
+      "wp-federal-government-of-somalia"
+     ]
+    },
+    {
+     "text": "Somali powerbrokers had agreed on a provisional constitution with a loose federal structure and a central government in Mogadishu.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "It is the longest-running attempt to create a central government in Somalia since 1991.",
+     "sources": [
+      "wp-federal-government-of-somalia"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-federal-government-of-somalia"
+   ],
+   "citations": [
+    {
+     "id": "wp-federal-government-of-somalia",
+     "title": "Federal Government of Somalia",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Federal_Government_of_Somalia&oldid=1372707009",
+     "revision": 1372707009,
+     "revision_date": "2026-09-01",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "nga-2015-election",
    "date": "2015-03-28",
    "year": 2015,
@@ -1933,6 +2075,58 @@
      "revision": 1388467570,
      "revision_date": "2026-11-28",
      "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "eth-2018-eritrea-peace",
+   "date": "2018-07-09",
+   "year": 2018,
+   "type": "peace",
+   "countries": [
+    "ETH",
+    "ERI"
+   ],
+   "title": "Ethiopia and Eritrea end their border conflict",
+   "sentences": [
+    {
+     "text": "On 9 July 2018 in Asmara, Eritrean President Isaias Afwerki and Ethiopian Prime Minister Abiy Ahmed signed a joint declaration formally ending the border conflict between the two countries.",
+     "sources": [
+      "wp-2018-eritrea-ethiopia-summit"
+     ]
+    },
+    {
+     "text": "They restored full diplomatic relations and agreed to open their borders to people, goods and services.",
+     "sources": [
+      "wp-2018-eritrea-ethiopia-summit"
+     ]
+    },
+    {
+     "text": "The declaration was considered to close the 1998 to 2000 war and the border conflict that followed it.",
+     "sources": [
+      "wp-2018-eritrea-ethiopia-summit"
+     ]
+    },
+    {
+     "text": "In October 2019, Abiy was awarded the Nobel Peace Prize for his work brokering peace.",
+     "sources": [
+      "wp-2018-eritrea-ethiopia-summit"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2018-eritrea-ethiopia-summit"
+   ],
+   "citations": [
+    {
+     "id": "wp-2018-eritrea-ethiopia-summit",
+     "title": "2018 Eritrea–Ethiopia summit",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2018_Eritrea%E2%80%93Ethiopia_summit&oldid=1381748223",
+     "revision": 1381748223,
+     "revision_date": "2026-10-24",
+     "accessed": "2026-11-29"
     }
    ],
    "status": "approved"
@@ -1990,6 +2184,85 @@
      "revision": 1388154749,
      "revision_date": "2026-11-26",
      "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ner-2021-transition",
+   "date": "2021",
+   "year": 2021,
+   "type": "election",
+   "countries": [
+    "NER"
+   ],
+   "title": "First handover between elected presidents",
+   "sentences": [
+    {
+     "text": "In 2021, Mohamed Bazoum won the presidential election, which the CIA World Factbook calls Niger's first transition from one democratically elected president to another.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "Two days before his inauguration, military dissidents tried and failed to seize the presidential palace.",
+     "sources": [
+      "wp-2023-nigerien-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-2023-nigerien-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-2023-nigerien-coup",
+     "title": "2023 Nigerien coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2023_Nigerien_coup_d%27%C3%A9tat&oldid=1377214349",
+     "revision": 1377214349,
+     "revision_date": "2026-09-28",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "tza-2021-samia-suluhu-hassan",
+   "date": "2021-03-19",
+   "year": 2021,
+   "type": "other",
+   "countries": [
+    "TZA"
+   ],
+   "title": "Samia Suluhu Hassan becomes Tanzania's first woman president",
+   "sentences": [
+    {
+     "text": "On 19 March 2021, Vice-President Samia Suluhu Hassan became president of Tanzania after the death of her predecessor, John Magufuli.",
+     "sources": [
+      "wp-samia-suluhu-hassan"
+     ]
+    },
+    {
+     "text": "She is the first woman to serve in the position, and a native of Zanzibar.",
+     "sources": [
+      "wp-samia-suluhu-hassan"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-samia-suluhu-hassan"
+   ],
+   "citations": [
+    {
+     "id": "wp-samia-suluhu-hassan",
+     "title": "Samia Suluhu Hassan",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Samia_Suluhu_Hassan&oldid=1387725488",
+     "revision": 1387725488,
+     "revision_date": "2026-11-25",
+     "accessed": "2026-11-29"
     }
    ],
    "status": "approved"

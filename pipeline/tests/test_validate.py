@@ -98,3 +98,20 @@ class EventTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CountryTextTests(unittest.TestCase):
+    def _text(self, **kw):
+        t = {"iso3": "KEN", "status": "approved", "summary": [{"text": "A sentence.", "sources": ["src"]}],
+             "key_events": ["e1"]}
+        t.update(kw)
+        return t
+
+    def test_approved_and_cited_passes(self):
+        self.assertEqual(validate.check_country_texts({"countries": [self._text()]}, {"src"}, {"e1"}), [])
+
+    def test_preview_draft_uncited_and_unpublished_event_fail(self):
+        doc = {"preview": True, "countries": [self._text(status="draft", key_events=["e2"],
+                                                         summary=[{"text": "x", "sources": []}])]}
+        errors = validate.check_country_texts(doc, {"src"}, {"e1"})
+        self.assertEqual(len(errors), 4)

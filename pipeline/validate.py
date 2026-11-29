@@ -13,6 +13,8 @@ Rules:
    source id that exists in the registry.
 4. Events: events.json holds approved events only (never a preview build),
    and every sentence cites a registry source or a content/citations.json id.
+5. Country texts: countries.json likewise holds approved texts only, each
+   summary sentence is cited, and every key event is a published event.
 """
 
 import json
@@ -60,7 +62,7 @@ def check_registry(registry: dict) -> list:
 def check_published(manifest: dict, files: list, sources: dict) -> list:
     errors = []
     for name in files:
-        if name not in ("manifest.json", "events.json") and name not in manifest and name not in CLAIM_FILES:
+        if name not in ("manifest.json", "events.json", "countries.json") and name not in manifest and name not in CLAIM_FILES:
             errors.append(f"data/{name}: not listed in manifest.json")
     for name, entry in manifest.items():
         if name not in files:
@@ -114,6 +116,28 @@ def check_events(doc: dict, known: set) -> list:
     return errors
 
 
+def check_country_texts(doc: dict, known: set, published_events: set) -> list:
+    errors = []
+    if doc.get("preview"):
+        errors.append("countries.json is a preview build (drafts included): run npm run events")
+    for t in doc.get("countries", []):
+        cid = t.get("iso3", "?")
+        if t.get("status") != "approved":
+            errors.append(f"countries.json/{cid}: status {t.get('status')!r}, only approved texts may be published")
+        if not t.get("summary"):
+            errors.append(f"countries.json/{cid}: no summary")
+        for sent in t.get("summary", []):
+            if not sent.get("sources"):
+                errors.append(f"countries.json/{cid}: sentence has no source id: {sent.get('text', '')[:60]!r}")
+            for sid in sent.get("sources", []):
+                if sid not in known:
+                    errors.append(f"countries.json/{cid}: unknown source id {sid}")
+        for k in t.get("key_events", []):
+            if k not in published_events:
+                errors.append(f"countries.json/{cid}: key event {k} is not in events.json")
+    return errors
+
+
 def main() -> int:
     registry = json.loads(REGISTRY.read_text())
     sources = {s["id"]: s for s in registry.get("sources", []) if s.get("id")}
@@ -126,9 +150,15 @@ def main() -> int:
         files = sorted(p.name for p in DATA.iterdir() if p.is_file())
         errors += check_published(json.loads(manifest_path.read_text()), files, sources)
         events_path = DATA / "events.json"
+        cited = {c["id"] for c in json.loads(CITATIONS.read_text())["citations"]} if CITATIONS.exists() else set()
+        published = set()
         if events_path.exists():
-            cited = {c["id"] for c in json.loads(CITATIONS.read_text())["citations"]} if CITATIONS.exists() else set()
-            errors += check_events(json.loads(events_path.read_text()), set(sources) | cited)
+            events_doc = json.loads(events_path.read_text())
+            published = {e.get("id") for e in events_doc.get("events", [])}
+            errors += check_events(events_doc, set(sources) | cited)
+        texts_path = DATA / "countries.json"
+        if texts_path.exists():
+            errors += check_country_texts(json.loads(texts_path.read_text()), set(sources) | cited, published)
         for name, (key, fields) in CLAIM_FILES.items():
             path = DATA / name
             if path.exists():

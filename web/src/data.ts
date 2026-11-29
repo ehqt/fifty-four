@@ -255,3 +255,25 @@ export function loadConnections(): Promise<ConnectionsData> {
     .then((d) => ({ asOf: d.as_of, byCountry: new Map(d.countries.map((c) => [c.iso3, c])) }));
   return connectionsCache;
 }
+
+// Country texts (content lane): a cited summary line and five key events. Approved only,
+// unless a local preview build (npm run events:preview).
+
+export type CountryText = {
+  iso3: string;
+  summary: { text: string; sources: string[] }[];
+  key_events: string[];
+  sources: string[];
+  citations: Citation[];
+  status: "draft" | "verified" | "approved";
+};
+
+let textsCache: Promise<Map<string, CountryText>> | null = null;
+
+export function loadCountryTexts(): Promise<Map<string, CountryText>> {
+  textsCache ??= fetch(url("countries.json"))
+    .then((r) => (r.ok ? (r.json() as Promise<{ countries: CountryText[] }>) : { countries: [] }))
+    .then((d) => new Map(d.countries.map((c) => [c.iso3, c])))
+    .catch(() => new Map());
+  return textsCache;
+}

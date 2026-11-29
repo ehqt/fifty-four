@@ -1,0 +1,7 @@
+---
+iso3: TZA
+key_events: [tza-1961-tanganyika-independence, tza-1964-union, tza-1967-arusha-declaration, tza-1995-election, tza-2021-samia-suluhu-hassan]
+status: approved
+verifier: "Re-checked revised text against the cia-factbook-2026 TZA Background and Independence text (raw/cia-factbook-2026/africa/tz.json). Every claim is supported. The independence dates are 1961 and 1963, and the 1964 union formed Tanzania. The Swahili clause now matches 'trade networks spanning the Indian Ocean and the African interior led to the development of Swahili as a common language in much of east Africa'. Key events: the five are independence (1961), union (1964), Arusha (1967), first multiparty elections (1995) and the first woman president (2021). The spread across eras is now good. Balance concern for Eric: dropping the Zanzibar Revolution removes the only violent or contested event, so the set now reads as uniformly state-building. The Factbook's own Background gives the revolution prominence: 'a popular uprising overthrew the Sultan in Zanzibar and either killed or expelled many of the Arabs and Indians'. The source for the 2021 event also describes her later rule as 'increasingly viewed ... as being authoritarian'. Publishing dependency: tza-2021-samia-suluhu-hassan is not yet approved."
+---
+Tanganyika, independent in 1961, and Zanzibar, independent in 1963, united in 1964 to form Tanzania, where trade across the Indian Ocean and the African interior gave much of east Africa Swahili as a common language. [cia-factbook-2026]

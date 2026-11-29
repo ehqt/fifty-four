@@ -5,11 +5,13 @@ import {
   formatFact,
   linkTitle,
   loadConnections,
+  loadCountryTexts,
   loadEvents,
   loadMapData,
   loadPeoples,
   loadSnapshot,
   type ConnectionsData,
+  type CountryText,
   type EventsData,
   type MapData,
   type MapEvent,
@@ -19,7 +21,7 @@ import {
 import { href, onLinkClick } from "../router";
 import { Reading } from "./Reading";
 
-type Loaded = { map: MapData; snapshot: SnapshotData; events: EventsData; peoples: PeoplesData; connections: ConnectionsData };
+type Loaded = { map: MapData; snapshot: SnapshotData; events: EventsData; peoples: PeoplesData; connections: ConnectionsData; texts: Map<string, CountryText> };
 
 function Link({ to, children }: { to: string; children: React.ReactNode }) {
   return <a href={href(to)} onClick={onLinkClick(to)}>{children}</a>;
@@ -28,15 +30,15 @@ function Link({ to, children }: { to: string; children: React.ReactNode }) {
 export function CountryPage({ iso3 }: { iso3: string }) {
   const [d, setD] = useState<Loaded | null | "error">(null);
   useEffect(() => {
-    Promise.all([loadMapData(), loadSnapshot(), loadEvents(), loadPeoples(), loadConnections()]).then(
-      ([map, snapshot, events, peoples, connections]) => setD({ map, snapshot, events, peoples, connections }),
+    Promise.all([loadMapData(), loadSnapshot(), loadEvents(), loadPeoples(), loadConnections(), loadCountryTexts()]).then(
+      ([map, snapshot, events, peoples, connections, texts]) => setD({ map, snapshot, events, peoples, connections, texts }),
       () => setD("error"),
     );
   }, []);
   if (d === "error") return <Reading><h1>Country</h1><p>The data failed to load.</p></Reading>;
   if (!d) return <Reading><p>Loading…</p></Reading>;
 
-  const { map, snapshot, events, peoples, connections } = d;
+  const { map, snapshot, events, peoples, connections, texts } = d;
   const nameOf = (c: string) => map.countries.features.find((f) => f.properties.iso3 === c)?.properties.name_long ?? c;
   const country = map.countries.features.find((f) => f.properties.iso3 === iso3)?.properties;
   if (!country) {
@@ -45,6 +47,9 @@ export function CountryPage({ iso3 }: { iso3: string }) {
   const ind = map.independence.get(iso3);
   const facts = snapshot.byCountry.get(iso3);
   const own = events.events.filter((e) => e.countries.includes(iso3) && e.year >= 1950);
+  const text = texts.get(iso3);
+  const key = (text?.key_events ?? []).map((id) => events.events.find((e) => e.id === id)).filter((e): e is MapEvent => !!e);
+  const summarySources = text ? text.sources.map((id) => text.citations.find((c) => c.id === id)?.title ?? (id === "cia-factbook-2026" ? "CIA World Factbook, final edition (January 2026)" : id)) : [];
   const mapPath = `/?sel=country:${iso3}`;
 
   // Cross-border links touching this country's groups: one row per link.
@@ -66,6 +71,13 @@ export function CountryPage({ iso3 }: { iso3: string }) {
     <Reading>
       <div className="kicker country">Country</div>
       <h1>{country.name_long}</h1>
+      {text && (
+        <p className="lede">
+          {text.summary.map((s) => s.text).join(" ")}
+          {text.status !== "approved" && <span className="draft-badge"> {text.status}: not yet reviewed</span>}
+          <span className="lede-source"> Source: {summarySources.join("; ")}.</span>
+        </p>
+      )}
       <p><Link to={mapPath}>See {country.name} on the map</Link></p>
 
       <section className="snapshot" aria-label="Snapshot">
@@ -95,13 +107,27 @@ export function CountryPage({ iso3 }: { iso3: string }) {
         </p>
       </section>
 
-      <h2>Events, 1950 to today</h2>
+      {key.length > 0 && (
+        <>
+          <h2>Five events that shaped {country.name}</h2>
+          <ol className="timeline">
+            {key.map((e) => <EventItem key={e.id} ev={e} nameOf={nameOf} iso3={iso3} />)}
+          </ol>
+        </>
+      )}
+
+      <h2>Timeline, 1950 to today</h2>
       {own.length === 0 ? (
         <p>[placeholder] Events for this country have not been written yet.</p>
       ) : (
-        <ol className="timeline">
-          {own.map((e) => <EventItem key={e.id} ev={e} nameOf={nameOf} iso3={iso3} />)}
-        </ol>
+        <ul className="timeline-compact">
+          {own.map((e) => (
+            <li key={e.id}>
+              <span>{formatEventDate(e.date)}</span>
+              <Link to={`/?sel=event:${e.id}`}>{e.title}</Link>
+            </li>
+          ))}
+        </ul>
       )}
       {own.length > 0 && (
         <p><Link to={`/?year=${own[0].year}`}>Watch {country.name} on the time slider</Link></p>
