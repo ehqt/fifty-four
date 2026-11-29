@@ -1,0 +1,2947 @@
+{
+ "as_of": "CIA World Factbook, final edition (January 2026)",
+ "blocs": {
+  "AU": "African Union",
+  "AMU": "Arab Maghreb Union",
+  "CEN-SAD": "Community of Sahel-Saharan States",
+  "COMESA": "Common Market for Eastern and Southern Africa",
+  "EAC": "East African Community",
+  "ECCAS": "Economic Community of Central African States",
+  "ECOWAS": "Economic Community of West African States",
+  "IGAD": "Intergovernmental Authority on Development",
+  "SADC": "Southern African Development Community"
+ },
+ "countries": [
+  {
+   "iso3": "AGO",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Congo",
+     "kind": "river",
+     "size": "2,920 km",
+     "listed_by": [
+      "COD",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "COG",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Okavango",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "AGO",
+      "BWA",
+      "NAM"
+     ],
+     "shared_with": [
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Portuguese 71.2% (official), Umbundu 23%, Kikongo 8.2%, Kimbundu 7.8%, Chokwe 6.5%, Nhaneca 3.4%, Nganguela 3.1%, Fiote 2.4%, Kwanhama 2.3%, Muhumbi 2.1%, Luvale 1%, other 3.6%  (2014 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BDI",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Lake Tanganyika",
+     "kind": "lake",
+     "size": "32,000 sq km",
+     "listed_by": [
+      "BDI",
+      "COD",
+      "TZA",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Kirundi (official), French (official), English (official, least spoken), Swahili (2008 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BEN",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Niger",
+     "kind": "river",
+     "size": "4,200 km",
+     "listed_by": [
+      "GIN",
+      "MLI",
+      "NER",
+      "NGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      },
+      {
+       "iso3": "NER",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "55 languages; French (official); Fon (a Gbe language), Yom (a Gur language) and Yoruba are the most important indigenous languages in the south; half a dozen regionally important languages in the north, including Bariba and Fulfulde",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BFA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": "suspended"
+    }
+   ],
+   "waters": [
+    {
+     "name": "Volta",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "BFA",
+      "GHA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GHA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Mossi 52.9%, Fula 7.8%, Gourmantche 6.8%, Dyula 5.7%, Bissa 3.3%, Gurunsi 3.2%, French (official) 2.2%, Bwamu 2%, Dagara 2%, San 1.7%, Marka 1.6%, Bobo 1.5%, Senufo 1.5%, Lobi 1.2%, other 6.6% (2019 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "BWA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Limpopo",
+     "kind": "river",
+     "size": "1,800 km",
+     "listed_by": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZWE"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ZAF",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Okavango",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "AGO",
+      "BWA",
+      "NAM"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Setswana 77.3%, Sekalanga 7.4%, Shekgalagadi 3.4%, English (official) 2.8%, Zezuru/Shona 2%, Sesarwa 1.7%, Sembukushu 1.6%, Ndebele 1%, other 2.8% (2011 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CAF",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Ubangi",
+     "kind": "river",
+     "size": "2,270 km",
+     "listed_by": [
+      "CAF",
+      "COD",
+      "COG"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "COG",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), Sangho (lingua franca and national language), tribal languages",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CIV",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "French (official), 60 native dialects of which Dioula is the most widely spoken",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CMR",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Lake Chad",
+     "kind": "lake",
+     "size": "10,360-25,900 sq km",
+     "listed_by": [
+      "CMR",
+      "NER",
+      "NGA",
+      "TCD"
+     ],
+     "shared_with": [
+      {
+       "iso3": "NER",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      },
+      {
+       "iso3": "TCD",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "24 major African language groups, English (official), French (official)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "COD",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Congo",
+     "kind": "river",
+     "size": "2,920 km",
+     "listed_by": [
+      "COD",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "COG",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ubangi",
+     "kind": "river",
+     "size": "2,270 km",
+     "listed_by": [
+      "CAF",
+      "COD",
+      "COG"
+     ],
+     "shared_with": [
+      {
+       "iso3": "CAF",
+       "name": null
+      },
+      {
+       "iso3": "COG",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Albert",
+     "kind": "lake",
+     "size": "5,590 sq km",
+     "listed_by": [
+      "COD",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "UGA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Edward",
+     "kind": "lake",
+     "size": "2,150 sq km",
+     "listed_by": [
+      "COD",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "UGA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Kivu",
+     "kind": "lake",
+     "size": "2,220 sq km",
+     "listed_by": [
+      "COD",
+      "RWA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "RWA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Mweru",
+     "kind": "lake",
+     "size": "4,350 sq km",
+     "listed_by": [
+      "COD",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ZMB",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Tanganyika",
+     "kind": "lake",
+     "size": "32,000 sq km",
+     "listed_by": [
+      "BDI",
+      "COD",
+      "TZA",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BDI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), Lingala (a trade language), Kingwana (a dialect of Kiswahili or Swahili), Kikongo, Tshiluba",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "COG",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Congo",
+     "kind": "river",
+     "size": "2,920 km",
+     "listed_by": [
+      "COD",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "AGO",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ubangi",
+     "kind": "river",
+     "size": "2,270 km",
+     "listed_by": [
+      "CAF",
+      "COD",
+      "COG"
+     ],
+     "shared_with": [
+      {
+       "iso3": "CAF",
+       "name": null
+      },
+      {
+       "iso3": "COD",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), French Lingala and Monokutuba (trade languages), many local languages and dialects (of which Kikongo is the most widespread)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "COM",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Arabic (official), French (official), Shikomoro (official; similar to Swahili), Comorian",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "CPV",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Portuguese (official), Crioulo (a Portuguese-based creole language with two main dialects)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "DJI",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Abhe Bad/Abhe Bid Hayk",
+     "kind": "lake",
+     "size": "780 sq km",
+     "listed_by": [
+      "DJI",
+      "ETH"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ETH",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), Arabic (official), Somali, Afar",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "DZA",
+   "blocs": [
+    {
+     "id": "AMU",
+     "name": "Arab Maghreb Union",
+     "qualifier": null
+    },
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Arabic (official), French (lingua franca), Tamazight (official) (dialects include Kabyle (Taqbaylit), Shawiya (Tacawit), Mzab, Tuareg (Tamahaq))",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "EGY",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Nile",
+     "kind": "river",
+     "size": "6,650 km",
+     "listed_by": [
+      "EGY",
+      "RWA",
+      "SDN",
+      "SSD",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "RWA",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      },
+      {
+       "iso3": "SSD",
+       "name": null
+      },
+      {
+       "iso3": "SDN",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Arabic (official); English and French widely understood by educated classes",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ERI",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Tigrinya (official), Arabic (official), English (official), Tigre, Kunama, Afar, other Cushitic languages",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ETH",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Blue Nile",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "ETH",
+      "SDN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "SDN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Abhe Bad/Abhe Bid Hayk",
+     "kind": "lake",
+     "size": "780 sq km",
+     "listed_by": [
+      "DJI",
+      "ETH"
+     ],
+     "shared_with": [
+      {
+       "iso3": "DJI",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Turkana",
+     "kind": "lake",
+     "size": "6,400 sq km",
+     "listed_by": [
+      "ETH",
+      "KEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "KEN",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Oromo (official regional working language) 33.8%, Amharic (official national language) 29.3%, Somali (official regional working language) 6.2%, Tigrigna (Tigrinya) (official regional working language) 5.9%, Sidamo 4%, Wolaytta 2.2%, Gurage 2%, Afar (official regional working language) 1.7%, Hadiyya 1.7%, Gamo 1.5%, Gedeo 1.3%, Opuuo 1.2%, Kafa 1.1%, other 8.1%, English (2007 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GAB",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": "suspended"
+    }
+   ],
+   "waters": [],
+   "languages": "French (official), Fang, Myene, Nzebi, Bapounou/Eschira, Bandjabi",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GHA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Volta",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "BFA",
+      "GHA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BFA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Asante 16%, Ewe 14%, Fante 11.6%, Boron (Brong) 4.9%, Dagomba 4.4%, Dangme 4.2%, Dagarte (Dagaba) 3.9%, Kokomba 3.5%, Akyem 3.2%, Ga 3.1%, other 31.2% (2010 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GIN",
+   "blocs": [],
+   "waters": [
+    {
+     "name": "Gambia",
+     "kind": "river",
+     "size": "1,094 km",
+     "listed_by": [
+      "GIN",
+      "GMB",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "SEN",
+       "name": null
+      },
+      {
+       "iso3": "GMB",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Niger",
+     "kind": "river",
+     "size": "4,200 km",
+     "listed_by": [
+      "GIN",
+      "MLI",
+      "NER",
+      "NGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      },
+      {
+       "iso3": "NER",
+       "name": null
+      },
+      {
+       "iso3": "BEN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Senegal",
+     "kind": "river",
+     "size": "1,641 km",
+     "listed_by": [
+      "MLI",
+      "MRT",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "SEN",
+       "name": null
+      },
+      {
+       "iso3": "MRT",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), Pular, Maninka, Susu, other native languages",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GMB",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Gambia",
+     "kind": "river",
+     "size": "1,094 km",
+     "listed_by": [
+      "GIN",
+      "GMB",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "SEN",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "English (official), Mandinka, Wolof, Fula, other indigenous vernaculars",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GNB",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Portuguese-based Creole, Portuguese (official; largely used as a second or third language), Pular (a Fula language), Mandingo",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "GNQ",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Spanish (official) 67.6%, other (includes Fang, Bubi, Portuguese (official), French (official), Fa d'Ambo spoken in Annobon) 32.4% (1994 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "KEN",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Lake Turkana",
+     "kind": "lake",
+     "size": "6,400 sq km",
+     "listed_by": [
+      "ETH",
+      "KEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ETH",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Victoria",
+     "kind": "lake",
+     "size": "62,940 sq km",
+     "listed_by": [
+      "KEN",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "English (official), Kiswahili (official), numerous indigenous languages",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "LBR",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "English 20% (official) and 27 indigenous languages, including Liberian English variants",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "LBY",
+   "blocs": [
+    {
+     "id": "AMU",
+     "name": "Arab Maghreb Union",
+     "qualifier": null
+    },
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Arabic (official), Italian, English (all widely understood in the major cities); Tamazight (Nafusi, Ghadamis, Suknah, Awjilah, Tamasheq)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "LSO",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Orange",
+     "kind": "river",
+     "size": "2,092 km",
+     "listed_by": [
+      "LSO",
+      "NAM",
+      "ZAF"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ZAF",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Sesotho (official), English (official), Phuthi, Xhosa, Zulu",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MAR",
+   "blocs": [
+    {
+     "id": "AMU",
+     "name": "Arab Maghreb Union",
+     "qualifier": null
+    },
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Arabic (official), Tamazight languages (Tamazight (official), Tachelhit, Tarifit), French (often the language of business, government, and diplomacy)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MDG",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Malagasy (official) 99.9%, French (official) 23.6%, English 8.2%, other 0.6% (2018 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MLI",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": "suspended"
+    }
+   ],
+   "waters": [
+    {
+     "name": "Niger",
+     "kind": "river",
+     "size": "4,200 km",
+     "listed_by": [
+      "GIN",
+      "MLI",
+      "NER",
+      "NGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      },
+      {
+       "iso3": "NER",
+       "name": null
+      },
+      {
+       "iso3": "BEN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Senegal",
+     "kind": "river",
+     "size": "1,641 km",
+     "listed_by": [
+      "MLI",
+      "MRT",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "SEN",
+       "name": null
+      },
+      {
+       "iso3": "MRT",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Bambara (official), French 17.2%, Peuhl/Foulfoulbe/Fulani 9.4%, Dogon 7.2%, Maraka/Soninke 6.4%, Malinke 5.6%, Sonrhai/Djerma 5.6%, Minianka 4.3%, Tamacheq 3.5%, Senoufo 2.6%, Bobo 2.1%, other 6.3%, unspecified 0.7% (2009 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MOZ",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Limpopo",
+     "kind": "river",
+     "size": "1,800 km",
+     "listed_by": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZWE"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZAF",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Malawi",
+     "kind": "lake",
+     "size": "22,490 sq km",
+     "listed_by": [
+      "MOZ",
+      "MWI",
+      "TZA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Makhuwa 26.1%, Portuguese (official) 16.6%, Tsonga 8.6%, Nyanja 8.1, Sena 7.1%, Lomwe 7.1%, Chuwabo 4.7%, Ndau 3.8%, Tswa 3.8%, other Mozambican languages 11.8%, other 0.5%, unspecified 1.8% (2017 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MRT",
+   "blocs": [
+    {
+     "id": "AMU",
+     "name": "Arab Maghreb Union",
+     "qualifier": null
+    },
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Senegal",
+     "kind": "river",
+     "size": "1,641 km",
+     "listed_by": [
+      "MLI",
+      "MRT",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "SEN",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Arabic (official and national), Pular, Soninke, Wolof (all national languages), French",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MUS",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Creole 86.5%, Bhojpuri 5.3%, French 4.1%, two languages 1.4%, other 2.6% (includes English, one of the two official languages of the National Assembly, which is spoken by less than 1% of the population), unspecified 0.1% (2011 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "MWI",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Malawi",
+     "kind": "lake",
+     "size": "22,490 sq km",
+     "listed_by": [
+      "MOZ",
+      "MWI",
+      "TZA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "English (official), Chewa (dominant), Lambya, Lomwe, Ngoni, Nkhonde, Nyakyusa, Nyanja, Sena, Tonga, Tumbuka, Yao",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "NAM",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Okavango",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "AGO",
+      "BWA",
+      "NAM"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Orange",
+     "kind": "river",
+     "size": "2,092 km",
+     "listed_by": [
+      "LSO",
+      "NAM",
+      "ZAF"
+     ],
+     "shared_with": [
+      {
+       "iso3": "LSO",
+       "name": null
+      },
+      {
+       "iso3": "ZAF",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Oshiwambo languages 49.7%, Nama/Damara 11%, Kavango languages 10.4%, Afrikaans 9.4%, Herero languages 9.2%, Zambezi languages 4.9%, English (official) 2.3%, other African languages 1.5%, other European languages 0.7%, other 1% (2016 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "NER",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": "suspended"
+    }
+   ],
+   "waters": [
+    {
+     "name": "Niger",
+     "kind": "river",
+     "size": "4,200 km",
+     "listed_by": [
+      "GIN",
+      "MLI",
+      "NER",
+      "NGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      },
+      {
+       "iso3": "BEN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Chad",
+     "kind": "lake",
+     "size": "10,360-25,900 sq km",
+     "listed_by": [
+      "CMR",
+      "NER",
+      "NGA",
+      "TCD"
+     ],
+     "shared_with": [
+      {
+       "iso3": "CMR",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      },
+      {
+       "iso3": "TCD",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Hausa, Zarma, French (official), Fufulde, Tamashek, Kanuri, Gurmancema, Tagdal",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "NGA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Niger",
+     "kind": "river",
+     "size": "4,200 km",
+     "listed_by": [
+      "GIN",
+      "MLI",
+      "NER",
+      "NGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "NER",
+       "name": null
+      },
+      {
+       "iso3": "BEN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Chad",
+     "kind": "lake",
+     "size": "10,360-25,900 sq km",
+     "listed_by": [
+      "CMR",
+      "NER",
+      "NGA",
+      "TCD"
+     ],
+     "shared_with": [
+      {
+       "iso3": "CMR",
+       "name": null
+      },
+      {
+       "iso3": "NER",
+       "name": null
+      },
+      {
+       "iso3": "TCD",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "English (official), Hausa, Yoruba, Igbo (Ibo), Fulani, over 500 additional indigenous languages",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "RWA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Nile",
+     "kind": "river",
+     "size": "6,650 km",
+     "listed_by": [
+      "EGY",
+      "RWA",
+      "SDN",
+      "SSD",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "EGY",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      },
+      {
+       "iso3": "SSD",
+       "name": null
+      },
+      {
+       "iso3": "SDN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Kivu",
+     "kind": "lake",
+     "size": "2,220 sq km",
+     "listed_by": [
+      "COD",
+      "RWA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Kinyarwanda (official, universal Bantu vernacular) 93.2%, French (official) <0.1%, English (official) <0.1%, Swahili/Kiswahili (official, used in commercial centers) <0.1%, more than one language, other 6.3%, unspecified 0.3% (2002 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SDN",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": "suspended"
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Blue Nile",
+     "kind": "river",
+     "size": "1,600 km",
+     "listed_by": [
+      "ETH",
+      "SDN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "ETH",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Nile",
+     "kind": "river",
+     "size": "6,650 km",
+     "listed_by": [
+      "EGY",
+      "RWA",
+      "SDN",
+      "SSD",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "EGY",
+       "name": null
+      },
+      {
+       "iso3": "RWA",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      },
+      {
+       "iso3": "SSD",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Arabic (official), English (official), Nubian, Ta Bedawie, Fur",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SEN",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Gambia",
+     "kind": "river",
+     "size": "1,094 km",
+     "listed_by": [
+      "GIN",
+      "GMB",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "GMB",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Senegal",
+     "kind": "river",
+     "size": "1,641 km",
+     "listed_by": [
+      "MLI",
+      "MRT",
+      "SEN"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MLI",
+       "name": null
+      },
+      {
+       "iso3": "GIN",
+       "name": null
+      },
+      {
+       "iso3": "MRT",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), Wolof, Pulaar, Jola, Mandinka, Serer, Soninke",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SLE",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "English (official, regular use limited to literate minority), Mende (principal vernacular in the south), Temne (principal vernacular in the north), Krio (English-based Creole, spoken by the descendants of freed Jamaican slaves; a first language for 10% of the population but understood by 95%)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SOM",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Somali (official), Arabic (official), Italian, English",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SSD",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Nile",
+     "kind": "river",
+     "size": "6,650 km",
+     "listed_by": [
+      "EGY",
+      "RWA",
+      "SDN",
+      "SSD",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "EGY",
+       "name": null
+      },
+      {
+       "iso3": "RWA",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      },
+      {
+       "iso3": "SDN",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "English (official), Arabic (includes Juba and Sudanese variants), ethnic languages include Dinka, Nuer, Bari, Zande, Shilluk",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "STP",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Portuguese 98.4% (official), Forro 36.2%, Cabo Verdian 8.5%, French 6.8%, Angolar 6.6%, English 4.9%, Lunguie 1%, other (including sign language) 2.4%; other Portuguese-based Creoles are also spoken (2012 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SWZ",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "English (official, used for government business), siSwati (official)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "SYC",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Seychellois Creole (official) 89.1%, English (official) 5.1%, French (official) 0.7%, other 3.8%, unspecified 1.4% (2010 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TCD",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Lake Chad",
+     "kind": "lake",
+     "size": "10,360-25,900 sq km",
+     "listed_by": [
+      "CMR",
+      "NER",
+      "NGA",
+      "TCD"
+     ],
+     "shared_with": [
+      {
+       "iso3": "CMR",
+       "name": null
+      },
+      {
+       "iso3": "NER",
+       "name": null
+      },
+      {
+       "iso3": "NGA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "French (official), Arabic (official), Sara (in south), more than 120 languages and dialects",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TGO",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "ECOWAS",
+     "name": "Economic Community of West African States",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "French (official, language of commerce), Ewe and Mina (in the south), Kabye (sometimes spelled Kabiye) and Dagomba (in the north)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TUN",
+   "blocs": [
+    {
+     "id": "AMU",
+     "name": "Arab Maghreb Union",
+     "qualifier": null
+    },
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    }
+   ],
+   "waters": [],
+   "languages": "Arabic (official, one of the languages of commerce), French (commerce), Tamazight",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "TZA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Nile",
+     "kind": "river",
+     "size": "6,650 km",
+     "listed_by": [
+      "EGY",
+      "RWA",
+      "SDN",
+      "SSD",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "EGY",
+       "name": null
+      },
+      {
+       "iso3": "RWA",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      },
+      {
+       "iso3": "SSD",
+       "name": null
+      },
+      {
+       "iso3": "SDN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Malawi",
+     "kind": "lake",
+     "size": "22,490 sq km",
+     "listed_by": [
+      "MOZ",
+      "MWI",
+      "TZA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Tanganyika",
+     "kind": "lake",
+     "size": "32,000 sq km",
+     "listed_by": [
+      "BDI",
+      "COD",
+      "TZA",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BDI",
+       "name": null
+      },
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Victoria",
+     "kind": "lake",
+     "size": "62,940 sq km",
+     "listed_by": [
+      "KEN",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "KEN",
+       "name": null
+      },
+      {
+       "iso3": "UGA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Kiswahili or Swahili (official), Kiunguja (name for Swahili in Zanzibar), English (official, primary language of commerce, administration, and higher education), Arabic, many local languages",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "UGA",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "EAC",
+     "name": "East African Community",
+     "qualifier": null
+    },
+    {
+     "id": "IGAD",
+     "name": "Intergovernmental Authority on Development",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Nile",
+     "kind": "river",
+     "size": "6,650 km",
+     "listed_by": [
+      "EGY",
+      "RWA",
+      "SDN",
+      "SSD",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "EGY",
+       "name": null
+      },
+      {
+       "iso3": "RWA",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      },
+      {
+       "iso3": "SSD",
+       "name": null
+      },
+      {
+       "iso3": "SDN",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Albert",
+     "kind": "lake",
+     "size": "5,590 sq km",
+     "listed_by": [
+      "COD",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Edward",
+     "kind": "lake",
+     "size": "2,150 sq km",
+     "listed_by": [
+      "COD",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Victoria",
+     "kind": "lake",
+     "size": "62,940 sq km",
+     "listed_by": [
+      "KEN",
+      "TZA",
+      "UGA"
+     ],
+     "shared_with": [
+      {
+       "iso3": "KEN",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "English (official), Ganda or Luganda (most widely used of the Niger-Congo languages and the language used most often in the capital), other Niger-Congo languages, Nilo-Saharan languages, Swahili (official), Arabic",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ZAF",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Limpopo",
+     "kind": "river",
+     "size": "1,800 km",
+     "listed_by": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZWE"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Orange",
+     "kind": "river",
+     "size": "2,092 km",
+     "listed_by": [
+      "LSO",
+      "NAM",
+      "ZAF"
+     ],
+     "shared_with": [
+      {
+       "iso3": "LSO",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "isiZulu or Zulu (official) 25.3%, isiXhosa or Xhosa (official) 14.8%, Afrikaans (official) 12.2%, Sepedi or Pedi (official) 10.1%, Setswana or Tswana (official) 9.1%, English (official) 8.1%, Sesotho or Sotho (official) 7.9%, Xitsonga or Tsonga (official) 3.6%, siSwati or Swati (official) 2.8%, Tshivenda or Venda (official) 2.5%, isiNdebele or Ndebele (official) 1.6%, other (includes South African sign language (official) and Khoi or Khoisan or Khoe languages) 2% (2018 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ZMB",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Congo",
+     "kind": "river",
+     "size": "2,920 km",
+     "listed_by": [
+      "COD",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "COG",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZWE",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Mweru",
+     "kind": "lake",
+     "size": "4,350 sq km",
+     "listed_by": [
+      "COD",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "COD",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lake Tanganyika",
+     "kind": "lake",
+     "size": "32,000 sq km",
+     "listed_by": [
+      "BDI",
+      "COD",
+      "TZA",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BDI",
+       "name": null
+      },
+      {
+       "iso3": "COD",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Bemba 33.4%, Nyanja 14.7%, Tonga 11.4%, Lozi 5.5%, Chewa 4.5%, Nsenga 2.9%, Tumbuka 2.5%, Lunda (North Western) 1.9%, Kaonde 1.8%, Lala 1.8%, Lamba 1.8%, English (official) 1.7%, Luvale 1.5%, Mambwe 1.3%, Namwanga 1.2%, Lenje 1.1%, Bisa 1%, other 9.7%, unspecified 0.2% (2010 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  },
+  {
+   "iso3": "ZWE",
+   "blocs": [
+    {
+     "id": "AU",
+     "name": "African Union",
+     "qualifier": null
+    },
+    {
+     "id": "COMESA",
+     "name": "Common Market for Eastern and Southern Africa",
+     "qualifier": null
+    },
+    {
+     "id": "SADC",
+     "name": "Southern African Development Community",
+     "qualifier": null
+    }
+   ],
+   "waters": [
+    {
+     "name": "Limpopo",
+     "kind": "river",
+     "size": "1,800 km",
+     "listed_by": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZWE"
+     ],
+     "shared_with": [
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "ZAF",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zambezi",
+     "kind": "river",
+     "size": "2,740 km",
+     "listed_by": [
+      "AGO",
+      "MWI",
+      "ZMB"
+     ],
+     "shared_with": [
+      {
+       "iso3": "AGO",
+       "name": null
+      },
+      {
+       "iso3": "ZMB",
+       "name": null
+      },
+      {
+       "iso3": "NAM",
+       "name": null
+      },
+      {
+       "iso3": "BWA",
+       "name": null
+      },
+      {
+       "iso3": "MOZ",
+       "name": null
+      },
+      {
+       "iso3": "MWI",
+       "name": null
+      },
+      {
+       "iso3": "TZA",
+       "name": null
+      }
+     ]
+    }
+   ],
+   "languages": "Shona (official, most widely spoken) 80.9%, Ndebele (official, second most widely spoken) 11.5%, English (official, traditionally used for official business) 0.3%, 13 minority languages (official; includes Chewa, Chibarwe, Kalanga, Koisan, Nambya, Ndau, Shangani, sign language, Sotho, Tonga, Tswana, Venda, and Xhosa) 7%, other 0.3% (2022 est.)",
+   "sources": [
+    "cia-factbook-2026"
+   ]
+  }
+ ]
+}

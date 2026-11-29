@@ -58,5 +58,13 @@
       "raw/wb-wdi/NY.GDP.PCAP.CD",
       "raw/wb-wdi/IT.NET.USER.ZS"
     ]
+  },
+  "connections.json": {
+    "sources": [
+      "cia-factbook-2026"
+    ],
+    "derived_from": [
+      "raw/cia-factbook-2026/africa"
+    ]
   }
 }

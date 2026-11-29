@@ -31,7 +31,8 @@ CLAIM_FILES = {
     "disputes.json": ("disputes", ("claimants", "note")),
     "peoples.json": ("links", ("note",)),  # how the border came to cut through a people
     "independence.json": ("countries", ("text",)),  # Factbook independence text per country
-    "snapshot.json": ("facts", ("value",)),  # one record per snapshot figure (capital, WDI indicators)
+    "snapshot.json": ("facts", ("value",)),
+    "connections.json": ("countries", ("languages",)),  # Factbook blocs, shared waters, languages  # one record per snapshot figure (capital, WDI indicators)
 }
 
 

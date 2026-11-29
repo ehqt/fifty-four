@@ -4,10 +4,12 @@ import {
   formatEventDate,
   formatFact,
   linkTitle,
+  loadConnections,
   loadEvents,
   loadMapData,
   loadPeoples,
   loadSnapshot,
+  type ConnectionsData,
   type EventsData,
   type MapData,
   type MapEvent,
@@ -17,7 +19,7 @@ import {
 import { href, onLinkClick } from "../router";
 import { Reading } from "./Reading";
 
-type Loaded = { map: MapData; snapshot: SnapshotData; events: EventsData; peoples: PeoplesData };
+type Loaded = { map: MapData; snapshot: SnapshotData; events: EventsData; peoples: PeoplesData; connections: ConnectionsData };
 
 function Link({ to, children }: { to: string; children: React.ReactNode }) {
   return <a href={href(to)} onClick={onLinkClick(to)}>{children}</a>;
@@ -26,16 +28,16 @@ function Link({ to, children }: { to: string; children: React.ReactNode }) {
 export function CountryPage({ iso3 }: { iso3: string }) {
   const [d, setD] = useState<Loaded | null | "error">(null);
   useEffect(() => {
-    Promise.all([loadMapData(), loadSnapshot(), loadEvents(), loadPeoples()]).then(
-      ([map, snapshot, events, peoples]) => setD({ map, snapshot, events, peoples }),
+    Promise.all([loadMapData(), loadSnapshot(), loadEvents(), loadPeoples(), loadConnections()]).then(
+      ([map, snapshot, events, peoples, connections]) => setD({ map, snapshot, events, peoples, connections }),
       () => setD("error"),
     );
   }, []);
   if (d === "error") return <Reading><h1>Country</h1><p>The data failed to load.</p></Reading>;
   if (!d) return <Reading><p>Loading…</p></Reading>;
 
-  const { map, snapshot, events, peoples } = d;
-  const nameOf = (c: string) => map.countries.features.find((f) => f.properties.iso3 === c)?.properties.name ?? c;
+  const { map, snapshot, events, peoples, connections } = d;
+  const nameOf = (c: string) => map.countries.features.find((f) => f.properties.iso3 === c)?.properties.name_long ?? c;
   const country = map.countries.features.find((f) => f.properties.iso3 === iso3)?.properties;
   if (!country) {
     return <Reading><h1>Not found</h1><p>No country has this code. <Link to="/">Back to the map</Link></p></Reading>;
@@ -128,7 +130,7 @@ export function CountryPage({ iso3 }: { iso3: string }) {
       )}
 
       <h2>How {country.name} connects</h2>
-      <p>[placeholder] Blocs, shared rivers and lakes, and languages are being sourced.</p>
+      <Connects iso3={iso3} data={connections} nameOf={nameOf} />
     </Reading>
   );
 }
@@ -171,5 +173,54 @@ function EventItem({ ev, nameOf, iso3 }: { ev: MapEvent; nameOf: (c: string) => 
         })}
       </ol>
     </li>
+  );
+}
+
+function Connects({ iso3, data, nameOf }: { iso3: string; data: ConnectionsData; nameOf: (c: string) => string }) {
+  const c = data.byCountry.get(iso3);
+  if (!c) return <p>[placeholder]</p>;
+  return (
+    <div className="connects">
+      <section>
+        <div className="section-label">BLOCS</div>
+        {c.blocs.length === 0 ? (
+          <p>The Factbook lists no African regional bloc for {nameOf(iso3)}.</p>
+        ) : (
+          <ul className="chips">
+            {c.blocs.map((b) => (
+              <li key={b.id}>
+                <strong>{b.name}</strong>
+                {b.qualifier && <span>{b.qualifier}</span>}
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+      <section>
+        <div className="section-label">SHARED RIVERS AND LAKES</div>
+        {c.waters.length === 0 ? (
+          <p>The Factbook lists no major river or lake that {nameOf(iso3)} shares.</p>
+        ) : (
+          <ul className="chips">
+            {c.waters.map((w) => (
+              <li key={w.name}>
+                <strong>{w.name}</strong>
+                <span>
+                  {w.size} · with {w.shared_with.map((s) => (s.iso3 ? nameOf(s.iso3) : s.name)).join(", ")}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+      <section>
+        <div className="section-label">LANGUAGES</div>
+        <p>{c.languages}</p>
+      </section>
+      <p className="snapshot-note">
+        Source: {data.asOf}. Blocs are the African Union and the eight regional economic communities it recognises,
+        as the Factbook lists them. A river or lake appears when the Factbook entry of any country sharing it lists it.
+      </p>
+    </div>
   );
 }

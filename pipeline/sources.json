@@ -47,7 +47,7 @@
       "license_url": "https://github.com/factbook/factbook.json/blob/master/LICENSE.md",
       "attribution": "The World Factbook, Central Intelligence Agency (public domain), final edition January 2026, as mirrored by factbook.json.",
       "redistribute": "yes",
-      "notes": "The CIA stopped publishing the Factbook on 2026-02-04. Pinned to mirror commit 783ed27 (auto-update week 4, 2026-01-22), the last data update. Used for independence dates (Government > Independence), capitals (Government > Capital) and median age (People and Society > Median age, 2025 est.). Files are named by FIPS 10-4 codes, not ISO.",
+      "notes": "The CIA stopped publishing the Factbook on 2026-02-04. Pinned to mirror commit 783ed27 (auto-update week 4, 2026-01-22), the last data update. Used for independence dates (Government > Independence), capitals (Government > Capital) median age (People and Society > Median age, 2025 est.), and the country page's blocs, shared rivers and lakes, and languages. Files are named by FIPS 10-4 codes, not ISO.",
       "downloads": [
         {
           "name": "africa",

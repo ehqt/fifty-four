@@ -235,3 +235,23 @@ export function formatFact(fact: SnapshotFact | undefined): string {
       return v.toLocaleString("en-GB");
   }
 }
+
+// How a country connects (CIA World Factbook, final edition): blocs, shared waters, languages.
+
+export type Connections = {
+  iso3: string;
+  blocs: { id: string; name: string; qualifier: string | null }[];
+  waters: { name: string; kind: "river" | "lake"; size: string; listed_by: string[]; shared_with: { iso3: string | null; name: string | null }[] }[];
+  languages: string;
+  sources: string[];
+};
+export type ConnectionsData = { asOf: string; byCountry: Map<string, Connections> };
+
+let connectionsCache: Promise<ConnectionsData> | null = null;
+
+export function loadConnections(): Promise<ConnectionsData> {
+  connectionsCache ??= fetch(url("connections.json"))
+    .then((r) => r.json() as Promise<{ as_of: string; countries: Connections[] }>)
+    .then((d) => ({ asOf: d.as_of, byCountry: new Map(d.countries.map((c) => [c.iso3, c])) }));
+  return connectionsCache;
+}

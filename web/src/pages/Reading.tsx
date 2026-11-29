@@ -72,7 +72,8 @@ export function AboutPage() {
         Each country page shows figures as of {SNAPSHOT_YEAR}. Population, urban share, GDP per person and internet
         use come from the World Bank's World Development Indicators (CC BY 4.0); capitals and median age from the
         final CIA World Factbook. Where a {SNAPSHOT_YEAR} figure is missing we show the latest from 2020 on, with its
-        year in brackets; anything older is left as a placeholder.
+        year in brackets; anything older is left as a placeholder. The "how it connects" section (regional blocs,
+        shared rivers and lakes, languages) is as the final Factbook lists it.
       </p>
 
       <h3>Peoples vs borders</h3>
