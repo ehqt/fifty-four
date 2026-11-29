@@ -278,3 +278,27 @@ button { font: inherit; }
 .reading .timeline-compact li { font-size: 15px; }
 .reading .timeline-compact span { color: var(--ink-soft); font-size: 14px; }
 @media (max-width: 560px) { .timeline-compact li { grid-template-columns: 1fr; gap: 2px; } }
+
+.country-grid { list-style: none; padding: 0; columns: 3 180px; column-gap: 24px; }
+.reading .country-grid li { font-size: 15px; padding: 3px 0; break-inside: avoid; }
+
+/* Tour player */
+.tour-card {
+  position: absolute; left: 16px; bottom: 16px; width: min(380px, calc(100% - 32px)); max-height: calc(100% - 96px); overflow-y: auto;
+  background: var(--panel); color: var(--text); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 18px 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+}
+.tour-card h2 { font-family: var(--font-head); font-size: 20px; margin: 6px 0 10px; color: var(--text-strong); }
+.tour-card p { font-size: 15px; line-height: 1.55; margin: 0 0 10px; }
+.tour-card .tour-intro { color: var(--text-muted); font-size: 14px; }
+.tour-sources { font-size: 13px; color: var(--text-muted); margin: 4px 0 12px; }
+.tour-sources summary { cursor: pointer; }
+.tour-sources .citations { font-size: 12px; }
+.tour-nav { display: flex; justify-content: space-between; gap: 8px; }
+.tour-nav button, .tour-nav a { font: inherit; font-size: 14px; padding: 8px 14px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.15); background: transparent; color: var(--text); cursor: pointer; text-decoration: none; }
+.tour-nav .primary { background: var(--peoples); color: #1a1205; border-color: transparent; font-weight: 600; }
+.tour-nav button:disabled { opacity: 0.4; cursor: default; }
+.tour-exit { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--text-muted); }
+@media (max-width: 720px) {
+  .tour-card { left: 0; right: 0; bottom: 0; width: auto; border-radius: 12px 12px 0 0; max-height: 55%; }
+}

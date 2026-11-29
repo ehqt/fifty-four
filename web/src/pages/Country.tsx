@@ -250,3 +250,30 @@ function Connects({ iso3, data, nameOf }: { iso3: string; data: ConnectionsData;
     </div>
   );
 }
+
+export function CountriesIndexPage() {
+  const [d, setD] = useState<{ map: MapData; texts: Map<string, CountryText> } | null>(null);
+  useEffect(() => {
+    Promise.all([loadMapData(), loadCountryTexts()]).then(([map, texts]) => setD({ map, texts }));
+  }, []);
+  if (!d) return <Reading><h1>Countries</h1><p>Loading…</p></Reading>;
+  const all = d.map.countries.features.map((f) => f.properties).sort((a, b) => a.name.localeCompare(b.name));
+  const featured = all.filter((c) => d.texts.has(c.iso3));
+  return (
+    <Reading>
+      <h1>Countries</h1>
+      <p>Every one of the 54 has a page with a 2025 snapshot. These {featured.length} also have a summary and five key events.</p>
+      <ul className="chips">
+        {featured.map((c) => (
+          <li key={c.iso3}><Link to={`/country/${c.iso3.toLowerCase()}`}>{c.name_long}</Link></li>
+        ))}
+      </ul>
+      <h2>All 54</h2>
+      <ul className="country-grid">
+        {all.map((c) => (
+          <li key={c.iso3}><Link to={`/country/${c.iso3.toLowerCase()}`}>{c.name_long}</Link></li>
+        ))}
+      </ul>
+    </Reading>
+  );
+}

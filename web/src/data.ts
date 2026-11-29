@@ -20,6 +20,8 @@ export type Dispute = {
   claimants: string;
   note: string;
   sources: string[];
+  citations?: Citation[];
+  status?: "draft" | "verified" | "approved";
 };
 
 export type Independence = {
@@ -276,4 +278,34 @@ export function loadCountryTexts(): Promise<Map<string, CountryText>> {
     .then((d) => new Map(d.countries.map((c) => [c.iso3, c])))
     .catch(() => new Map());
   return textsCache;
+}
+
+// Guided tours (content lane): map steps with cited captions.
+
+export type TourStep = {
+  lens: "nations" | "peoples";
+  year: number;
+  center: [number, number];
+  zoom: number;
+  sel: string | null;
+  caption: { text: string; sources: string[] }[];
+};
+export type Tour = {
+  slug: string;
+  title: string;
+  intro: { text: string; sources: string[] }[];
+  steps: TourStep[];
+  sources: string[];
+  citations: Citation[];
+  status: "draft" | "verified" | "approved";
+};
+
+let toursCache: Promise<Tour[]> | null = null;
+
+export function loadTours(): Promise<Tour[]> {
+  toursCache ??= fetch(url("tours.json"))
+    .then((r) => (r.ok ? (r.json() as Promise<{ tours: Tour[] }>) : { tours: [] }))
+    .then((d) => d.tours)
+    .catch(() => []);
+  return toursCache;
 }

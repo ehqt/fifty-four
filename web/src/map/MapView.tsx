@@ -74,9 +74,13 @@ type Props = {
   events: MapEvent[];
   selection: Selection;
   onSelect: (sel: Selection) => void;
+  /** Controlled camera (guided tours): the map flies here whenever it changes. */
+  camera?: { center: [number, number]; zoom: number } | null;
+  /** Keep the camera in the #map= hash (the main map) or not (tours). */
+  hash?: boolean;
 };
 
-export function MapView({ data, peoples, lens, year, events, selection, onSelect }: Props) {
+export function MapView({ data, peoples, lens, year, events, selection, onSelect, camera = null, hash = true }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const labelsRef = useRef<Map<string, HTMLDivElement>>(new Map());
@@ -84,7 +88,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
   const lensRef = useRef(lens);
   lensRef.current = lens;
   // Read once: MapLibre deletes its #map= hash when a map is removed (StrictMode remounts in dev).
-  const initialCamera = useRef(parseCameraHash(window.location.hash));
+  const initialCamera = useRef(camera ?? (hash ? parseCameraHash(window.location.hash) : null));
   const [ready, setReady] = useState(false);
   const [peoplesReady, setPeoplesReady] = useState(false);
   const onSelectRef = useRef(onSelect);
@@ -98,7 +102,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
       style: STYLE,
       ...(camera ?? { bounds: AFRICA_BOUNDS }),
       fitBoundsOptions: { padding: 24 },
-      hash: "map",
+      hash: hash ? "map" : false,
       minZoom: 1.5,
       maxZoom: 7,
       renderWorldCopies: false,
@@ -168,6 +172,15 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
       labelsRef.current.clear();
     };
   }, [data]);
+
+  // Tours: fly to each step's camera.
+  const cameraKey = camera ? `${camera.center.join(",")},${camera.zoom}` : "";
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !camera) return;
+    map.flyTo({ center: camera.center, zoom: camera.zoom, duration: 1600, essential: true });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, cameraKey]);
 
   // Peoples layers go in once their data has loaded, under the dashed disputes.
   useEffect(() => {
@@ -293,7 +306,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
       }
     }
     marked.current = next;
-    if (selection?.kind === "people" && peoples && !initialCamera.current) {
+    if (selection?.kind === "people" && peoples && !initialCamera.current && !camera) {
       const members = new Set(peoples.links.get(selection.id)?.members ?? []);
       const bounds = new maplibregl.LngLatBounds();
       for (const f of peoples.shapes.features) {

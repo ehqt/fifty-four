@@ -62,7 +62,7 @@ def check_registry(registry: dict) -> list:
 def check_published(manifest: dict, files: list, sources: dict) -> list:
     errors = []
     for name in files:
-        if name not in ("manifest.json", "events.json", "countries.json") and name not in manifest and name not in CLAIM_FILES:
+        if name not in ("manifest.json", "events.json", "countries.json", "tours.json") and name not in manifest and name not in CLAIM_FILES:
             errors.append(f"data/{name}: not listed in manifest.json")
     for name, entry in manifest.items():
         if name not in files:
@@ -77,7 +77,8 @@ def check_published(manifest: dict, files: list, sources: dict) -> list:
     return errors
 
 
-def check_claims(label: str, records: list, fields: tuple, sources: dict) -> list:
+def check_claims(label: str, records: list, fields: tuple, sources) -> list:
+    """`sources` is every known id: registry sources plus content/citations.json."""
     errors = []
     for r in records:
         rid = r.get("id") or r.get("iso3", "?")
@@ -85,6 +86,9 @@ def check_claims(label: str, records: list, fields: tuple, sources: dict) -> lis
         for sid in cited:
             if sid not in sources:
                 errors.append(f"{label}/{rid}: unknown source id {sid}")
+        has_text = any(r.get(f) not in (None, "", []) and not is_placeholder(r.get(f)) for f in fields)
+        if "status" in r and has_text and r["status"] != "approved":
+            errors.append(f"{label}/{rid}: status {r['status']!r}, only approved text may be published")
         for f in fields:
             value = r.get(f)
             if value in (None, "", []):
@@ -138,6 +142,29 @@ def check_country_texts(doc: dict, known: set, published_events: set) -> list:
     return errors
 
 
+def check_tours(doc: dict, known: set, published_events: set) -> list:
+    errors = []
+    if doc.get("preview"):
+        errors.append("tours.json is a preview build (drafts included): run npm run events")
+    for t in doc.get("tours", []):
+        tid = t.get("slug", "?")
+        if t.get("status") != "approved":
+            errors.append(f"tours.json/{tid}: status {t.get('status')!r}, only approved tours may be published")
+        for n, st in enumerate(t.get("steps", []), start=1):
+            if not st.get("caption"):
+                errors.append(f"tours.json/{tid} step {n}: no caption")
+            for sent in st.get("caption", []):
+                if not sent.get("sources"):
+                    errors.append(f"tours.json/{tid} step {n}: caption sentence has no source id")
+                for sid in sent.get("sources", []):
+                    if sid not in known:
+                        errors.append(f"tours.json/{tid} step {n}: unknown source id {sid}")
+            sel = str(st.get("sel") or "")
+            if sel.startswith("event:") and sel[6:] not in published_events:
+                errors.append(f"tours.json/{tid} step {n}: event {sel[6:]} is not in events.json")
+    return errors
+
+
 def main() -> int:
     registry = json.loads(REGISTRY.read_text())
     sources = {s["id"]: s for s in registry.get("sources", []) if s.get("id")}
@@ -156,13 +183,19 @@ def main() -> int:
             events_doc = json.loads(events_path.read_text())
             published = {e.get("id") for e in events_doc.get("events", [])}
             errors += check_events(events_doc, set(sources) | cited)
+        tours_path = DATA / "tours.json"
+        if tours_path.exists():
+            errors += check_tours(json.loads(tours_path.read_text()), set(sources) | cited, published)
         texts_path = DATA / "countries.json"
         if texts_path.exists():
             errors += check_country_texts(json.loads(texts_path.read_text()), set(sources) | cited, published)
         for name, (key, fields) in CLAIM_FILES.items():
             path = DATA / name
             if path.exists():
-                errors += check_claims(name, json.loads(path.read_text())[key], fields, sources)
+                doc = json.loads(path.read_text())
+                if doc.get("preview"):
+                    errors.append(f"{name} is a preview build (drafts included): run npm run events")
+                errors += check_claims(name, doc[key], fields, set(sources) | cited)
 
     for e in errors:
         print(f"FAIL {e}")

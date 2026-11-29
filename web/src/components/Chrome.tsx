@@ -12,9 +12,9 @@ export function TopBar({ route }: { route: Route }) {
       </a>
       <nav className="nav" aria-label="Main">
         <a href={href("/")} onClick={onLinkClick("/")} aria-current={current("map")}>Map</a>
-        <span title="Coming soon">Tours</span>
+        <a href={href("/tours")} onClick={onLinkClick("/tours")} aria-current={current("tours") ?? current("tour")}>Tours</a>
         <span title="Coming soon">Stories</span>
-        <span title="Coming soon">Countries</span>
+        <a href={href("/countries")} onClick={onLinkClick("/countries")} aria-current={current("countries") ?? current("country")}>Countries</a>
         <a href={href("/people")} onClick={onLinkClick("/people")} aria-current={current("people") ?? current("peoples")}>Peoples</a>
         <a href={href("/about")} onClick={onLinkClick("/about")} aria-current={current("about")}>About</a>
       </nav>

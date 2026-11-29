@@ -39,6 +39,20 @@ One summary sentence for the top of the country page. [cia-factbook-2026]
 
 The same rules apply. A published country text may only list key events that are published too.
 
+## Contested areas: `content/disputes/<id>.md`
+
+```markdown
+---
+id: abyei                    # an area in pipeline/config/disputes.json, same as the file name
+claimants: "Who claims the area, in one neutral cited line. [cite-id]"
+status: draft
+verifier: ""
+---
+Note sentences, one per line, each cited. [cite-id]
+```
+
+Name every claimant, and never pick a side: no legal or moral verdicts in the site's own voice. Approved texts replace the `[placeholder]` fields in `web/public/data/disputes.json` when `npm run events` runs, so run it after `npm run data`.
+
 ## Citations: `content/citations.json`
 
 One entry per page that was actually opened:

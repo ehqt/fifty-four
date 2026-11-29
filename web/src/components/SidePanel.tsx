@@ -1,4 +1,4 @@
-import type { EventsData, KinLink, MapData, MapEvent, PeoplesData, SnapshotData } from "../data";
+import type { Citation, EventsData, KinLink, MapData, MapEvent, PeoplesData, SnapshotData } from "../data";
 import { formatDate, formatEventDate, formatFact, isPlaceholder, linkTitle } from "../data";
 import { href, onLinkClick } from "../router";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
@@ -110,9 +110,8 @@ export function SidePanel({ data, peoples, events, snapshot, lens, selection, on
         <p>{area.claimants}</p>
       </div>
       <p>{area.note}</p>
-      {!isPlaceholder(area.note) && area.sources.length > 0 && (
-        <p className="as-of">Sources: {area.sources.join(", ")}</p>
-      )}
+      {area.status && area.status !== "approved" && <p><span className="draft-badge">{area.status}: not yet reviewed</span></p>}
+      {!isPlaceholder(area.note) && area.sources.length > 0 && <SourceList ids={area.sources} citations={area.citations ?? []} />}
       <a className="button-link" href={href("/disputes")} onClick={onLinkClick("/disputes")}>
         <span>All contested areas</span><span aria-hidden="true">→</span>
       </a>
@@ -306,5 +305,29 @@ function Missing({ onClose }: { onClose: () => void }) {
         <CloseButton onClose={onClose} />
       </div>
     </aside>
+  );
+}
+
+/** Numbered source list for a text: pinned citations by title, registry datasets by name. */
+export function SourceList({ ids, citations }: { ids: string[]; citations: Citation[] }) {
+  return (
+    <div>
+      <div className="section-label">SOURCES</div>
+      <ol className="citations">
+        {ids.map((id) => {
+          const c = citations.find((x) => x.id === id);
+          return (
+            <li key={id}>
+              {c ? (
+                <>
+                  <a href={c.url} target="_blank" rel="noreferrer">{c.title}</a> ({c.publisher}
+                  {c.revision_date ? `, revision of ${formatDate(c.revision_date)}` : ""})
+                </>
+              ) : id === "cia-factbook-2026" ? "CIA World Factbook, final edition (January 2026)" : id}
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   );
 }

@@ -1,0 +1,606 @@
+{
+ "preview": false,
+ "tours": [
+  {
+   "slug": "borders",
+   "title": "How the borders were drawn",
+   "intro": [
+    {
+     "text": "Most of Africa's borders were drawn by colonial powers, and many cut across peoples.",
+     "sources": [
+      "wp-berlin-conference"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "lens": "nations",
+     "year": 2025,
+     "center": [
+      17,
+      2
+     ],
+     "zoom": 2.4,
+     "sel": null,
+     "caption": [
+      {
+       "text": "The Berlin Conference of 1884 to 1885, a meeting of fourteen countries, ended with the General Act of Berlin, an agreement regulating European colonisation and trade in Africa.",
+       "sources": [
+        "wp-berlin-conference"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 2025,
+     "center": [
+      22,
+      -3
+     ],
+     "zoom": 3.6,
+     "sel": "country:COD",
+     "caption": [
+      {
+       "text": "Some scholars warn against overstating its role: a 2024 study found that the only borders set at the conference were those of the Congo region, and that most of Africa's borders did not take their final form until over two decades later.",
+       "sources": [
+        "wp-berlin-conference"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 2025,
+     "center": [
+      22,
+      5
+     ],
+     "zoom": 2.5,
+     "sel": null,
+     "caption": [
+      {
+       "text": "By 1914, only Ethiopia and Liberia remained outside European control.",
+       "sources": [
+        "wp-scramble-for-africa"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1957,
+     "center": [
+      0.5,
+      8.3
+     ],
+     "zoom": 5.3,
+     "sel": "country:TGO",
+     "caption": [
+      {
+       "text": "During the First World War, the German protectorate of Togoland was split into French Togoland, now Togo, and British Togoland.",
+       "sources": [
+        "wp-british-togoland"
+       ]
+      },
+      {
+       "text": "In a May 1956 plebiscite, 58% of voters taking part chose to merge British Togoland with the Gold Coast, which became independent as Ghana, while the 42% against was reported as coming from the Ewe people (Togoland Congress).",
+       "sources": [
+        "wp-british-togoland"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "peoples",
+     "year": 2025,
+     "center": [
+      0.5,
+      7.5
+     ],
+     "zoom": 5.5,
+     "sel": "people:tek-405",
+     "caption": [
+      {
+       "text": "EPR-TEK, as of 2021, links the Ewe of Ghana with the Ewe and related groups of Togo, on both sides of that border.",
+       "sources": [
+        "epr-tek-2021"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 2025,
+     "center": [
+      35.3,
+      4.9
+     ],
+     "zoom": 6,
+     "sel": "dispute:ilemi-triangle",
+     "caption": [
+      {
+       "text": "The Ilemi Triangle dispute between Kenya and South Sudan arose from a 1914 treaty that used a straight line to divide territories that were both part of the British Empire.",
+       "sources": [
+        "wp-ilemi-triangle"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 2025,
+     "center": [
+      28.4,
+      9.6
+     ],
+     "zoom": 6,
+     "sel": "dispute:abyei",
+     "caption": [
+      {
+       "text": "In 1905, the British moved the nine Ngok Dinka chiefdoms of Abyei into Kordofan, and when they left in 1956 they left Abyei's status unclear.",
+       "sources": [
+        "wp-abyei"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "peoples",
+     "year": 2025,
+     "center": [
+      17,
+      2
+     ],
+     "zoom": 2.4,
+     "sel": null,
+     "caption": [
+      {
+       "text": "In GeoEPR and EPR-TEK, as of 2021, 154 of the 264 politically relevant ethnic groups listed for 49 of the 54 countries are linked to a group across a border.",
+       "sources": [
+        "geoepr-2021",
+        "epr-tek-2021"
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021",
+    "wp-abyei",
+    "wp-berlin-conference",
+    "wp-british-togoland",
+    "wp-ilemi-triangle",
+    "wp-scramble-for-africa"
+   ],
+   "citations": [
+    {
+     "id": "wp-abyei",
+     "title": "Abyei",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Abyei&oldid=1385547565",
+     "revision": 1385547565,
+     "revision_date": "2026-11-13",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-berlin-conference",
+     "title": "Berlin Conference",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Berlin_Conference&oldid=1388357334",
+     "revision": 1388357334,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-british-togoland",
+     "title": "British Togoland",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=British_Togoland&oldid=1385000337",
+     "revision": 1385000337,
+     "revision_date": "2026-11-11",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-ilemi-triangle",
+     "title": "Ilemi Triangle",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ilemi_Triangle&oldid=1384636830",
+     "revision": 1384636830,
+     "revision_date": "2026-11-09",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-scramble-for-africa",
+     "title": "Scramble for Africa",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Scramble_for_Africa&oldid=1388489885",
+     "revision": 1388489885,
+     "revision_date": "2026-11-28",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "slug": "independence-1960",
+   "title": "The 1960 independence wave",
+   "intro": [
+    {
+     "text": "Watch the map fill in on the independence dates of the CIA World Factbook's final edition.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "lens": "nations",
+     "year": 1955,
+     "center": [
+      17,
+      2
+     ],
+     "zoom": 2.4,
+     "sel": null,
+     "caption": [
+      {
+       "text": "By the end of 1955, the Factbook's dates make five of today's 54 countries independent: Ethiopia, Liberia, Egypt, Libya and South Africa, whose date is the forming of the Union in 1910.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1957,
+     "center": [
+      -1.0,
+      7.7
+     ],
+     "zoom": 4.6,
+     "sel": "event:gha-1957-independence",
+     "caption": [
+      {
+       "text": "On 6 March 1957, Ghana became independent from the United Kingdom, the first Sub-Saharan country in colonial Africa to do so, in the Factbook's words.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1958,
+     "center": [
+      -10.0,
+      10.6
+     ],
+     "zoom": 4.6,
+     "sel": "country:GIN",
+     "caption": [
+      {
+       "text": "Guinea followed on 2 October 1958, independent from France.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1960,
+     "center": [
+      12,
+      6
+     ],
+     "zoom": 2.7,
+     "sel": null,
+     "caption": [
+      {
+       "text": "In 1960 alone, 17 countries became independent, from Cameroon on 1 January to Mauritania on 28 November.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1960,
+     "center": [
+      -14.8,
+      15.1
+     ],
+     "zoom": 4.8,
+     "sel": "event:sen-1960-independence",
+     "caption": [
+      {
+       "text": "Senegal's independence came in two steps: from France on 4 April 1960, and in full on 20 August, after the federation with Mali was dissolved.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1960,
+     "center": [
+      45.2,
+      5.5
+     ],
+     "zoom": 4.2,
+     "sel": "event:som-1960-independence",
+     "caption": [
+      {
+       "text": "British Somaliland became independent on 26 June 1960 and Italian Somaliland on 1 July, and the two merged that day to form the Somali Republic.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1960,
+     "center": [
+      7.5,
+      9.4
+     ],
+     "zoom": 4.6,
+     "sel": "event:nga-1960-independence",
+     "caption": [
+      {
+       "text": "On 1 October 1960, Nigeria became independent from the United Kingdom.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1965,
+     "center": [
+      20,
+      -5
+     ],
+     "zoom": 2.5,
+     "sel": null,
+     "caption": [
+      {
+       "text": "By the end of 1965, 37 countries were independent on these dates; the last colonies in the south followed later, among them Mozambique and Angola in 1975, Zimbabwe in 1980 and Namibia, from South African mandate, in 1990.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1993,
+     "center": [
+      38.3,
+      15.8
+     ],
+     "zoom": 4.8,
+     "sel": "event:eth-1993-eritrea-independence",
+     "caption": [
+      {
+       "text": "Eritrea became independent from Ethiopia on 24 May 1993.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 2011,
+     "center": [
+      30.4,
+      7.2
+     ],
+     "zoom": 4.6,
+     "sel": "country:SSD",
+     "caption": [
+      {
+       "text": "South Sudan, the last of the 54 to become independent on these dates, separated from Sudan on 9 July 2011.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
+   "slug": "somali",
+   "title": "One people, four countries: the Somali",
+   "intro": [
+    {
+     "text": "EPR-TEK links Somali groups that live on different sides of today's borders.",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "lens": "peoples",
+     "year": 2025,
+     "center": [
+      44,
+      6.5
+     ],
+     "zoom": 4.1,
+     "sel": "people:tek-440",
+     "caption": [
+      {
+       "text": "EPR-TEK, as of 2021, links Somali groups in four countries: Somalia, Ethiopia, Kenya and Djibouti.",
+       "sources": [
+        "epr-tek-2021"
+       ]
+      },
+      {
+       "text": "GeoEPR names them Somali in Somalia and Kenya, Somali (Ogaden) in Ethiopia, and Isaas (Somali) in Djibouti.",
+       "sources": [
+        "geoepr-2021"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1960,
+     "center": [
+      45.2,
+      5.5
+     ],
+     "zoom": 4.2,
+     "sel": "event:som-1960-independence",
+     "caption": [
+      {
+       "text": "In 1960, British Somaliland and Italian Somaliland became independent days apart and merged on 1 July to form the Somali Republic.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1977,
+     "center": [
+      42.5,
+      11.9
+     ],
+     "zoom": 5.2,
+     "sel": "country:DJI",
+     "caption": [
+      {
+       "text": "Djibouti became independent from France on 27 June 1977.",
+       "sources": [
+        "cia-factbook-2026"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 1977,
+     "center": [
+      43,
+      7
+     ],
+     "zoom": 4.4,
+     "sel": "event:eth-1977-ogaden-war",
+     "caption": [
+      {
+       "text": "From July 1977 to March 1978, Somalia and Ethiopia fought the Ogaden War over control of the Ogaden region, after Somalia launched an invasion in support of the Western Somali Liberation Front.",
+       "sources": [
+        "wp-ogaden-war"
+       ]
+      },
+      {
+       "text": "Ethiopia's leader Mengistu held that the Ogaden was an \"integral part\" of Ethiopia, while Somalia's President Barre said he sought self-determination for Somalis under Ethiopian occupation, not annexation.",
+       "sources": [
+        "wp-ogaden-war"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "peoples",
+     "year": 2025,
+     "center": [
+      40.5,
+      2
+     ],
+     "zoom": 5,
+     "sel": "group:50108000",
+     "caption": [
+      {
+       "text": "In Kenya, GeoEPR maps the Somali as a regionally based group.",
+       "sources": [
+        "geoepr-2021"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "peoples",
+     "year": 2025,
+     "center": [
+      45.2,
+      5.5
+     ],
+     "zoom": 4.3,
+     "sel": "group:52001000",
+     "caption": [
+      {
+       "text": "In Somalia itself, GeoEPR draws no Somali area: its latest entry for the group, coded statewide, covers 1991 to 2004.",
+       "sources": [
+        "geoepr-2021"
+       ]
+      }
+     ]
+    },
+    {
+     "lens": "nations",
+     "year": 2025,
+     "center": [
+      46,
+      9.6
+     ],
+     "zoom": 5,
+     "sel": "dispute:somaliland",
+     "caption": [
+      {
+       "text": "Somaliland, which regards itself as the successor state to British Somaliland, declared independence in 1991; Somalia regards it as one of its federal member states.",
+       "sources": [
+        "wp-somaliland"
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "epr-tek-2021",
+    "geoepr-2021",
+    "wp-ogaden-war",
+    "wp-somaliland"
+   ],
+   "citations": [
+    {
+     "id": "wp-ogaden-war",
+     "title": "Ogaden War",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ogaden_War&oldid=1386032750",
+     "revision": 1386032750,
+     "revision_date": "2026-11-16",
+     "accessed": "2026-11-28"
+    },
+    {
+     "id": "wp-somaliland",
+     "title": "Somaliland",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Somaliland&oldid=1388328384",
+     "revision": 1388328384,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  }
+ ]
+}

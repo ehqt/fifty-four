@@ -12,7 +12,8 @@ import { createRoot } from "react-dom/client";
 import { TopBar } from "./components/Chrome";
 import { MapPage } from "./pages/MapPage";
 import { PeoplePage, PeoplesIndexPage } from "./pages/Peoples";
-import { CountryPage } from "./pages/Country";
+import { CountriesIndexPage, CountryPage } from "./pages/Country";
+import { TourPage, ToursIndexPage } from "./pages/Tour";
 import { AboutPage, DisputesPage, NotFoundPage } from "./pages/Reading";
 import { useRoute } from "./router";
 
@@ -26,6 +27,9 @@ function App() {
       {route.page === "disputes" && <DisputesPage />}
       {route.page === "country" && <CountryPage iso3={route.iso3} />}
       {route.page === "peoples" && <PeoplesIndexPage />}
+      {route.page === "countries" && <CountriesIndexPage />}
+      {route.page === "tours" && <ToursIndexPage />}
+      {route.page === "tour" && <TourPage slug={route.slug} />}
       {route.page === "people" && <PeoplePage id={route.id} />}
       {route.page === "not-found" && <NotFoundPage />}
     </div>

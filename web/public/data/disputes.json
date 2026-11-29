@@ -1,41 +1,244 @@
 {
-  "_comment": "Contested areas drawn dashed (SPEC: Decisions locked). Geometry comes from Natural Earth; NE's own notes are not used. 'claimants' and 'note' are content: they stay [placeholder] until drafted, verified and approved, and any non-placeholder text needs at least one source id (validate.py).",
-  "disputes": [
+ "preview": false,
+ "disputes": [
+  {
+   "id": "western-sahara",
+   "name": "Western Sahara",
+   "ne_brk_names": [
+    "W. Sahara"
+   ],
+   "ne_rows": 2,
+   "claimants": "Morocco, and the Polisario Front, which proclaimed the Sahrawi Arab Democratic Republic (SADR).",
+   "note": "Western Sahara, formerly the colony of Spanish Sahara, is on the United Nations list of non-self-governing territories, which regards Spain as the de jure administering state. In 1975 to 1976 Spain attempted to transfer its administration to Morocco and Mauritania, despite an advisory opinion of the International Court of Justice that those countries had no sovereignty over Western Sahara; Mauritania withdrew its claims in 1979. Morocco controls about 70% of the territory, including almost all of the coast, and the Polisario Front about 30%, divided by the Berm, a 2,700 km wall lined with land mines. A UN-sponsored ceasefire was agreed in 1991, but a planned referendum monitored by the UN mission MINURSO has stalled. The UN recognises the Polisario Front as the legitimate representative of the people of Western Sahara; the SADR has partial international recognition and is a member of the African Union, and the Polisario Front is mainly supported by Algeria. Morocco is supported by France and the United States, and in 2025 the UN Security Council endorsed negotiating on the basis of Morocco's autonomy proposal.",
+   "sources": [
+    "wp-political-status-of-western-sahara",
+    "wp-western-sahara"
+   ],
+   "sentences": [
     {
-      "id": "western-sahara",
-      "name": "Western Sahara",
-      "ne_brk_names": ["W. Sahara"],
-      "ne_rows": 2,
-      "claimants": "[placeholder]",
-      "note": "[placeholder]",
-      "sources": []
+     "text": "Western Sahara, formerly the colony of Spanish Sahara, is on the United Nations list of non-self-governing territories, which regards Spain as the de jure administering state.",
+     "sources": [
+      "wp-political-status-of-western-sahara"
+     ]
     },
     {
-      "id": "somaliland",
-      "name": "Somaliland",
-      "ne_brk_names": ["Somaliland"],
-      "ne_rows": 1,
-      "claimants": "[placeholder]",
-      "note": "[placeholder]",
-      "sources": []
+     "text": "In 1975 to 1976 Spain attempted to transfer its administration to Morocco and Mauritania, despite an advisory opinion of the International Court of Justice that those countries had no sovereignty over Western Sahara; Mauritania withdrew its claims in 1979.",
+     "sources": [
+      "wp-western-sahara"
+     ]
     },
     {
-      "id": "abyei",
-      "name": "Abyei",
-      "ne_brk_names": ["Abyei"],
-      "ne_rows": 1,
-      "claimants": "[placeholder]",
-      "note": "[placeholder]",
-      "sources": []
+     "text": "Morocco controls about 70% of the territory, including almost all of the coast, and the Polisario Front about 30%, divided by the Berm, a 2,700 km wall lined with land mines.",
+     "sources": [
+      "wp-western-sahara"
+     ]
     },
     {
-      "id": "ilemi-triangle",
-      "name": "Ilemi Triangle",
-      "ne_brk_names": ["Ilemi Triangle", "Ilemi Triange"],
-      "ne_rows": 2,
-      "claimants": "[placeholder]",
-      "note": "[placeholder]",
-      "sources": []
+     "text": "A UN-sponsored ceasefire was agreed in 1991, but a planned referendum monitored by the UN mission MINURSO has stalled.",
+     "sources": [
+      "wp-western-sahara"
+     ]
+    },
+    {
+     "text": "The UN recognises the Polisario Front as the legitimate representative of the people of Western Sahara; the SADR has partial international recognition and is a member of the African Union, and the Polisario Front is mainly supported by Algeria.",
+     "sources": [
+      "wp-western-sahara"
+     ]
+    },
+    {
+     "text": "Morocco is supported by France and the United States, and in 2025 the UN Security Council endorsed negotiating on the basis of Morocco's autonomy proposal.",
+     "sources": [
+      "wp-western-sahara"
+     ]
     }
-  ]
+   ],
+   "citations": [
+    {
+     "id": "wp-political-status-of-western-sahara",
+     "title": "Political status of Western Sahara",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Political_status_of_Western_Sahara&oldid=1385751056",
+     "revision": 1385751056,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-western-sahara",
+     "title": "Western Sahara",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Western_Sahara&oldid=1388642317",
+     "revision": 1388642317,
+     "revision_date": "2026-11-29",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "somaliland",
+   "name": "Somaliland",
+   "ne_brk_names": [
+    "Somaliland"
+   ],
+   "ne_rows": 1,
+   "claimants": "Somaliland, which declared independence in 1991; Somalia, which regards it as one of its federal member states; and, for parts of the east, Puntland, a Somali federal member state, and the pro-unionist SSC-Khatumo administration.",
+   "note": "British Somaliland became independent on 26 June 1960 and five days later voluntarily united with the former Italian Somalia to form the Somali Republic. Somaliland declared independence in 1991, regards itself as the successor state to British Somaliland, and since then has been governed by elected governments that seek international recognition. Somalia has not recognised its independence, and on 26 December 2025 Israel became the first UN member state to recognise it. Puntland disputes the Harti-inhabited territory in the former British Somaliland protectorate on the basis of kinship. Since the Las Anod conflict of 2022, pro-unionist forces of the SSC-Khatumo administration have controlled a significant portion of the eastern territory Somaliland claims.",
+   "sources": [
+    "wp-somaliland"
+   ],
+   "sentences": [
+    {
+     "text": "British Somaliland became independent on 26 June 1960 and five days later voluntarily united with the former Italian Somalia to form the Somali Republic.",
+     "sources": [
+      "wp-somaliland"
+     ]
+    },
+    {
+     "text": "Somaliland declared independence in 1991, regards itself as the successor state to British Somaliland, and since then has been governed by elected governments that seek international recognition.",
+     "sources": [
+      "wp-somaliland"
+     ]
+    },
+    {
+     "text": "Somalia has not recognised its independence, and on 26 December 2025 Israel became the first UN member state to recognise it.",
+     "sources": [
+      "wp-somaliland"
+     ]
+    },
+    {
+     "text": "Puntland disputes the Harti-inhabited territory in the former British Somaliland protectorate on the basis of kinship.",
+     "sources": [
+      "wp-somaliland"
+     ]
+    },
+    {
+     "text": "Since the Las Anod conflict of 2022, pro-unionist forces of the SSC-Khatumo administration have controlled a significant portion of the eastern territory Somaliland claims.",
+     "sources": [
+      "wp-somaliland"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-somaliland",
+     "title": "Somaliland",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Somaliland&oldid=1388328384",
+     "revision": 1388328384,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "abyei",
+   "name": "Abyei",
+   "ne_brk_names": [
+    "Abyei"
+   ],
+   "ne_rows": 1,
+   "claimants": "Sudan and South Sudan, which both continue to claim the area; under the 2004 Abyei Protocol it is considered, on an interim basis, part of both.",
+   "note": "The Abyei Area covers 10,546 km² on the border between South Sudan and Sudan and was given special administrative status by the 2004 Abyei Protocol of the Comprehensive Peace Agreement. From at least the 18th century it was inhabited by the Ngok Dinka, and Misseriya nomads grazed their cattle there in the dry season. A referendum on whether to join Sudan or South Sudan was planned as part of the 2011 independence process, but an official referendum was never held; one open question is whether the Misseriya, who have historically stayed in the region for six months each year, would vote. A United Nations Interim Security Force for Abyei was authorised on 27 June 2011, and its peacekeepers began arriving on 15 July 2011.",
+   "sources": [
+    "wp-abyei"
+   ],
+   "sentences": [
+    {
+     "text": "The Abyei Area covers 10,546 km² on the border between South Sudan and Sudan and was given special administrative status by the 2004 Abyei Protocol of the Comprehensive Peace Agreement.",
+     "sources": [
+      "wp-abyei"
+     ]
+    },
+    {
+     "text": "From at least the 18th century it was inhabited by the Ngok Dinka, and Misseriya nomads grazed their cattle there in the dry season.",
+     "sources": [
+      "wp-abyei"
+     ]
+    },
+    {
+     "text": "A referendum on whether to join Sudan or South Sudan was planned as part of the 2011 independence process, but an official referendum was never held; one open question is whether the Misseriya, who have historically stayed in the region for six months each year, would vote.",
+     "sources": [
+      "wp-abyei"
+     ]
+    },
+    {
+     "text": "A United Nations Interim Security Force for Abyei was authorised on 27 June 2011, and its peacekeepers began arriving on 15 July 2011.",
+     "sources": [
+      "wp-abyei"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-abyei",
+     "title": "Abyei",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Abyei&oldid=1385547565",
+     "revision": 1385547565,
+     "revision_date": "2026-11-13",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "ilemi-triangle",
+   "name": "Ilemi Triangle",
+   "ne_brk_names": [
+    "Ilemi Triangle",
+    "Ilemi Triange"
+   ],
+   "ne_rows": 2,
+   "claimants": "Kenya and South Sudan; Ethiopia has made no official claim.",
+   "note": "The Ilemi Triangle measures about 11,000 km², and the dispute arose from a 1914 treaty that used a straight line to divide territories that were both part of the British Empire. Ethiopia has agreed that the land was Sudanese territory in treaties of 1902, 1907 and 1972. In 1978 Kenya began to publicly and unilaterally regard the 1938 Turkana grazing line, the Wakefield Line, as an international boundary. Kenya has de facto control up to the 1950 Sudanese Patrol Line, though the Kenya-Sudan agreement on that line specified that it in no way affected sovereignty and was not an international boundary. Nomadic herders, including the Turkana from Kenya and the Toposa from South Sudan, have long grazed and moved through the area.",
+   "sources": [
+    "wp-ilemi-triangle"
+   ],
+   "sentences": [
+    {
+     "text": "The Ilemi Triangle measures about 11,000 km², and the dispute arose from a 1914 treaty that used a straight line to divide territories that were both part of the British Empire.",
+     "sources": [
+      "wp-ilemi-triangle"
+     ]
+    },
+    {
+     "text": "Ethiopia has agreed that the land was Sudanese territory in treaties of 1902, 1907 and 1972.",
+     "sources": [
+      "wp-ilemi-triangle"
+     ]
+    },
+    {
+     "text": "In 1978 Kenya began to publicly and unilaterally regard the 1938 Turkana grazing line, the Wakefield Line, as an international boundary.",
+     "sources": [
+      "wp-ilemi-triangle"
+     ]
+    },
+    {
+     "text": "Kenya has de facto control up to the 1950 Sudanese Patrol Line, though the Kenya-Sudan agreement on that line specified that it in no way affected sovereignty and was not an international boundary.",
+     "sources": [
+      "wp-ilemi-triangle"
+     ]
+    },
+    {
+     "text": "Nomadic herders, including the Turkana from Kenya and the Toposa from South Sudan, have long grazed and moved through the area.",
+     "sources": [
+      "wp-ilemi-triangle"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-ilemi-triangle",
+     "title": "Ilemi Triangle",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ilemi_Triangle&oldid=1384636830",
+     "revision": 1384636830,
+     "revision_date": "2026-11-09",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
+  }
+ ]
 }

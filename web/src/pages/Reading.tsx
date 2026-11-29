@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import registry from "../../../pipeline/sources.json";
 import { loadMapData, type Dispute } from "../data";
+import { SourceList } from "../components/SidePanel";
 import { href, onLinkClick } from "../router";
 import { SNAPSHOT_YEAR } from "../state/url";
 
@@ -110,6 +111,8 @@ export function DisputesPage() {
           </h2>
           <p><strong>Who claims what:</strong> {d.claimants}</p>
           <p>{d.note}</p>
+          {d.status && d.status !== "approved" && <p><span className="draft-badge">{d.status}: not yet reviewed</span></p>}
+          {d.sources.length > 0 && <SourceList ids={d.sources} citations={d.citations ?? []} />}
         </section>
       ))}
     </Reading>

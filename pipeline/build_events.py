@@ -1,6 +1,9 @@
 """Build events and country texts from content/:
    content/events/*.md    -> web/public/data/events.json
    content/countries/*.md -> web/public/data/countries.json (summary + five key events)
+   content/tours/*.md     -> web/public/data/tours.json (guided tours: map steps + cited captions)
+   content/disputes/*.md  -> web/public/data/disputes.json (who claims what + note, over
+                             the areas in pipeline/config/disputes.json)
 
 Run: npm run events            (approved events only: what the site publishes)
      npm run events:preview    (drafts and verified too, for local review; the
@@ -24,6 +27,12 @@ OUT = ROOT / "web" / "public" / "data" / "events.json"
 COUNTRY_DIR = ROOT / "content" / "countries"
 COUNTRY_OUT = ROOT / "web" / "public" / "data" / "countries.json"
 KEY_EVENTS = 5
+TOUR_DIR = ROOT / "content" / "tours"
+TOUR_OUT = ROOT / "web" / "public" / "data" / "tours.json"
+LENSES = {"nations", "peoples"}
+DISPUTE_DIR = ROOT / "content" / "disputes"
+DISPUTE_CONFIG = ROOT / "pipeline" / "config" / "disputes.json"
+DISPUTE_OUT = ROOT / "web" / "public" / "data" / "disputes.json"
 
 TYPES = {"independence", "coup", "war", "peace", "election", "other"}
 STATUSES = {"draft", "verified", "approved", "rejected"}
@@ -131,6 +140,83 @@ def parse_country(path: Path, citations: dict, registry: set, countries: set, ev
     }, errors
 
 
+def parse_dispute(path: Path, citations: dict, registry: set, ids: set) -> tuple:
+    """A contested area's text: a cited one-line 'who claims what' and cited note sentences."""
+    errors = []
+    meta, body = split(path)
+    if meta is None:
+        return None, [f"{path.name}: missing frontmatter"]
+    did = meta.get("id")
+    if did not in ids or did != path.stem:
+        errors.append(f"{path.name}: id {did!r} must be an area in pipeline/config/disputes.json and match the file name")
+    if meta.get("status") not in STATUSES:
+        errors.append(f"{path.name}: status must be one of {sorted(STATUSES)}")
+    claim = sentences_of(path, str(meta.get("claimants", "")), citations, registry, errors)
+    note = sentences_of(path, body, citations, registry, errors)
+    used = sorted({i for s in claim + note for i in s["sources"]})
+    return {
+        "id": did,
+        "claimants": " ".join(s["text"] for s in claim),
+        "note": " ".join(s["text"] for s in note),
+        "sentences": note,
+        "claimant_sources": sorted({i for s in claim for i in s["sources"]}),
+        "sources": used,
+        "citations": [citations[i] for i in used if i in citations],
+        "status": meta.get("status"),
+    }, errors
+
+
+def parse_tour(path: Path, citations: dict, registry: set, events: dict, disputes: set) -> tuple:
+    """A guided tour: intro sentences, then steps that each set the map and show one cited caption."""
+    errors = []
+    meta, body = split(path)
+    if meta is None:
+        return None, [f"{path.name}: missing frontmatter"]
+    slug = meta.get("slug")
+    if slug != path.stem:
+        errors.append(f"{path.name}: slug {slug!r} must match the file name")
+    if meta.get("status") not in STATUSES:
+        errors.append(f"{path.name}: status must be one of {sorted(STATUSES)}")
+    if not str(meta.get("title", "")).strip():
+        errors.append(f"{path.name}: title is empty")
+    intro = sentences_of(path, body, citations, registry, errors)
+    steps = []
+    for n, s in enumerate(meta.get("steps") or [], start=1):
+        where = f"{path.name} step {n}"
+        if s.get("lens", "nations") not in LENSES:
+            errors.append(f"{where}: lens must be one of {sorted(LENSES)}")
+        year = s.get("year", 2025)
+        if not isinstance(year, int) or not 1950 <= year <= 2025:
+            errors.append(f"{where}: year must be 1950-2025")
+        center, zoom = s.get("center"), s.get("zoom")
+        if not (isinstance(center, list) and len(center) == 2 and isinstance(zoom, (int, float))):
+            errors.append(f"{where}: needs center [lon, lat] and zoom")
+        sel = s.get("sel")
+        if sel:
+            kind, _, sid = str(sel).partition(":")
+            if kind == "event" and sid not in events:
+                errors.append(f"{where}: unknown event {sid!r}")
+            elif kind == "dispute" and sid not in disputes:
+                errors.append(f"{where}: unknown dispute {sid!r}")
+            elif kind not in {"event", "dispute", "country", "group", "people"}:
+                errors.append(f"{where}: sel {sel!r} has an unknown kind")
+        caption = sentences_of(path, "\n".join(s.get("caption") or []), citations, registry, errors)
+        steps.append({"lens": s.get("lens", "nations"), "year": year, "center": center, "zoom": zoom,
+                      "sel": sel, "caption": caption})
+    if len(steps) < 3:
+        errors.append(f"{path.name}: a tour needs at least 3 steps")
+    used = sorted({i for s in intro + [c for st in steps for c in st["caption"]] for i in s["sources"]})
+    return {
+        "slug": slug,
+        "title": str(meta.get("title", "")).strip(),
+        "intro": intro,
+        "steps": steps,
+        "sources": used,
+        "citations": [citations[i] for i in used if i in citations],
+        "status": meta.get("status"),
+    }, errors
+
+
 def main(preview: bool) -> None:
     citations, registry = load_ids()
     topo = json.loads((ROOT / "web" / "public" / "data" / "map.topojson").read_text())
@@ -162,17 +248,47 @@ def main(preview: bool) -> None:
         hidden = [k for k in t["key_events"] if k in by_id and by_id[k]["status"] not in shown]
         if hidden:
             errors.append(f"{t['iso3']}: key events not published yet: {hidden}")
+    config = json.loads(DISPUTE_CONFIG.read_text())
+    areas = {a["id"]: a for a in config["disputes"]}
+    dtexts = []
+    for path in sorted(DISPUTE_DIR.glob("*.md")) if DISPUTE_DIR.exists() else []:
+        text, errs = parse_dispute(path, citations, registry, set(areas))
+        errors += errs
+        if text:
+            dtexts.append(text)
+
+    tours = []
+    for path in sorted(TOUR_DIR.glob("*.md")) if TOUR_DIR.exists() else []:
+        tour, errs = parse_tour(path, citations, registry, by_id, set(areas))
+        errors += errs
+        if tour:
+            tours.append(tour)
+    out_tours = [t for t in tours if t["status"] in shown]
+    for t in out_tours:
+        hidden = [st["sel"] for st in t["steps"] if str(st["sel"] or "").startswith("event:")
+                  and by_id[st["sel"][6:]]["status"] not in shown]
+        if hidden:
+            errors.append(f"tour {t['slug']}: steps point at unpublished events {hidden}")
+
     for e in errors:
         print(f"FAIL {e}")
     if errors:
         sys.exit(1)
 
+    TOUR_OUT.write_text(json.dumps({"preview": preview, "tours": out_tours}, ensure_ascii=False, indent=1) + "\n")
+    # Areas without a published text keep the config's [placeholder] fields.
+    for t in dtexts:
+        if t["status"] in shown:
+            areas[t["id"]].update({k: t[k] for k in ("claimants", "note", "sentences", "sources", "citations", "status")})
+    DISPUTE_OUT.write_text(json.dumps({"preview": preview, "disputes": list(areas.values())}, ensure_ascii=False, indent=1) + "\n")
     OUT.write_text(json.dumps({"preview": preview, "events": published}, ensure_ascii=False, indent=1) + "\n")
     COUNTRY_OUT.write_text(json.dumps({"preview": preview, "countries": out_texts}, ensure_ascii=False, indent=1) + "\n")
     counts = {s: sum(e["status"] == s for e in events) for s in sorted(STATUSES)}
     ccounts = {s: sum(t["status"] == s for t in texts) for s in sorted(STATUSES)}
+    dcounts = {s: sum(t["status"] == s for t in dtexts) for s in sorted(STATUSES)}
+    tcounts = {s: sum(t["status"] == s for t in tours) for s in sorted(STATUSES)}
     print(f"ok: {len(published)} events, {len(out_texts)} country texts written{' (PREVIEW: do not commit)' if preview else ''}; "
-          f"event files: {counts}; country files: {ccounts}")
+          f"event files: {counts}; country files: {ccounts}; dispute files: {dcounts}; tour files: {tcounts}")
 
 
 if __name__ == "__main__":
