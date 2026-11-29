@@ -81,6 +81,75 @@
    "status": "approved"
   },
   {
+   "id": "sen-1960-independence",
+   "date": "1960-08-20",
+   "year": 1960,
+   "type": "independence",
+   "countries": [
+    "SEN"
+   ],
+   "title": "Senegal leaves the Mali Federation",
+   "sentences": [
+    {
+     "text": "The CIA World Factbook dates Senegal's independence from France to 4 April 1960, and its full independence to 20 August 1960, after the federation with Mali was dissolved.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    },
+    {
+     "text": "The Mali Federation linked Senegal and the Sudanese Republic and became independent after negotiations with France on 20 June 1960.",
+     "sources": [
+      "wp-mali-federation"
+     ]
+    },
+    {
+     "text": "On 19 August 1960, a standoff between the two sides' leaders followed, and Senegal withdrew from the federation the next day.",
+     "sources": [
+      "wp-mali-federation"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026",
+    "wp-mali-federation"
+   ],
+   "citations": [
+    {
+     "id": "wp-mali-federation",
+     "title": "Mali Federation",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Mali_Federation&oldid=1387193972",
+     "revision": 1387193972,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "nga-1960-independence",
+   "date": "1960-10-01",
+   "year": 1960,
+   "type": "independence",
+   "countries": [
+    "NGA"
+   ],
+   "title": "Nigeria becomes independent",
+   "sentences": [
+    {
+     "text": "Nigeria became independent from the United Kingdom on 1 October 1960.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "cia-factbook-2026"
+   ],
+   "citations": [],
+   "status": "approved"
+  },
+  {
    "id": "ken-1963-independence",
    "date": "1963-12-12",
    "year": 1963,
@@ -116,6 +185,57 @@
      "revision": 1386035666,
      "revision_date": "2026-11-16",
      "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "nga-1966-coup",
+   "date": "1966-01-15",
+   "year": 1966,
+   "type": "coup",
+   "countries": [
+    "NGA"
+   ],
+   "title": "Military coup overthrows Nigeria's elected government",
+   "sentences": [
+    {
+     "text": "On 15 January 1966, soldiers led by Kaduna Nzeogwu and four others carried out a military putsch that killed 22 people, including Prime Minister Abubakar Tafawa Balewa and Northern Premier Ahmadu Bello.",
+     "sources": [
+      "wp-1966-nigerian-coup"
+     ]
+    },
+    {
+     "text": "The plotters were overcome by loyalist forces, but the coup still resulted in a change from an elected government to a military government.",
+     "sources": [
+      "wp-1966-nigerian-coup"
+     ]
+    },
+    {
+     "text": "Major General Johnson Aguiyi-Ironsi, General Officer Commanding of the Nigerian Army, accepted an \"invitation\" to lead the nation, and on 17 January established the Supreme Military Council and effectively suspended the constitution.",
+     "sources": [
+      "wp-1966-nigerian-coup"
+     ]
+    },
+    {
+     "text": "It marked the start of a series of military coups in Nigeria, and there were no national elections until 1979.",
+     "sources": [
+      "wp-1966-nigerian-coup"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1966-nigerian-coup"
+   ],
+   "citations": [
+    {
+     "id": "wp-1966-nigerian-coup",
+     "title": "1966 Nigerian coup d'état",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1966_Nigerian_coup_d%27%C3%A9tat&oldid=1375361723",
+     "revision": 1375361723,
+     "revision_date": "2026-09-17",
+     "accessed": "2026-11-28"
     }
    ],
    "status": "approved"
@@ -166,6 +286,57 @@
    "status": "approved"
   },
   {
+   "id": "nga-1967-civil-war",
+   "date": "1967-07-06",
+   "year": 1967,
+   "type": "war",
+   "countries": [
+    "NGA"
+   ],
+   "title": "Nigerian Civil War begins",
+   "sentences": [
+    {
+     "text": "On 30 May 1967, the military governor of the Eastern Region, Chukwuemeka Odumegwu Ojukwu, declared the region independent as the Republic of Biafra.",
+     "sources": [
+      "wp-nigerian-civil-war"
+     ]
+    },
+    {
+     "text": "The war between Nigeria and Biafra lasted from 6 July 1967 to 15 January 1970.",
+     "sources": [
+      "wp-nigerian-civil-war"
+     ]
+    },
+    {
+     "text": "Its immediate causes in 1966 included a military coup, a counter-coup and anti-Igbo pogroms in the Northern Region.",
+     "sources": [
+      "wp-nigerian-civil-war"
+     ]
+    },
+    {
+     "text": "There were about 100,000 military casualties, and between 500,000 and 2 million Biafran civilians died of starvation during a blockade.",
+     "sources": [
+      "wp-nigerian-civil-war"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-nigerian-civil-war"
+   ],
+   "citations": [
+    {
+     "id": "wp-nigerian-civil-war",
+     "title": "Nigerian Civil War",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Nigerian_Civil_War&oldid=1387610382",
+     "revision": 1387610382,
+     "revision_date": "2026-11-24",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "gha-1981-coup",
    "date": "1981-12-31",
    "year": 1981,
@@ -206,6 +377,57 @@
      "revision": 1370101776,
      "revision_date": "2026-08-19",
      "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "sen-1982-casamance",
+   "date": "1982",
+   "year": 1982,
+   "type": "war",
+   "countries": [
+    "SEN"
+   ],
+   "title": "Conflict in Casamance begins",
+   "sentences": [
+    {
+     "text": "A low-level conflict between the Government of Senegal and the Movement of Democratic Forces of Casamance (MFDC) has been waged since 1982.",
+     "sources": [
+      "wp-casamance-conflict"
+     ]
+    },
+    {
+     "text": "The MFDC has called for the independence of the Casamance region in southern Senegal, and in peace talks in 2000 the Senegalese government refused to consider independence.",
+     "sources": [
+      "wp-casamance-conflict"
+     ]
+    },
+    {
+     "text": "The bloodiest years were 1992 to 2001, with over a thousand battle-related deaths.",
+     "sources": [
+      "wp-casamance-conflict"
+     ]
+    },
+    {
+     "text": "On 1 May 2014, Salif Sadio, one of the leaders of the MFDC, declared a unilateral ceasefire, though the movement had split into several armed factions.",
+     "sources": [
+      "wp-casamance-conflict"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-casamance-conflict"
+   ],
+   "citations": [
+    {
+     "id": "wp-casamance-conflict",
+     "title": "Casamance conflict",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Casamance_conflict&oldid=1382928617",
+     "revision": 1382928617,
+     "revision_date": "2026-10-31",
+     "accessed": "2026-11-28"
     }
    ],
    "status": "approved"
@@ -350,6 +572,84 @@
    "status": "approved"
   },
   {
+   "id": "nga-1999-civilian-rule",
+   "date": "1999-05-29",
+   "year": 1999,
+   "type": "election",
+   "countries": [
+    "NGA"
+   ],
+   "title": "Military hands power to an elected civilian president",
+   "sentences": [
+    {
+     "text": "Olusegun Obasanjo, a former military head of state, was elected president on 27 February 1999 in the first elections since the 1993 military coup.",
+     "sources": [
+      "wp-1999-nigerian-election"
+     ]
+    },
+    {
+     "text": "On 29 May 1999, military leader General Abdulsalami Abubakar handed over power to Obasanjo, ending 16 years of military rule.",
+     "sources": [
+      "wp-1999-nigerian-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-1999-nigerian-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-1999-nigerian-election",
+     "title": "1999 Nigerian presidential election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=1999_Nigerian_presidential_election&oldid=1383204503",
+     "revision": 1383204503,
+     "revision_date": "2026-11-01",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "sen-2000-election",
+   "date": "2000-03-19",
+   "year": 2000,
+   "type": "election",
+   "countries": [
+    "SEN"
+   ],
+   "title": "Opposition wins the presidency for the first time since independence",
+   "sentences": [
+    {
+     "text": "In the second round of the presidential election on 19 March 2000, long-term opposition leader Abdoulaye Wade defeated incumbent President Abdou Diouf.",
+     "sources": [
+      "wp-2000-senegalese-election"
+     ]
+    },
+    {
+     "text": "It was the first time that Diouf's Socialist Party and its predecessors had lost power since independence.",
+     "sources": [
+      "wp-2000-senegalese-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2000-senegalese-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2000-senegalese-election",
+     "title": "2000 Senegalese presidential election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2000_Senegalese_presidential_election&oldid=1367964707",
+     "revision": 1367964707,
+     "revision_date": "2026-08-06",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
    "id": "gha-2000-election",
    "date": "2000-12-28",
    "year": 2000,
@@ -474,6 +774,147 @@
      "revision": 1370020807,
      "revision_date": "2026-08-18",
      "accessed": "2026-11-27"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "sen-2012-election",
+   "date": "2012-03-25",
+   "year": 2012,
+   "type": "election",
+   "countries": [
+    "SEN"
+   ],
+   "title": "Macky Sall defeats President Wade's bid for a third term",
+   "sentences": [
+    {
+     "text": "The 2012 presidential election was held amid controversy over whether a third term for incumbent President Abdoulaye Wade was constitutional.",
+     "sources": [
+      "wp-2012-senegalese-election"
+     ]
+    },
+    {
+     "text": "The 2001 constitution limits a president to two terms, but Wade argued that his first term fell under the previous constitution.",
+     "sources": [
+      "wp-2012-senegalese-election"
+     ]
+    },
+    {
+     "text": "On 27 January 2012, the Constitutional Court ruled that Wade was allowed to run for a third term.",
+     "sources": [
+      "wp-2012-senegalese-election"
+     ]
+    },
+    {
+     "text": "In the runoff on 25 March 2012, Macky Sall defeated Wade.",
+     "sources": [
+      "wp-2012-senegalese-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2012-senegalese-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2012-senegalese-election",
+     "title": "2012 Senegalese presidential election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2012_Senegalese_presidential_election&oldid=1369526806",
+     "revision": 1369526806,
+     "revision_date": "2026-08-15",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "nga-2015-election",
+   "date": "2015-03-28",
+   "year": 2015,
+   "type": "election",
+   "countries": [
+    "NGA"
+   ],
+   "title": "An incumbent president loses re-election for the first time",
+   "sentences": [
+    {
+     "text": "Opposition candidate Muhammadu Buhari won the presidential election of 28 and 29 March 2015 by more than 2.5 million votes.",
+     "sources": [
+      "wp-2015-nigerian-election"
+     ]
+    },
+    {
+     "text": "Incumbent President Goodluck Jonathan conceded defeat on 31 March, the first time an incumbent president had lost re-election in Nigeria.",
+     "sources": [
+      "wp-2015-nigerian-election"
+     ]
+    },
+    {
+     "text": "Buhari's swearing-in on 29 May 2015 was the first time since independence that a sitting government peacefully transferred power to an elected member of the opposition.",
+     "sources": [
+      "wp-2015-nigerian-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2015-nigerian-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2015-nigerian-election",
+     "title": "2015 Nigerian general election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2015_Nigerian_general_election&oldid=1388467570",
+     "revision": 1388467570,
+     "revision_date": "2026-11-28",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "status": "approved"
+  },
+  {
+   "id": "sen-2024-election",
+   "date": "2024-03-24",
+   "year": 2024,
+   "type": "election",
+   "countries": [
+    "SEN"
+   ],
+   "title": "Bassirou Diomaye Faye elected after a delayed vote",
+   "sentences": [
+    {
+     "text": "President Macky Sall postponed the election scheduled for 25 February 2024, but on 15 February the Constitutional Council overturned the postponement.",
+     "sources": [
+      "wp-2024-senegalese-election"
+     ]
+    },
+    {
+     "text": "In the vote on 24 March, Bassirou Diomaye Faye, running in place of Ousmane Sonko, was elected president with 54% of the vote.",
+     "sources": [
+      "wp-2024-senegalese-election"
+     ]
+    },
+    {
+     "text": "Amadou Ba, the ruling coalition's candidate, peacefully conceded defeat, and Faye was inaugurated on 2 April.",
+     "sources": [
+      "wp-2024-senegalese-election"
+     ]
+    }
+   ],
+   "sources": [
+    "wp-2024-senegalese-election"
+   ],
+   "citations": [
+    {
+     "id": "wp-2024-senegalese-election",
+     "title": "2024 Senegalese presidential election",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=2024_Senegalese_presidential_election&oldid=1372666657",
+     "revision": 1372666657,
+     "revision_date": "2026-09-01",
+     "accessed": "2026-11-28"
     }
    ],
    "status": "approved"
