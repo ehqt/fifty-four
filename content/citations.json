@@ -476,6 +476,528 @@
    "revision": 1385000337,
    "revision_date": "2026-11-11",
    "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-ewe-people",
+   "title": "Ewe people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Ewe_people&oldid=1388704809",
+   "revision": 1388704809,
+   "revision_date": "2026-11-29",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-yoruba-people",
+   "title": "Yoruba people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Yoruba_people&oldid=1388730670",
+   "revision": 1388730670,
+   "revision_date": "2026-11-29",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-hausa-people",
+   "title": "Hausa people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Hausa_people&oldid=1388339786",
+   "revision": 1388339786,
+   "revision_date": "2026-11-27",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-fula-people",
+   "title": "Fula people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Fula_people&oldid=1388277357",
+   "revision": 1388277357,
+   "revision_date": "2026-11-27",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-wolof-people",
+   "title": "Wolof people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Wolof_people&oldid=1388340225",
+   "revision": 1388340225,
+   "revision_date": "2026-11-27",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-jola-people",
+   "title": "Jola people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Jola_people&oldid=1388222848",
+   "revision": 1388222848,
+   "revision_date": "2026-11-27",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-maasai-people",
+   "title": "Maasai people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Maasai_people&oldid=1385879006",
+   "revision": 1385879006,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-somalis",
+   "title": "Somalis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Somalis&oldid=1387009861",
+   "revision": 1387009861,
+   "revision_date": "2026-11-22",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-afar-people",
+   "title": "Afar people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Afar_people&oldid=1385889754",
+   "revision": 1385889754,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-tswana-people",
+   "title": "Tswana people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tswana_people&oldid=1387954738",
+   "revision": 1387954738,
+   "revision_date": "2026-11-26",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-sotho-people",
+   "title": "Sotho people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Sotho_people&oldid=1385882176",
+   "revision": 1385882176,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-luo-people",
+   "title": "Luo people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Luo_people&oldid=1388152774",
+   "revision": 1388152774,
+   "revision_date": "2026-11-26",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-akan-people",
+   "title": "Akan people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Akan_people&oldid=1385886325",
+   "revision": 1385886325,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-mandinka-people",
+   "title": "Mandinka people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Mandinka_people&oldid=1387457343",
+   "revision": 1387457343,
+   "revision_date": "2026-11-24",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-fon-people",
+   "title": "Fon people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Fon_people&oldid=1385986729",
+   "revision": 1385986729,
+   "revision_date": "2026-11-16",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-aja-people",
+   "title": "Aja people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Aja_people&oldid=1385883461",
+   "revision": 1385883461,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-tsonga-people",
+   "title": "Tsonga people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tsonga_people&oldid=1385884241",
+   "revision": 1385884241,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-tuareg-people",
+   "title": "Tuareg people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tuareg_people&oldid=1388652520",
+   "revision": 1388652520,
+   "revision_date": "2026-11-29",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-toubou-people",
+   "title": "Toubou people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Toubou_people&oldid=1386017946",
+   "revision": 1386017946,
+   "revision_date": "2026-11-16",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-makonde-people",
+   "title": "Makonde people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Makonde_people&oldid=1377935345",
+   "revision": 1377935345,
+   "revision_date": "2026-10-02",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-northern-ndebele-people",
+   "title": "Northern Ndebele people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Northern_Ndebele_people&oldid=1385890313",
+   "revision": 1385890313,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-san-peoples",
+   "title": "San peoples",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=San_peoples&oldid=1385881646",
+   "revision": 1385881646,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-anuak-people",
+   "title": "Anuak people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Anuak_people&oldid=1385889020",
+   "revision": 1385889020,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-bari-people",
+   "title": "Bari people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Bari_people&oldid=1385887571",
+   "revision": 1385887571,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-dinka-people",
+   "title": "Dinka people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Dinka_people&oldid=1382570024",
+   "revision": 1382570024,
+   "revision_date": "2026-10-29",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-nuer-people",
+   "title": "Nuer people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Nuer_people&oldid=1388317698",
+   "revision": 1388317698,
+   "revision_date": "2026-11-27",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-shilluk-people",
+   "title": "Shilluk people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Shilluk_people&oldid=1385888805",
+   "revision": 1385888805,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-azande-people",
+   "title": "Azande people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Azande_people&oldid=1387320523",
+   "revision": 1387320523,
+   "revision_date": "2026-11-23",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-fang-people",
+   "title": "Fang people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Fang_people&oldid=1385888349",
+   "revision": 1385888349,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-kongo-people",
+   "title": "Kongo people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Kongo_people&oldid=1385882952",
+   "revision": 1385882952,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-ovambo-people",
+   "title": "Ovambo people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Ovambo_people&oldid=1385883822",
+   "revision": 1385883822,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-herero-people",
+   "title": "Herero people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Herero_people&oldid=1385883767",
+   "revision": 1385883767,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-tutsi",
+   "title": "Tutsi",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tutsi&oldid=1385879559",
+   "revision": 1385879559,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-hutu",
+   "title": "Hutu",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Hutu&oldid=1387389450",
+   "revision": 1387389450,
+   "revision_date": "2026-11-23",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-shona-people",
+   "title": "Shona people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Shona_people&oldid=1388700083",
+   "revision": 1388700083,
+   "revision_date": "2026-11-29",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-sahrawis",
+   "title": "Sahrawis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Sahrawis&oldid=1385882934",
+   "revision": 1385882934,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-sara-people",
+   "title": "Sara people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Sara_people&oldid=1385889515",
+   "revision": 1385889515,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-lunda-people",
+   "title": "Lunda people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Lunda_people&oldid=1385896554",
+   "revision": 1385896554,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-kru-people",
+   "title": "Kru people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Kru_people&oldid=1387105219",
+   "revision": 1387105219,
+   "revision_date": "2026-11-22",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-dan-people",
+   "title": "Dan people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Dan_people&oldid=1385893955",
+   "revision": 1385893955,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-teke-people",
+   "title": "Teke people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Teke_people&oldid=1387111148",
+   "revision": 1387111148,
+   "revision_date": "2026-11-22",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-zaghawa-people",
+   "title": "Zaghawa people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Zaghawa_people&oldid=1388468671",
+   "revision": 1388468671,
+   "revision_date": "2026-11-28",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-kalanga-people",
+   "title": "Kalanga people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Kalanga_people&oldid=1387667361",
+   "revision": 1387667361,
+   "revision_date": "2026-11-25",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-tonga-people-zambia-zimbabwe",
+   "title": "Tonga people (Zambia and Zimbabwe)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tonga_people_%28Zambia_and_Zimbabwe%29&oldid=1378550420",
+   "revision": 1378550420,
+   "revision_date": "2026-10-05",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-chewa-people",
+   "title": "Chewa people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Chewa_people&oldid=1385891915",
+   "revision": 1385891915,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-karamojong-people",
+   "title": "Karamojong people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Karamojong_people&oldid=1385888849",
+   "revision": 1385888849,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-toposa-people",
+   "title": "Toposa people",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Toposa_people&oldid=1385893768",
+   "revision": 1385893768,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-yao-people",
+   "title": "Yao people (East Africa)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Yao_people_%28East_Africa%29&oldid=1385890851",
+   "revision": 1385890851,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-gur-languages",
+   "title": "Gur languages",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Gur_languages&oldid=1387786539",
+   "revision": 1387786539,
+   "revision_date": "2026-11-25",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-haratin",
+   "title": "Haratin",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Haratin&oldid=1385889622",
+   "revision": 1385889622,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-moors",
+   "title": "Moors",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Moors&oldid=1382775862",
+   "revision": 1382775862,
+   "revision_date": "2026-10-30",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-indian-south-africans",
+   "title": "Indian South Africans",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Indian_South_Africans&oldid=1385896193",
+   "revision": 1385896193,
+   "revision_date": "2026-11-15",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-indians-in-uganda",
+   "title": "Indians in Uganda",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Indians_in_Uganda&oldid=1386940991",
+   "revision": 1386940991,
+   "revision_date": "2026-11-21",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-jews-in-libya",
+   "title": "History of the Jews in Libya",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=History_of_the_Jews_in_Libya&oldid=1388411332",
+   "revision": 1388411332,
+   "revision_date": "2026-11-28",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-jews-in-egypt",
+   "title": "History of the Jews in Egypt",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=History_of_the_Jews_in_Egypt&oldid=1387244944",
+   "revision": 1387244944,
+   "revision_date": "2026-11-23",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-white-africans",
+   "title": "White Africans of European ancestry",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=White_Africans_of_European_ancestry&oldid=1387070443",
+   "revision": 1387070443,
+   "revision_date": "2026-11-22",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-afrikaners",
+   "title": "Afrikaners",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Afrikaners&oldid=1386834364",
+   "revision": 1386834364,
+   "revision_date": "2026-11-20",
+   "accessed": "2026-11-29"
+  },
+  {
+   "id": "wp-indo-mauritians",
+   "title": "Mauritians of Indian origin",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?title=Mauritians_of_Indian_origin&oldid=1388031005",
+   "revision": 1388031005,
+   "revision_date": "2026-11-26",
+   "accessed": "2026-11-29"
   }
  ]
 }

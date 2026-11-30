@@ -207,9 +207,10 @@ function LinkBlock({
         <p className="as-of">EPR-TEK also links {link.outside_africa.length} group{link.outside_africa.length > 1 ? "s" : ""} outside Africa.</p>
       )}
       <div>
-        <div className="section-label">HOW THE BORDER CUT THROUGH</div>
+        <div className="section-label">ACROSS THE BORDER</div>
         <p>{link.note}</p>
-        {!isPlaceholder(link.note) && link.sources.length > 0 && <p className="as-of">Sources: {link.sources.join(", ")}</p>}
+        {link.status && link.status !== "approved" && <p><span className="draft-badge">{link.status}: not yet reviewed</span></p>}
+        {!isPlaceholder(link.note) && link.sources.length > 0 && <SourceList ids={link.sources} citations={link.citations ?? []} />}
       </div>
       <a className="button-link" href={href(path)} onClick={onLinkClick(path)}>
         <span>People page</span><span aria-hidden="true">→</span>

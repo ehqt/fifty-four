@@ -4062,8 +4062,53 @@
      "group": "Jewish"
     }
    ],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "Egypt's Jewish population peaked at 75,000 to 80,000 in 1948, and after the 1948 Palestine War, the 1954 Lavon Affair and the 1956 Suez War, Jews emigrated and much of their property was confiscated. In Libya, anti-Jewish violence after the Second World War led many Jews to leave, and the remaining Jewish population emigrated under Muammar Gaddafi; the last Jew in Libya left in 2003. GeoEPR's entries for these groups end in 1967 for Egypt and 1969 for Libya.",
+   "sources": [
+    "geoepr-2021",
+    "wp-jews-in-egypt",
+    "wp-jews-in-libya"
+   ],
+   "sentences": [
+    {
+     "text": "Egypt's Jewish population peaked at 75,000 to 80,000 in 1948, and after the 1948 Palestine War, the 1954 Lavon Affair and the 1956 Suez War, Jews emigrated and much of their property was confiscated.",
+     "sources": [
+      "wp-jews-in-egypt"
+     ]
+    },
+    {
+     "text": "In Libya, anti-Jewish violence after the Second World War led many Jews to leave, and the remaining Jewish population emigrated under Muammar Gaddafi; the last Jew in Libya left in 2003.",
+     "sources": [
+      "wp-jews-in-libya"
+     ]
+    },
+    {
+     "text": "GeoEPR's entries for these groups end in 1967 for Egypt and 1969 for Libya.",
+     "sources": [
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-jews-in-egypt",
+     "title": "History of the Jews in Egypt",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=History_of_the_Jews_in_Egypt&oldid=1387244944",
+     "revision": 1387244944,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-jews-in-libya",
+     "title": "History of the Jews in Libya",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=History_of_the_Jews_in_Libya&oldid=1388411332",
+     "revision": 1388411332,
+     "revision_date": "2026-11-28",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-280",
@@ -4088,8 +4133,37 @@
      "group": "New Zealanders"
     }
    ],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "White Africans of European ancestry are people in Africa who trace full or partial ancestry to Europe; in 1989 there were an estimated 4.6 million on the continent. This EPR-TEK link joins white groups in Botswana, Namibia, Zimbabwe and South Africa's English speakers, and also links them with groups in the United Kingdom, Australia and New Zealand; it is a shared origin, not one homeland divided by a border.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-white-africans"
+   ],
+   "sentences": [
+    {
+     "text": "White Africans of European ancestry are people in Africa who trace full or partial ancestry to Europe; in 1989 there were an estimated 4.6 million on the continent.",
+     "sources": [
+      "wp-white-africans"
+     ]
+    },
+    {
+     "text": "This EPR-TEK link joins white groups in Botswana, Namibia, Zimbabwe and South Africa's English speakers, and also links them with groups in the United Kingdom, Australia and New Zealand; it is a shared origin, not one homeland divided by a border.",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-white-africans",
+     "title": "White Africans of European ancestry",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=White_Africans_of_European_ancestry&oldid=1387070443",
+     "revision": 1387070443,
+     "revision_date": "2026-11-22",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-281",
@@ -4101,8 +4175,37 @@
     "55202000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "Afrikaners are descended predominantly from Dutch settlers who first arrived at the Cape of Good Hope in 1652, and they also have a significant presence in Namibia, which South Africa administered between 1915 and 1990. This EPR-TEK link joins South Africa's Afrikaners with the white groups GeoEPR lists for Botswana, Namibia and Zimbabwe.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-afrikaners"
+   ],
+   "sentences": [
+    {
+     "text": "Afrikaners are descended predominantly from Dutch settlers who first arrived at the Cape of Good Hope in 1652, and they also have a significant presence in Namibia, which South Africa administered between 1915 and 1990.",
+     "sources": [
+      "wp-afrikaners"
+     ]
+    },
+    {
+     "text": "This EPR-TEK link joins South Africa's Afrikaners with the white groups GeoEPR lists for Botswana, Namibia and Zimbabwe.",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-afrikaners",
+     "title": "Afrikaners",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Afrikaners&oldid=1386834364",
+     "revision": 1386834364,
+     "revision_date": "2026-11-20",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-301",
@@ -4206,8 +4309,22 @@
      "group": "Ibadhi Muslims (Arab)"
     }
    ],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "This EPR-TEK link joins the Arab groups GeoEPR lists in 10 African countries, from Morocco and Mauritania to Sudan and Zanzibar in Tanzania, and also links them with Arab groups outside Africa; it describes a shared identity across many states rather than one homeland divided by a border.",
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021"
+   ],
+   "sentences": [
+    {
+     "text": "This EPR-TEK link joins the Arab groups GeoEPR lists in 10 African countries, from Morocco and Mauritania to Sudan and Zanzibar in Tanzania, and also links them with Arab groups outside Africa; it describes a shared identity across many states rather than one homeland divided by a border.",
+     "sources": [
+      "epr-tek-2021",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [],
+   "status": "approved"
   },
   {
    "id": "tek-350",
@@ -4234,8 +4351,37 @@
      "group": "East Indians"
     }
    ],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "Indian South Africans descend from indentured labourers and free migrants who came from British India in the late 1800s and early 1900s. EPR-TEK links them with the Tamils and Telugus of Mauritius and with groups in India, Sri Lanka and Malaysia.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-indian-south-africans"
+   ],
+   "sentences": [
+    {
+     "text": "Indian South Africans descend from indentured labourers and free migrants who came from British India in the late 1800s and early 1900s.",
+     "sources": [
+      "wp-indian-south-africans"
+     ]
+    },
+    {
+     "text": "EPR-TEK links them with the Tamils and Telugus of Mauritius and with groups in India, Sri Lanka and Malaysia.",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-indian-south-africans",
+     "title": "Indian South Africans",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Indian_South_Africans&oldid=1385896193",
+     "revision": 1385896193,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-355",
@@ -4270,8 +4416,48 @@
      "group": "Indians"
     }
    ],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "Indo-Mauritians trace their ancestry to India or elsewhere in South Asia, and Indian workers began arriving under French rule in the 18th century. In 1972, Idi Amin ordered the expulsion of all South Asians from Uganda; GeoEPR's entry for Asians in Uganda covers 1972 to 1974.",
+   "sources": [
+    "geoepr-2021",
+    "wp-indians-in-uganda",
+    "wp-indo-mauritians"
+   ],
+   "sentences": [
+    {
+     "text": "Indo-Mauritians trace their ancestry to India or elsewhere in South Asia, and Indian workers began arriving under French rule in the 18th century.",
+     "sources": [
+      "wp-indo-mauritians"
+     ]
+    },
+    {
+     "text": "In 1972, Idi Amin ordered the expulsion of all South Asians from Uganda; GeoEPR's entry for Asians in Uganda covers 1972 to 1974.",
+     "sources": [
+      "wp-indians-in-uganda",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-indians-in-uganda",
+     "title": "Indians in Uganda",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Indians_in_Uganda&oldid=1386940991",
+     "revision": 1386940991,
+     "revision_date": "2026-11-21",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-indo-mauritians",
+     "title": "Mauritians of Indian origin",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Mauritians_of_Indian_origin&oldid=1388031005",
+     "revision": 1388031005,
+     "revision_date": "2026-11-26",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-398",
@@ -4281,8 +4467,37 @@
     "60003000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Sahrawis are native to the western part of the Sahara, including Western Sahara, southern Morocco, much of Mauritania and the southwestern border area of Algeria, and are largely speakers of the Hassaniya dialect of Arabic. GeoEPR lists them as a group in Mauritania for 1976 to 1979 and in Morocco from 1980; Western Sahara is a contested area, with its own note on this site.",
+   "sources": [
+    "geoepr-2021",
+    "wp-sahrawis"
+   ],
+   "sentences": [
+    {
+     "text": "The Sahrawis are native to the western part of the Sahara, including Western Sahara, southern Morocco, much of Mauritania and the southwestern border area of Algeria, and are largely speakers of the Hassaniya dialect of Arabic.",
+     "sources": [
+      "wp-sahrawis"
+     ]
+    },
+    {
+     "text": "GeoEPR lists them as a group in Mauritania for 1976 to 1979 and in Morocco from 1980; Western Sahara is a contested area, with its own note on this site.",
+     "sources": [
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-sahrawis",
+     "title": "Sahrawis",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Sahrawis&oldid=1385882934",
+     "revision": 1385882934,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-401",
@@ -4294,8 +4509,36 @@
     "49003000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Kongo, or Bakongo, are a Bantu people defined primarily as speakers of Kikongo, with subgroups including the Vili, Yombe and Lari. Slave raids, colonial wars and the 19th-century Scramble for Africa split the Kongo people into Portuguese, Belgian and French parts.",
+   "sources": [
+    "wp-kongo-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Kongo, or Bakongo, are a Bantu people defined primarily as speakers of Kikongo, with subgroups including the Vili, Yombe and Lari.",
+     "sources": [
+      "wp-kongo-people"
+     ]
+    },
+    {
+     "text": "Slave raids, colonial wars and the 19th-century Scramble for Africa split the Kongo people into Portuguese, Belgian and French parts.",
+     "sources": [
+      "wp-kongo-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-kongo-people",
+     "title": "Kongo people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Kongo_people&oldid=1385882952",
+     "revision": 1385882952,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-402",
@@ -4305,8 +4548,47 @@
     "43502000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Haratin live mostly in Mauritania, where they form a plurality, and also in Morocco, Western Sahara, Senegal, Mali, Tunisia and Algeria. They are believed to largely descend from ancient black populations of the Sahara, and are commonly perceived as a group of former slaves or descendants of slaves; in Mauritania they are also called \"black Moors\", as distinct from the \"white Moors\".",
+   "sources": [
+    "wp-haratin",
+    "wp-moors"
+   ],
+   "sentences": [
+    {
+     "text": "The Haratin live mostly in Mauritania, where they form a plurality, and also in Morocco, Western Sahara, Senegal, Mali, Tunisia and Algeria.",
+     "sources": [
+      "wp-haratin"
+     ]
+    },
+    {
+     "text": "They are believed to largely descend from ancient black populations of the Sahara, and are commonly perceived as a group of former slaves or descendants of slaves; in Mauritania they are also called \"black Moors\", as distinct from the \"white Moors\".",
+     "sources": [
+      "wp-haratin",
+      "wp-moors"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-haratin",
+     "title": "Haratin",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Haratin&oldid=1385889622",
+     "revision": 1385889622,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-moors",
+     "title": "Moors",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Moors&oldid=1382775862",
+     "revision": 1382775862,
+     "revision_date": "2026-10-30",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-404",
@@ -4316,8 +4598,30 @@
     "43305000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Jola live in Senegal, the Gambia and Guinea-Bissau, most of them in villages in southern Senegal, especially the Lower Casamance region.",
+   "sources": [
+    "wp-jola-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Jola live in Senegal, the Gambia and Guinea-Bissau, most of them in villages in southern Senegal, especially the Lower Casamance region.",
+     "sources": [
+      "wp-jola-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-jola-people",
+     "title": "Jola people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Jola_people&oldid=1388222848",
+     "revision": 1388222848,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-405",
@@ -4327,8 +4631,46 @@
     "46101000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Ewe live mainly in southeastern Ghana and southern Togo, and their region is sometimes called Togoland in colonial literature. During the First World War, the German protectorate of Togoland was split into French Togoland, now Togo, and British Togoland, which voted in a 1956 plebiscite to join the Gold Coast, now Ghana; the 42% against was reported as coming from the Ewe people (Togoland Congress).",
+   "sources": [
+    "wp-british-togoland",
+    "wp-ewe-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Ewe live mainly in southeastern Ghana and southern Togo, and their region is sometimes called Togoland in colonial literature.",
+     "sources": [
+      "wp-ewe-people"
+     ]
+    },
+    {
+     "text": "During the First World War, the German protectorate of Togoland was split into French Togoland, now Togo, and British Togoland, which voted in a 1956 plebiscite to join the Gold Coast, now Ghana; the 42% against was reported as coming from the Ewe people (Togoland Congress).",
+     "sources": [
+      "wp-british-togoland"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-british-togoland",
+     "title": "British Togoland",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=British_Togoland&oldid=1385000337",
+     "revision": 1385000337,
+     "revision_date": "2026-11-11",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-ewe-people",
+     "title": "Ewe people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ewe_people&oldid=1388704809",
+     "revision": 1388704809,
+     "revision_date": "2026-11-29",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-406",
@@ -4338,8 +4680,36 @@
     "47506000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Yoruba inhabit parts of Nigeria, Benin and Togo, a region collectively called Yorubaland. This area of related subgroups was divided into national and subnational units under the control of different European powers.",
+   "sources": [
+    "wp-yoruba-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Yoruba inhabit parts of Nigeria, Benin and Togo, a region collectively called Yorubaland.",
+     "sources": [
+      "wp-yoruba-people"
+     ]
+    },
+    {
+     "text": "This area of related subgroups was divided into national and subnational units under the control of different European powers.",
+     "sources": [
+      "wp-yoruba-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-yoruba-people",
+     "title": "Yoruba people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Yoruba_people&oldid=1388730670",
+     "revision": 1388730670,
+     "revision_date": "2026-11-29",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-407",
@@ -4354,8 +4724,36 @@
     "43304000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Mandinka, or Malinke, are indigenous to southern Mali, the Gambia, southern Senegal and eastern Guinea, and are the largest subgroup of the Mande peoples. Their Manding languages are a lingua franca in much of West Africa.",
+   "sources": [
+    "wp-mandinka-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Mandinka, or Malinke, are indigenous to southern Mali, the Gambia, southern Senegal and eastern Guinea, and are the largest subgroup of the Mande peoples.",
+     "sources": [
+      "wp-mandinka-people"
+     ]
+    },
+    {
+     "text": "Their Manding languages are a lingua franca in much of West Africa.",
+     "sources": [
+      "wp-mandinka-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-mandinka-people",
+     "title": "Mandinka people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Mandinka_people&oldid=1387457343",
+     "revision": 1387457343,
+     "revision_date": "2026-11-24",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-409",
@@ -4365,8 +4763,38 @@
     "46101000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Fon are the largest ethnic group in Benin. Their oral histories trace their origins to Tado, an Aja kingdom now near the Togo–Benin border, and EPR-TEK links them with the Ewe and related groups of Togo.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-fon-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Fon are the largest ethnic group in Benin.",
+     "sources": [
+      "wp-fon-people"
+     ]
+    },
+    {
+     "text": "Their oral histories trace their origins to Tado, an Aja kingdom now near the Togo–Benin border, and EPR-TEK links them with the Ewe and related groups of Togo.",
+     "sources": [
+      "wp-fon-people",
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-fon-people",
+     "title": "Fon people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Fon_people&oldid=1385986729",
+     "revision": 1385986729,
+     "revision_date": "2026-11-16",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-410",
@@ -4383,8 +4811,36 @@
     "43302000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Fula are widely dispersed across the Sahel and West Africa, and about a third of them are pastoralists. Their early settlements were near today's meeting point of Mali, Senegal and Mauritania, and over centuries of migrations and conquests they spread across a wide band of West and Central Africa.",
+   "sources": [
+    "wp-fula-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Fula are widely dispersed across the Sahel and West Africa, and about a third of them are pastoralists.",
+     "sources": [
+      "wp-fula-people"
+     ]
+    },
+    {
+     "text": "Their early settlements were near today's meeting point of Mali, Senegal and Mauritania, and over centuries of migrations and conquests they spread across a wide band of West and Central Africa.",
+     "sources": [
+      "wp-fula-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-fula-people",
+     "title": "Fula people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Fula_people&oldid=1388277357",
+     "revision": 1388277357,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-411",
@@ -4396,8 +4852,39 @@
     "48304000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Sara are native to southern Chad, northwestern Central African Republic and the southern border area of South Sudan, and are the largest ethnic group in Chad, at roughly 30% of its population. In the Central African Republic, GeoEPR lists the Sara within broader northern groups until 1993 and as Sara from 1994, and EPR-TEK links these with the Sara of Chad.",
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021",
+    "wp-sara-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Sara are native to southern Chad, northwestern Central African Republic and the southern border area of South Sudan, and are the largest ethnic group in Chad, at roughly 30% of its population.",
+     "sources": [
+      "wp-sara-people"
+     ]
+    },
+    {
+     "text": "In the Central African Republic, GeoEPR lists the Sara within broader northern groups until 1993 and as Sara from 1994, and EPR-TEK links these with the Sara of Chad.",
+     "sources": [
+      "epr-tek-2021",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-sara-people",
+     "title": "Sara people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Sara_people&oldid=1385889515",
+     "revision": 1385889515,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-412",
@@ -4408,8 +4895,30 @@
     "55104000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Lunda originated in what is now the Democratic Republic of the Congo and formed the Kingdom of Lunda in the 17th century, and from there spread through Katanga into eastern Angola and northwestern Zambia.",
+   "sources": [
+    "wp-lunda-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Lunda originated in what is now the Democratic Republic of the Congo and formed the Kingdom of Lunda in the 17th century, and from there spread through Katanga into eastern Angola and northwestern Zambia.",
+     "sources": [
+      "wp-lunda-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-lunda-people",
+     "title": "Lunda people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Lunda_people&oldid=1385896554",
+     "revision": 1385896554,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-413",
@@ -4419,8 +4928,36 @@
     "56509000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Ovambo are the largest ethnic group in Namibia, about half its population, and also live in southern Angola. They first settled near the present Angola–Namibia border and expanded south into Namibia in the 17th century.",
+   "sources": [
+    "wp-ovambo-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Ovambo are the largest ethnic group in Namibia, about half its population, and also live in southern Angola.",
+     "sources": [
+      "wp-ovambo-people"
+     ]
+    },
+    {
+     "text": "They first settled near the present Angola–Namibia border and expanded south into Namibia in the 17th century.",
+     "sources": [
+      "wp-ovambo-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-ovambo-people",
+     "title": "Ovambo people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ovambo_people&oldid=1385883822",
+     "revision": 1385883822,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-414",
@@ -4431,8 +4968,30 @@
     "56005500"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Tsonga are native mainly to southern Mozambique and to the Limpopo and Mpumalanga provinces of South Africa, and their language, Xitsonga, is spoken mainly in those two countries.",
+   "sources": [
+    "wp-tsonga-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Tsonga are native mainly to southern Mozambique and to the Limpopo and Mpumalanga provinces of South Africa, and their language, Xitsonga, is spoken mainly in those two countries.",
+     "sources": [
+      "wp-tsonga-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-tsonga-people",
+     "title": "Tsonga people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tsonga_people&oldid=1385884241",
+     "revision": 1385884241,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-415",
@@ -4443,8 +5002,36 @@
     "43301000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Wolof are native to the Senegambia region, which is today split between western Senegal, northwestern Gambia and coastal Mauritania. They are the largest ethnic group in Senegal and a minority elsewhere.",
+   "sources": [
+    "wp-wolof-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Wolof are native to the Senegambia region, which is today split between western Senegal, northwestern Gambia and coastal Mauritania.",
+     "sources": [
+      "wp-wolof-people"
+     ]
+    },
+    {
+     "text": "They are the largest ethnic group in Senegal and a minority elsewhere.",
+     "sources": [
+      "wp-wolof-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-wolof-people",
+     "title": "Wolof people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Wolof_people&oldid=1388340225",
+     "revision": 1388340225,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-416",
@@ -4458,8 +5045,43 @@
     "43606000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Tuareg are an Amazigh (Berber) people, traditionally nomadic pastoralists, who live mainly in the Sahara from southwestern Libya to southern Algeria, Niger, Mali and Burkina Faso. When African countries became independent in the 1960s, the traditional Tuareg territory was divided among several modern states: Niger, Mali, Algeria, Libya and Burkina Faso. EPR-TEK links them with the Berber groups that GeoEPR lists for Algeria, Libya and Morocco.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-tuareg-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Tuareg are an Amazigh (Berber) people, traditionally nomadic pastoralists, who live mainly in the Sahara from southwestern Libya to southern Algeria, Niger, Mali and Burkina Faso.",
+     "sources": [
+      "wp-tuareg-people"
+     ]
+    },
+    {
+     "text": "When African countries became independent in the 1960s, the traditional Tuareg territory was divided among several modern states: Niger, Mali, Algeria, Libya and Burkina Faso.",
+     "sources": [
+      "wp-tuareg-people"
+     ]
+    },
+    {
+     "text": "EPR-TEK links them with the Berber groups that GeoEPR lists for Algeria, Libya and Morocco.",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-tuareg-people",
+     "title": "Tuareg people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tuareg_people&oldid=1388652520",
+     "revision": 1388652520,
+     "revision_date": "2026-11-29",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-417",
@@ -4471,8 +5093,30 @@
     "45003060"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Kru are indigenous to western Côte d'Ivoire and eastern Liberia, and Kru-speaking peoples include several sub-groups in both countries, among them the Krahn, Grebo and Bété.",
+   "sources": [
+    "wp-kru-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Kru are indigenous to western Côte d'Ivoire and eastern Liberia, and Kru-speaking peoples include several sub-groups in both countries, among them the Krahn, Grebo and Bété.",
+     "sources": [
+      "wp-kru-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-kru-people",
+     "title": "Kru people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Kru_people&oldid=1387105219",
+     "revision": 1387105219,
+     "revision_date": "2026-11-22",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-418",
@@ -4482,8 +5126,36 @@
     "47501000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Hausa homeland, Hausaland, lies in southern Niger and northern Nigeria. The area of the Sokoto Caliphate was divided among British, French and German colonial control.",
+   "sources": [
+    "wp-hausa-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Hausa homeland, Hausaland, lies in southern Niger and northern Nigeria.",
+     "sources": [
+      "wp-hausa-people"
+     ]
+    },
+    {
+     "text": "The area of the Sokoto Caliphate was divided among British, French and German colonial control.",
+     "sources": [
+      "wp-hausa-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-hausa-people",
+     "title": "Hausa people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Hausa_people&oldid=1388339786",
+     "revision": 1388339786,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-419",
@@ -4498,8 +5170,37 @@
     "55201220"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Shona live primarily in Zimbabwe, where they are the majority of the population, and also in Mozambique and South Africa; Ndau is one of their language and dialect clusters. EPR-TEK links Zimbabwe's Shona groups with the Shona-Ndau of Mozambique.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-shona-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Shona live primarily in Zimbabwe, where they are the majority of the population, and also in Mozambique and South Africa; Ndau is one of their language and dialect clusters.",
+     "sources": [
+      "wp-shona-people"
+     ]
+    },
+    {
+     "text": "EPR-TEK links Zimbabwe's Shona groups with the Shona-Ndau of Mozambique.",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-shona-people",
+     "title": "Shona people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Shona_people&oldid=1388700083",
+     "revision": 1388700083,
+     "revision_date": "2026-11-29",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-420",
@@ -4510,8 +5211,39 @@
     "43201000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Gur languages are spoken in the Sahel and savanna of West Africa, in most of Burkina Faso and in south-central Mali, northeastern Côte d'Ivoire, the northern halves of Ghana and Togo, northwestern Benin and southwestern Niger. EPR-TEK links the Gur of Burkina Faso with broader groups that GeoEPR lists as \"Northerners (Mande and Voltaic/Gur)\" in Côte d'Ivoire and \"Blacks (Mande, Peul, Voltaic etc.)\" in Mali.",
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021",
+    "wp-gur-languages"
+   ],
+   "sentences": [
+    {
+     "text": "The Gur languages are spoken in the Sahel and savanna of West Africa, in most of Burkina Faso and in south-central Mali, northeastern Côte d'Ivoire, the northern halves of Ghana and Togo, northwestern Benin and southwestern Niger.",
+     "sources": [
+      "wp-gur-languages"
+     ]
+    },
+    {
+     "text": "EPR-TEK links the Gur of Burkina Faso with broader groups that GeoEPR lists as \"Northerners (Mande and Voltaic/Gur)\" in Côte d'Ivoire and \"Blacks (Mande, Peul, Voltaic etc.)\" in Mali.",
+     "sources": [
+      "epr-tek-2021",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-gur-languages",
+     "title": "Gur languages",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Gur_languages&oldid=1387786539",
+     "revision": 1387786539,
+     "revision_date": "2026-11-25",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-421",
@@ -4521,8 +5253,36 @@
     "46101000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "About 2 million Aja live in an area straddling the border between Benin and Togo. According to oral tradition, they migrated to southern Benin in the 12th or 13th century from Tado on the Mono River.",
+   "sources": [
+    "wp-aja-people"
+   ],
+   "sentences": [
+    {
+     "text": "About 2 million Aja live in an area straddling the border between Benin and Togo.",
+     "sources": [
+      "wp-aja-people"
+     ]
+    },
+    {
+     "text": "According to oral tradition, they migrated to southern Benin in the 12th or 13th century from Tado on the Mono River.",
+     "sources": [
+      "wp-aja-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-aja-people",
+     "title": "Aja people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Aja_people&oldid=1385883461",
+     "revision": 1385883461,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-422",
@@ -4533,8 +5293,36 @@
     "43605000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Toubou are native to the Tibesti Mountains and live in the central Sahara in northern Chad, southern Libya, northeastern Niger and northwestern Sudan. They live as herders and nomads or as farmers near oases, and their society is clan-based, with each clan holding certain oases, pastures and wells.",
+   "sources": [
+    "wp-toubou-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Toubou are native to the Tibesti Mountains and live in the central Sahara in northern Chad, southern Libya, northeastern Niger and northwestern Sudan.",
+     "sources": [
+      "wp-toubou-people"
+     ]
+    },
+    {
+     "text": "They live as herders and nomads or as farmers near oases, and their society is clan-based, with each clan holding certain oases, pastures and wells.",
+     "sources": [
+      "wp-toubou-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-toubou-people",
+     "title": "Toubou people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Toubou_people&oldid=1386017946",
+     "revision": 1386017946,
+     "revision_date": "2026-11-16",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-423",
@@ -4545,8 +5333,37 @@
     "45003000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Dan, or Mano-Dan, are a Mande people of western Côte d'Ivoire and neighbouring Liberia; in Liberia they are also known as Gio, a name considered a derogatory exonym. GeoEPR uses the name Gio for the group in Liberia.",
+   "sources": [
+    "geoepr-2021",
+    "wp-dan-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Dan, or Mano-Dan, are a Mande people of western Côte d'Ivoire and neighbouring Liberia; in Liberia they are also known as Gio, a name considered a derogatory exonym.",
+     "sources": [
+      "wp-dan-people"
+     ]
+    },
+    {
+     "text": "GeoEPR uses the name Gio for the group in Liberia.",
+     "sources": [
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-dan-people",
+     "title": "Dan people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Dan_people&oldid=1385893955",
+     "revision": 1385893955,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-424",
@@ -4556,8 +5373,30 @@
     "48104000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Teke, or Bateke, live mainly in the Republic of the Congo and the west of the Democratic Republic of the Congo, with a minority in southeastern Gabon.",
+   "sources": [
+    "wp-teke-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Teke, or Bateke, live mainly in the Republic of the Congo and the west of the Democratic Republic of the Congo, with a minority in southeastern Gabon.",
+     "sources": [
+      "wp-teke-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-teke-people",
+     "title": "Teke people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Teke_people&oldid=1387111148",
+     "revision": 1387111148,
+     "revision_date": "2026-11-22",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-425",
@@ -4568,8 +5407,36 @@
     "62515000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Zaghawa live in Libya, northeastern Chad and western Sudan, including Darfur, and are mainly pastoralists. Because of the fighting in the War in Darfur, 100,000 Zaghawa have become refugees across the border in Chad.",
+   "sources": [
+    "wp-zaghawa-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Zaghawa live in Libya, northeastern Chad and western Sudan, including Darfur, and are mainly pastoralists.",
+     "sources": [
+      "wp-zaghawa-people"
+     ]
+    },
+    {
+     "text": "Because of the fighting in the War in Darfur, 100,000 Zaghawa have become refugees across the border in Chad.",
+     "sources": [
+      "wp-zaghawa-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-zaghawa-people",
+     "title": "Zaghawa people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Zaghawa_people&oldid=1388468671",
+     "revision": 1388468671,
+     "revision_date": "2026-11-28",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-427",
@@ -4581,8 +5448,36 @@
     "51001020"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Yao live at the southern end of Lake Malawi, and their homelands span Malawi, Tanzania and northern Mozambique. In the 19th century, Yao chiefs took control of Mozambique's Niassa province, and the Yao began to move into today's Malawi.",
+   "sources": [
+    "wp-yao-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Yao live at the southern end of Lake Malawi, and their homelands span Malawi, Tanzania and northern Mozambique.",
+     "sources": [
+      "wp-yao-people"
+     ]
+    },
+    {
+     "text": "In the 19th century, Yao chiefs took control of Mozambique's Niassa province, and the Yao began to move into today's Malawi.",
+     "sources": [
+      "wp-yao-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-yao-people",
+     "title": "Yao people (East Africa)",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Yao_people_%28East_Africa%29&oldid=1385890851",
+     "revision": 1385890851,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-428",
@@ -4592,8 +5487,39 @@
     "43501000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "In Mauritania, the Moorish population is divided into the socially dominant \"white Moors\" of Berber and Arab origin, also known as Beidanes, and the \"black Moors\", or Haratin. EPR-TEK links Mauritania's White Moors with the Arabs/Moors that GeoEPR lists for Mali.",
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021",
+    "wp-moors"
+   ],
+   "sentences": [
+    {
+     "text": "In Mauritania, the Moorish population is divided into the socially dominant \"white Moors\" of Berber and Arab origin, also known as Beidanes, and the \"black Moors\", or Haratin.",
+     "sources": [
+      "wp-moors"
+     ]
+    },
+    {
+     "text": "EPR-TEK links Mauritania's White Moors with the Arabs/Moors that GeoEPR lists for Mali.",
+     "sources": [
+      "epr-tek-2021",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-moors",
+     "title": "Moors",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Moors&oldid=1382775862",
+     "revision": 1382775862,
+     "revision_date": "2026-10-30",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-429",
@@ -4605,8 +5531,36 @@
     "56005320"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Basotho live mainly in Lesotho and South Africa, and also in Botswana and Namibia. The British and the Boers divided Sotho land in the late 19th century; in 1868 Moshoeshoe appealed to Queen Victoria to make Basutoland, now Lesotho, a British protectorate, and in 1869 Britain sponsored the demarcation of its borders.",
+   "sources": [
+    "wp-sotho-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Basotho live mainly in Lesotho and South Africa, and also in Botswana and Namibia.",
+     "sources": [
+      "wp-sotho-people"
+     ]
+    },
+    {
+     "text": "The British and the Boers divided Sotho land in the late 19th century; in 1868 Moshoeshoe appealed to Queen Victoria to make Basutoland, now Lesotho, a British protectorate, and in 1869 Britain sponsored the demarcation of its borders.",
+     "sources": [
+      "wp-sotho-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-sotho-people",
+     "title": "Sotho people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Sotho_people&oldid=1385882176",
+     "revision": 1385882176,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-430",
@@ -4617,8 +5571,36 @@
     "56005400"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Batswana live in southern and eastern Botswana, in several provinces of South Africa and in parts of Namibia. After Afrikaners settled on the borders of Tswana homelands in the Transvaal, a coalition of Tswana chiefdoms led by Sechele I resisted their incursions from 1852, and after a peace agreement at Potchefstroom in 1860 the modern-day border between South Africa and Botswana was agreed.",
+   "sources": [
+    "wp-tswana-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Batswana live in southern and eastern Botswana, in several provinces of South Africa and in parts of Namibia.",
+     "sources": [
+      "wp-tswana-people"
+     ]
+    },
+    {
+     "text": "After Afrikaners settled on the borders of Tswana homelands in the Transvaal, a coalition of Tswana chiefdoms led by Sechele I resisted their incursions from 1852, and after a peace agreement at Potchefstroom in 1860 the modern-day border between South Africa and Botswana was agreed.",
+     "sources": [
+      "wp-tswana-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-tswana-people",
+     "title": "Tswana people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tswana_people&oldid=1387954738",
+     "revision": 1387954738,
+     "revision_date": "2026-11-26",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-431",
@@ -4629,8 +5611,30 @@
     "55201100"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Northern Ndebele are native to Zimbabwe, and Northern Ndebele and Southern Ndebele, spoken in South Africa, are separate but related languages.",
+   "sources": [
+    "wp-northern-ndebele-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Northern Ndebele are native to Zimbabwe, and Northern Ndebele and Southern Ndebele, spoken in South Africa, are separate but related languages.",
+     "sources": [
+      "wp-northern-ndebele-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-northern-ndebele-people",
+     "title": "Northern Ndebele people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Northern_Ndebele_people&oldid=1385890313",
+     "revision": 1385890313,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-432",
@@ -4641,8 +5645,30 @@
     "55201100"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Kalanga, or BaKalanga, live mainly in Matebeleland in Zimbabwe, northern Botswana and parts of Limpopo Province in South Africa.",
+   "sources": [
+    "wp-kalanga-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Kalanga, or BaKalanga, live mainly in Matebeleland in Zimbabwe, northern Botswana and parts of Limpopo Province in South Africa.",
+     "sources": [
+      "wp-kalanga-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-kalanga-people",
+     "title": "Kalanga people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Kalanga_people&oldid=1387667361",
+     "revision": 1387667361,
+     "revision_date": "2026-11-25",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-433",
@@ -4653,8 +5679,38 @@
     "55201100"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Tonga of Zambia and Zimbabwe live in southern Zambia and northern Zimbabwe, and in Zimbabwe they were settled along Lake Kariba after the Kariba Dam was built. EPR-TEK also links them with a group in Malawi that includes the Tonga, but the source says the Tonga of Zambia and Zimbabwe are not related to the Tonga of Malawi.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-tonga-people-zambia-zimbabwe"
+   ],
+   "sentences": [
+    {
+     "text": "The Tonga of Zambia and Zimbabwe live in southern Zambia and northern Zimbabwe, and in Zimbabwe they were settled along Lake Kariba after the Kariba Dam was built.",
+     "sources": [
+      "wp-tonga-people-zambia-zimbabwe"
+     ]
+    },
+    {
+     "text": "EPR-TEK also links them with a group in Malawi that includes the Tonga, but the source says the Tonga of Zambia and Zimbabwe are not related to the Tonga of Malawi.",
+     "sources": [
+      "epr-tek-2021",
+      "wp-tonga-people-zambia-zimbabwe"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-tonga-people-zambia-zimbabwe",
+     "title": "Tonga people (Zambia and Zimbabwe)",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tonga_people_%28Zambia_and_Zimbabwe%29&oldid=1378550420",
+     "revision": 1378550420,
+     "revision_date": "2026-10-05",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-434",
@@ -4665,8 +5721,44 @@
     "56005900"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The San are the members of the indigenous hunter-gatherer cultures of southern Africa, the oldest surviving cultures of the region, and their recent ancestral territories span Botswana, Namibia, Angola, Zambia, Zimbabwe, Lesotho and South Africa. In the colony of Bechuanaland, the Ghanzi district, a stronghold of San communities, was divided among white cattle farmers in the second half of the 19th century, and elsewhere there is evidence that San faced continued threats of displacement, marginalisation and violence as Europeans encroached. San is a Khoekhoe term that the source describes as pejorative, and in 2003 representatives of San peoples said they preferred to be called by the names of their respective nations, though by the late 1990s the term was used generally by the people themselves; this site uses San as GeoEPR does.",
+   "sources": [
+    "geoepr-2021",
+    "wp-san-peoples"
+   ],
+   "sentences": [
+    {
+     "text": "The San are the members of the indigenous hunter-gatherer cultures of southern Africa, the oldest surviving cultures of the region, and their recent ancestral territories span Botswana, Namibia, Angola, Zambia, Zimbabwe, Lesotho and South Africa.",
+     "sources": [
+      "wp-san-peoples"
+     ]
+    },
+    {
+     "text": "In the colony of Bechuanaland, the Ghanzi district, a stronghold of San communities, was divided among white cattle farmers in the second half of the 19th century, and elsewhere there is evidence that San faced continued threats of displacement, marginalisation and violence as Europeans encroached.",
+     "sources": [
+      "wp-san-peoples"
+     ]
+    },
+    {
+     "text": "San is a Khoekhoe term that the source describes as pejorative, and in 2003 representatives of San peoples said they preferred to be called by the names of their respective nations, though by the late 1990s the term was used generally by the people themselves; this site uses San as GeoEPR does.",
+     "sources": [
+      "wp-san-peoples",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-san-peoples",
+     "title": "San peoples",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=San_peoples&oldid=1385881646",
+     "revision": 1385881646,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-435",
@@ -4676,8 +5768,36 @@
     "56505000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Herero live mainly in Namibia, with significant populations in Botswana and Angola and a small number in South Africa. The Herero in Botswana and South Africa are there because of displacement during the 1904 to 1908 genocide committed by the German Empire.",
+   "sources": [
+    "wp-herero-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Herero live mainly in Namibia, with significant populations in Botswana and Angola and a small number in South Africa.",
+     "sources": [
+      "wp-herero-people"
+     ]
+    },
+    {
+     "text": "The Herero in Botswana and South Africa are there because of displacement during the 1904 to 1908 genocide committed by the German Empire.",
+     "sources": [
+      "wp-herero-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-herero-people",
+     "title": "Herero people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Herero_people&oldid=1385883767",
+     "revision": 1385883767,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-436",
@@ -4687,8 +5807,37 @@
     "51004000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Maasai are native to Kenya and northern Tanzania, and most speak the two countries' official languages, Swahili and English, as well as their own language, Maa. In Kenya, GeoEPR groups them with the Kalenjin, Turkana and Samburu as one politically relevant group.",
+   "sources": [
+    "geoepr-2021",
+    "wp-maasai-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Maasai are native to Kenya and northern Tanzania, and most speak the two countries' official languages, Swahili and English, as well as their own language, Maa.",
+     "sources": [
+      "wp-maasai-people"
+     ]
+    },
+    {
+     "text": "In Kenya, GeoEPR groups them with the Kalenjin, Turkana and Samburu as one politically relevant group.",
+     "sources": [
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-maasai-people",
+     "title": "Maasai people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Maasai_people&oldid=1385879006",
+     "revision": 1385879006,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-437",
@@ -4699,8 +5848,36 @@
     "51001020"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Makonde live in southeastern Tanzania and northern Mozambique, with a small presence in Kenya, and are roughly divided by the Ruvuma River: those in Tanzania are called the Makonde and those in Mozambique the Maconde. During the 1960s, the revolution that drove the Portuguese out of Mozambique was launched from the Makonde homeland on the Mueda Plateau.",
+   "sources": [
+    "wp-makonde-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Makonde live in southeastern Tanzania and northern Mozambique, with a small presence in Kenya, and are roughly divided by the Ruvuma River: those in Tanzania are called the Makonde and those in Mozambique the Maconde.",
+     "sources": [
+      "wp-makonde-people"
+     ]
+    },
+    {
+     "text": "During the 1960s, the revolution that drove the Portuguese out of Mozambique was launched from the Makonde homeland on the Mueda Plateau.",
+     "sources": [
+      "wp-makonde-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-makonde-people",
+     "title": "Makonde people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Makonde_people&oldid=1377935345",
+     "revision": 1377935345,
+     "revision_date": "2026-10-02",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-438",
@@ -4711,8 +5888,30 @@
     "55106000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Chewa live primarily in Malawi and Zambia, with smaller populations in Mozambique, and speak the Chewa language.",
+   "sources": [
+    "wp-chewa-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Chewa live primarily in Malawi and Zambia, with smaller populations in Mozambique, and speak the Chewa language.",
+     "sources": [
+      "wp-chewa-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-chewa-people",
+     "title": "Chewa people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Chewa_people&oldid=1385891915",
+     "revision": 1385891915,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-439",
@@ -4722,8 +5921,22 @@
     "50101000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "This EPR-TEK link joins two broad groups as GeoEPR lists them: \"Other Southern Nations\" in Ethiopia and \"Kalenjin-Masai-Turkana-Samburu\" in Kenya.",
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021"
+   ],
+   "sentences": [
+    {
+     "text": "This EPR-TEK link joins two broad groups as GeoEPR lists them: \"Other Southern Nations\" in Ethiopia and \"Kalenjin-Masai-Turkana-Samburu\" in Kenya.",
+     "sources": [
+      "epr-tek-2021",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [],
+   "status": "approved"
   },
   {
    "id": "tek-440",
@@ -4735,8 +5948,37 @@
     "52001000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "Somali people live mainly in the Horn of Africa. British Somaliland and Italian Somaliland became independent in 1960 and merged to form the Somali Republic, while Djibouti became independent from France in 1977.",
+   "sources": [
+    "cia-factbook-2026",
+    "wp-somalis"
+   ],
+   "sentences": [
+    {
+     "text": "Somali people live mainly in the Horn of Africa.",
+     "sources": [
+      "wp-somalis"
+     ]
+    },
+    {
+     "text": "British Somaliland and Italian Somaliland became independent in 1960 and merged to form the Somali Republic, while Djibouti became independent from France in 1977.",
+     "sources": [
+      "cia-factbook-2026"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-somalis",
+     "title": "Somalis",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Somalis&oldid=1387009861",
+     "revision": 1387009861,
+     "revision_date": "2026-11-22",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-441",
@@ -4746,8 +5988,45 @@
     "62501000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Azande live in southeastern Central African Republic, northeastern Democratic Republic of the Congo and southern South Sudan. As a consequence of European colonialism in the 19th century, their territory was divided by Belgium, France and Anglo-Egyptian Sudan. South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+   "sources": [
+    "cia-factbook-2026",
+    "geoepr-2021",
+    "wp-azande-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Azande live in southeastern Central African Republic, northeastern Democratic Republic of the Congo and southern South Sudan.",
+     "sources": [
+      "wp-azande-people"
+     ]
+    },
+    {
+     "text": "As a consequence of European colonialism in the 19th century, their territory was divided by Belgium, France and Anglo-Egyptian Sudan.",
+     "sources": [
+      "wp-azande-people"
+     ]
+    },
+    {
+     "text": "South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+     "sources": [
+      "cia-factbook-2026",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-azande-people",
+     "title": "Azande people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Azande_people&oldid=1387320523",
+     "revision": 1387320523,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-442",
@@ -4760,8 +6039,53 @@
     "50011000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Tutsi live primarily in Rwanda and Burundi, where they are the second-largest of three main ethnic groups, with the Hutu and the Twa. EPR-TEK links them with groups in the Democratic Republic of the Congo (Banyamulenge) and Uganda (Banyarwanda). The government of Rwanda no longer uses the distinction between Hutu and Tutsi.",
+   "sources": [
+    "epr-tek-2021",
+    "wp-hutu",
+    "wp-tutsi"
+   ],
+   "sentences": [
+    {
+     "text": "The Tutsi live primarily in Rwanda and Burundi, where they are the second-largest of three main ethnic groups, with the Hutu and the Twa.",
+     "sources": [
+      "wp-tutsi"
+     ]
+    },
+    {
+     "text": "EPR-TEK links them with groups in the Democratic Republic of the Congo (Banyamulenge) and Uganda (Banyarwanda).",
+     "sources": [
+      "epr-tek-2021"
+     ]
+    },
+    {
+     "text": "The government of Rwanda no longer uses the distinction between Hutu and Tutsi.",
+     "sources": [
+      "wp-hutu"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-hutu",
+     "title": "Hutu",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Hutu&oldid=1387389450",
+     "revision": 1387389450,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-tutsi",
+     "title": "Tutsi",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tutsi&oldid=1385879559",
+     "revision": 1385879559,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-443",
@@ -4772,8 +6096,22 @@
     "49006000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "GeoEPR lists the Ngbaka as a group in the Democratic Republic of the Congo and, in the Central African Republic, as Ngbaka/Mbaka from 1982 and within broader riverine groups before that; EPR-TEK links these groups across the border.",
+   "sources": [
+    "epr-tek-2021",
+    "geoepr-2021"
+   ],
+   "sentences": [
+    {
+     "text": "GeoEPR lists the Ngbaka as a group in the Democratic Republic of the Congo and, in the Central African Republic, as Ngbaka/Mbaka from 1982 and within broader riverine groups before that; EPR-TEK links these groups across the border.",
+     "sources": [
+      "geoepr-2021",
+      "epr-tek-2021"
+     ]
+    }
+   ],
+   "citations": [],
+   "status": "approved"
   },
   {
    "id": "tek-444",
@@ -4785,8 +6123,36 @@
     "50011000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Hutu are native to the African Great Lakes region and live primarily in Rwanda, Burundi, Uganda and the eastern Democratic Republic of the Congo. The ethnic origins of the Hutu and Tutsi are debated within Rwandan politics, and the government of Rwanda no longer uses the distinction.",
+   "sources": [
+    "wp-hutu"
+   ],
+   "sentences": [
+    {
+     "text": "The Hutu are native to the African Great Lakes region and live primarily in Rwanda, Burundi, Uganda and the eastern Democratic Republic of the Congo.",
+     "sources": [
+      "wp-hutu"
+     ]
+    },
+    {
+     "text": "The ethnic origins of the Hutu and Tutsi are debated within Rwandan politics, and the government of Rwanda no longer uses the distinction.",
+     "sources": [
+      "wp-hutu"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-hutu",
+     "title": "Hutu",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Hutu&oldid=1387389450",
+     "revision": 1387389450,
+     "revision_date": "2026-11-23",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-445",
@@ -4797,8 +6163,36 @@
     "53001000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Afar live mainly in the Afar Region of Ethiopia, northern Djibouti and the southern coast of Eritrea. They are the only people of the Horn of Africa whose traditional territories border both the Red Sea and the Gulf of Aden.",
+   "sources": [
+    "wp-afar-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Afar live mainly in the Afar Region of Ethiopia, northern Djibouti and the southern coast of Eritrea.",
+     "sources": [
+      "wp-afar-people"
+     ]
+    },
+    {
+     "text": "They are the only people of the Horn of Africa whose traditional territories border both the Red Sea and the Gulf of Aden.",
+     "sources": [
+      "wp-afar-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-afar-people",
+     "title": "Afar people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Afar_people&oldid=1385889754",
+     "revision": 1385889754,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-598",
@@ -4813,8 +6207,48 @@
      "group": "Gujarati (non-SC/ST)"
     }
    ],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "Indian South Africans descend from indentured labourers and free migrants who came from British India in the late 1800s and early 1900s. In 1972, Idi Amin ordered the expulsion of all South Asians from Uganda; GeoEPR's entry for Asians in Uganda covers 1972 to 1974.",
+   "sources": [
+    "geoepr-2021",
+    "wp-indian-south-africans",
+    "wp-indians-in-uganda"
+   ],
+   "sentences": [
+    {
+     "text": "Indian South Africans descend from indentured labourers and free migrants who came from British India in the late 1800s and early 1900s.",
+     "sources": [
+      "wp-indian-south-africans"
+     ]
+    },
+    {
+     "text": "In 1972, Idi Amin ordered the expulsion of all South Asians from Uganda; GeoEPR's entry for Asians in Uganda covers 1972 to 1974.",
+     "sources": [
+      "wp-indians-in-uganda",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-indian-south-africans",
+     "title": "Indian South Africans",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Indian_South_Africans&oldid=1385896193",
+     "revision": 1385896193,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-indians-in-uganda",
+     "title": "Indians in Uganda",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Indians_in_Uganda&oldid=1386940991",
+     "revision": 1386940991,
+     "revision_date": "2026-11-21",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-907",
@@ -4824,8 +6258,46 @@
     "50007000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "According to anthropologists, the Karamojong of northeastern Uganda are part of a group that migrated from present-day Ethiopia around 1600 and later split into groups including the Karamojong in Uganda and the Toposa in southern Sudan. The Toposa traditionally herd cattle, sheep and goats.",
+   "sources": [
+    "wp-karamojong-people",
+    "wp-toposa-people"
+   ],
+   "sentences": [
+    {
+     "text": "According to anthropologists, the Karamojong of northeastern Uganda are part of a group that migrated from present-day Ethiopia around 1600 and later split into groups including the Karamojong in Uganda and the Toposa in southern Sudan.",
+     "sources": [
+      "wp-karamojong-people"
+     ]
+    },
+    {
+     "text": "The Toposa traditionally herd cattle, sheep and goats.",
+     "sources": [
+      "wp-toposa-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-karamojong-people",
+     "title": "Karamojong people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Karamojong_people&oldid=1385888849",
+     "revision": 1385888849,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    },
+    {
+     "id": "wp-toposa-people",
+     "title": "Toposa people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Toposa_people&oldid=1385893768",
+     "revision": 1385893768,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-908",
@@ -4835,8 +6307,30 @@
     "62619000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Anuak, a Luo Nilotic people, live mainly in the Gambela Region of western Ethiopia and in South Sudan.",
+   "sources": [
+    "wp-anuak-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Anuak, a Luo Nilotic people, live mainly in the Gambela Region of western Ethiopia and in South Sudan.",
+     "sources": [
+      "wp-anuak-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-anuak-people",
+     "title": "Anuak people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Anuak_people&oldid=1385889020",
+     "revision": 1385889020,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-909",
@@ -4847,8 +6341,43 @@
     "51001010"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Luo are native to western Kenya and the Mara Region of northern Tanzania, and are part of a larger group of related Luo peoples across East Africa. They moved into western Kenya from Uganda between the 15th and 20th centuries. In Tanzania, GeoEPR lists them within broader groups, such as Mainland Africans.",
+   "sources": [
+    "geoepr-2021",
+    "wp-luo-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Luo are native to western Kenya and the Mara Region of northern Tanzania, and are part of a larger group of related Luo peoples across East Africa.",
+     "sources": [
+      "wp-luo-people"
+     ]
+    },
+    {
+     "text": "They moved into western Kenya from Uganda between the 15th and 20th centuries.",
+     "sources": [
+      "wp-luo-people"
+     ]
+    },
+    {
+     "text": "In Tanzania, GeoEPR lists them within broader groups, such as Mainland Africans.",
+     "sources": [
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-luo-people",
+     "title": "Luo people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Luo_people&oldid=1388152774",
+     "revision": 1388152774,
+     "revision_date": "2026-11-26",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-1001",
@@ -4858,8 +6387,39 @@
     "62502000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Bari are a Nilotic people of South Sudan who speak the Bari language. South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+   "sources": [
+    "cia-factbook-2026",
+    "geoepr-2021",
+    "wp-bari-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Bari are a Nilotic people of South Sudan who speak the Bari language.",
+     "sources": [
+      "wp-bari-people"
+     ]
+    },
+    {
+     "text": "South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+     "sources": [
+      "cia-factbook-2026",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-bari-people",
+     "title": "Bari people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Bari_people&oldid=1385887571",
+     "revision": 1385887571,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-1003",
@@ -4869,8 +6429,39 @@
     "62504000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Dinka are a Nilotic people native to South Sudan, living mostly along the Nile, in Bahr el Ghazal and Upper Nile, and in the Abyei area. South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+   "sources": [
+    "cia-factbook-2026",
+    "geoepr-2021",
+    "wp-dinka-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Dinka are a Nilotic people native to South Sudan, living mostly along the Nile, in Bahr el Ghazal and Upper Nile, and in the Abyei area.",
+     "sources": [
+      "wp-dinka-people"
+     ]
+    },
+    {
+     "text": "South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+     "sources": [
+      "cia-factbook-2026",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-dinka-people",
+     "title": "Dinka people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Dinka_people&oldid=1382570024",
+     "revision": 1382570024,
+     "revision_date": "2026-10-29",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-1006",
@@ -4880,8 +6471,39 @@
     "62508000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Nuer are a Nilotic people concentrated in the Greater Upper Nile region of South Sudan, and they also live in the Gambella region of Ethiopia. South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+   "sources": [
+    "cia-factbook-2026",
+    "geoepr-2021",
+    "wp-nuer-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Nuer are a Nilotic people concentrated in the Greater Upper Nile region of South Sudan, and they also live in the Gambella region of Ethiopia.",
+     "sources": [
+      "wp-nuer-people"
+     ]
+    },
+    {
+     "text": "South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+     "sources": [
+      "cia-factbook-2026",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-nuer-people",
+     "title": "Nuer people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Nuer_people&oldid=1388317698",
+     "revision": 1388317698,
+     "revision_date": "2026-11-27",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-1007",
@@ -4891,8 +6513,36 @@
     "45207000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Akan live mainly in Ghana and parts of Côte d'Ivoire, and their subgroups include the Asante, Fante, Baoulé and Anyi. The Baoulé of Côte d'Ivoire trace their ancestry to Akan groups who migrated westward from the Gold Coast in two waves in the early 18th century.",
+   "sources": [
+    "wp-akan-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Akan live mainly in Ghana and parts of Côte d'Ivoire, and their subgroups include the Asante, Fante, Baoulé and Anyi.",
+     "sources": [
+      "wp-akan-people"
+     ]
+    },
+    {
+     "text": "The Baoulé of Côte d'Ivoire trace their ancestry to Akan groups who migrated westward from the Gold Coast in two waves in the early 18th century.",
+     "sources": [
+      "wp-akan-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-akan-people",
+     "title": "Akan people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Akan_people&oldid=1385886325",
+     "revision": 1385886325,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-1008",
@@ -4902,8 +6552,39 @@
     "62513000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Shilluk are a Luo Nilotic people living on the western bank of the White Nile in Upper Nile state, South Sudan, and the third-largest ethnic group in South Sudan. South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+   "sources": [
+    "cia-factbook-2026",
+    "geoepr-2021",
+    "wp-shilluk-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Shilluk are a Luo Nilotic people living on the western bank of the White Nile in Upper Nile state, South Sudan, and the third-largest ethnic group in South Sudan.",
+     "sources": [
+      "wp-shilluk-people"
+     ]
+    },
+    {
+     "text": "South Sudan became independent from Sudan on 9 July 2011, and GeoEPR's entry for this group in Sudan covers only 2011, the year of the split.",
+     "sources": [
+      "cia-factbook-2026",
+      "geoepr-2021"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-shilluk-people",
+     "title": "Shilluk people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Shilluk_people&oldid=1385888805",
+     "revision": 1385888805,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   },
   {
    "id": "tek-1010",
@@ -4913,8 +6594,37 @@
     "48103000"
    ],
    "outside_africa": [],
-   "note": "[placeholder]",
-   "sources": []
+   "note": "The Fang live in Equatorial Guinea, northern Gabon and southern Cameroon, and some in the Republic of the Congo; they are the largest ethnic group in both Equatorial Guinea and Gabon. Many speak Spanish, French, German or English, a tradition that grew under Spanish colonial rule in Equatorial Guinea, French rule in Gabon and German, later French, rule in Cameroon.",
+   "sources": [
+    "wp-fang-people"
+   ],
+   "sentences": [
+    {
+     "text": "The Fang live in Equatorial Guinea, northern Gabon and southern Cameroon, and some in the Republic of the Congo; they are the largest ethnic group in both Equatorial Guinea and Gabon.",
+     "sources": [
+      "wp-fang-people"
+     ]
+    },
+    {
+     "text": "Many speak Spanish, French, German or English, a tradition that grew under Spanish colonial rule in Equatorial Guinea, French rule in Gabon and German, later French, rule in Cameroon.",
+     "sources": [
+      "wp-fang-people"
+     ]
+    }
+   ],
+   "citations": [
+    {
+     "id": "wp-fang-people",
+     "title": "Fang people",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?title=Fang_people&oldid=1385888349",
+     "revision": 1385888349,
+     "revision_date": "2026-11-15",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "status": "approved"
   }
- ]
+ ],
+ "preview": false
 }

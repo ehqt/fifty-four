@@ -2,6 +2,7 @@
    content/events/*.md    -> web/public/data/events.json
    content/countries/*.md -> web/public/data/countries.json (summary + five key events)
    content/tours/*.md     -> web/public/data/tours.json (guided tours: map steps + cited captions)
+   content/peoples/*.md   -> web/public/data/peoples.json (a note on each cross-border link)
    content/disputes/*.md  -> web/public/data/disputes.json (who claims what + note, over
                              the areas in pipeline/config/disputes.json)
 
@@ -30,6 +31,8 @@ KEY_EVENTS = 5
 TOUR_DIR = ROOT / "content" / "tours"
 TOUR_OUT = ROOT / "web" / "public" / "data" / "tours.json"
 LENSES = {"nations", "peoples"}
+PEOPLE_DIR = ROOT / "content" / "peoples"
+PEOPLES_OUT = ROOT / "web" / "public" / "data" / "peoples.json"
 DISPUTE_DIR = ROOT / "content" / "disputes"
 DISPUTE_CONFIG = ROOT / "pipeline" / "config" / "disputes.json"
 DISPUTE_OUT = ROOT / "web" / "public" / "data" / "disputes.json"
@@ -166,6 +169,23 @@ def parse_dispute(path: Path, citations: dict, registry: set, ids: set) -> tuple
     }, errors
 
 
+def parse_people(path: Path, citations: dict, registry: set, links: set) -> tuple:
+    """A note on one EPR-TEK cross-border link: where the people live and how borders came to divide them."""
+    errors = []
+    meta, body = split(path)
+    if meta is None:
+        return None, [f"{path.name}: missing frontmatter"]
+    lid = meta.get("id")
+    if lid not in links or lid != path.stem:
+        errors.append(f"{path.name}: id {lid!r} must be a link in peoples.json and match the file name")
+    if meta.get("status") not in STATUSES:
+        errors.append(f"{path.name}: status must be one of {sorted(STATUSES)}")
+    sentences = sentences_of(path, body, citations, registry, errors)
+    used = sorted({i for s in sentences for i in s["sources"]})
+    return {"id": lid, "note": " ".join(s["text"] for s in sentences), "sentences": sentences, "sources": used,
+            "citations": [citations[i] for i in used if i in citations], "status": meta.get("status")}, errors
+
+
 def parse_tour(path: Path, citations: dict, registry: set, events: dict, disputes: set) -> tuple:
     """A guided tour: intro sentences, then steps that each set the map and show one cited caption."""
     errors = []
@@ -257,6 +277,14 @@ def main(preview: bool) -> None:
         if text:
             dtexts.append(text)
 
+    peoples = json.loads(PEOPLES_OUT.read_text())
+    ptexts = []
+    for path in sorted(PEOPLE_DIR.glob("*.md")) if PEOPLE_DIR.exists() else []:
+        text, errs = parse_people(path, citations, registry, {l["id"] for l in peoples["links"]})
+        errors += errs
+        if text:
+            ptexts.append(text)
+
     tours = []
     for path in sorted(TOUR_DIR.glob("*.md")) if TOUR_DIR.exists() else []:
         tour, errs = parse_tour(path, citations, registry, by_id, set(areas))
@@ -275,6 +303,18 @@ def main(preview: bool) -> None:
     if errors:
         sys.exit(1)
 
+    # Links without a published note go back to [placeholder] (the file is rewritten in place).
+    shown_notes = {t["id"]: t for t in ptexts if t["status"] in shown}
+    for link in peoples["links"]:
+        t = shown_notes.get(link["id"])
+        if t:
+            link.update({k: t[k] for k in ("note", "sentences", "sources", "citations", "status")})
+        else:
+            for k in ("sentences", "citations", "status"):
+                link.pop(k, None)
+            link.update({"note": "[placeholder]", "sources": []})
+    peoples["preview"] = preview
+    PEOPLES_OUT.write_text(json.dumps(peoples, ensure_ascii=False, indent=1) + "\n")
     TOUR_OUT.write_text(json.dumps({"preview": preview, "tours": out_tours}, ensure_ascii=False, indent=1) + "\n")
     # Areas without a published text keep the config's [placeholder] fields.
     for t in dtexts:
@@ -287,8 +327,9 @@ def main(preview: bool) -> None:
     ccounts = {s: sum(t["status"] == s for t in texts) for s in sorted(STATUSES)}
     dcounts = {s: sum(t["status"] == s for t in dtexts) for s in sorted(STATUSES)}
     tcounts = {s: sum(t["status"] == s for t in tours) for s in sorted(STATUSES)}
+    pcounts = {s: sum(t["status"] == s for t in ptexts) for s in sorted(STATUSES)}
     print(f"ok: {len(published)} events, {len(out_texts)} country texts written{' (PREVIEW: do not commit)' if preview else ''}; "
-          f"event files: {counts}; country files: {ccounts}; dispute files: {dcounts}; tour files: {tcounts}")
+          f"event files: {counts}; country files: {ccounts}; dispute files: {dcounts}; tour files: {tcounts}; people files: {pcounts}")
 
 
 if __name__ == "__main__":

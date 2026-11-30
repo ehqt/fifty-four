@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { isPlaceholder, loadMapData, loadPeoples, linkTitle, type MapData, type PeoplesData } from "../data";
 import { href, onLinkClick, useTitle } from "../router";
+import { SourceList } from "../components/SidePanel";
 import { Reading } from "./Reading";
 
 function useData(): { map: MapData; peoples: PeoplesData } | null | "error" {
@@ -109,9 +110,10 @@ export function PeoplePage({ id }: { id: string }) {
         </>
       )}
 
-      <h2>How the border cut through</h2>
+      <h2>Across the border</h2>
       <p>{link.note}</p>
-      {!isPlaceholder(link.note) && link.sources.length > 0 && <p>Sources: {link.sources.join(", ")}</p>}
+      {link.status && link.status !== "approved" && <p><span className="draft-badge">{link.status}: not yet reviewed</span></p>}
+      {!isPlaceholder(link.note) && link.sources.length > 0 && <SourceList ids={link.sources} citations={link.citations ?? []} />}
 
       <h2>Related stories</h2>
       <p>[placeholder]</p>

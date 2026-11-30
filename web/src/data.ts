@@ -100,6 +100,8 @@ export type KinLink = {
   outside_africa: { state: string; group: string }[];
   note: string;
   sources: string[];
+  citations?: Citation[];
+  status?: "draft" | "verified" | "approved";
 };
 
 export type PeoplesData = {
