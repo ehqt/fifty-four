@@ -1,12 +1,19 @@
 import { useEffect, useState } from "react";
-import { LensBar, Legend, TimeBar } from "../components/Chrome";
+import { BlocPicker, LensBar, Legend, TimeBar } from "../components/Chrome";
 import { SidePanel } from "../components/SidePanel";
-import { isIndependent, loadEvents, loadMapData, loadPeoples, loadSnapshot, type EventsData, type MapData, type PeoplesData, type SnapshotData } from "../data";
+import {
+  isIndependent, loadConnections, loadEvents, loadMapData, loadPeoples, loadSnapshot, loadWaters,
+  type ConnectionsData, type EventsData, type MapData, type PeoplesData, type SnapshotData, type WatersData,
+} from "../data";
 import { MapView } from "../map/MapView";
 import { useMapState, type Lens } from "../state/url";
 
 const HOOK: Record<string, { title: string; body: string }> = {
   nations: { title: "Fifty-four countries, one map.", body: "Tap a country to open it. Dashed lines mark contested places. Drag the slider to watch independence spread." },
+  connections: {
+    title: "How Africa connects.",
+    body: "Pick a regional bloc to see its members, or tap a river or lake to see every country that shares it.",
+  },
   peoples: {
     title: "Peoples vs borders.",
     body: "Saffron groups are linked to a group across a border. Tap one to see every country it lives in.",
@@ -18,6 +25,8 @@ export function MapPage() {
   const [peoples, setPeoples] = useState<PeoplesData | null>(null);
   const [events, setEvents] = useState<EventsData | null>(null);
   const [snapshot, setSnapshot] = useState<SnapshotData | null>(null);
+  const [connections, setConnections] = useState<ConnectionsData | null>(null);
+  const [waters, setWaters] = useState<WatersData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [state, update] = useMapState();
 
@@ -34,6 +43,12 @@ export function MapPage() {
   }, [update]);
 
   useEffect(() => {
+    if (state.lens !== "connections" || connections) return;
+    loadConnections().then(setConnections, (e: unknown) => setError(String(e)));
+    loadWaters().then(setWaters, (e: unknown) => setError(String(e)));
+  }, [state.lens, connections]);
+
+  useEffect(() => {
     if (state.lens !== "peoples" || peoples) return;
     loadPeoples().then(setPeoples, (e: unknown) => setError(String(e)));
   }, [state.lens, peoples]);
@@ -45,8 +60,9 @@ export function MapPage() {
   }, [update]);
 
   const setLens = (lens: Lens) => {
-    const peopleSel = state.sel?.kind === "group" || state.sel?.kind === "people";
-    update(lens !== "peoples" && peopleSel ? { lens, sel: null } : { lens });
+    const k = state.sel?.kind;
+    const stale = (lens !== "peoples" && (k === "group" || k === "people")) || (lens !== "connections" && (k === "bloc" || k === "water"));
+    update(stale ? { lens, sel: null } : { lens });
   };
   const hook = HOOK[state.lens] ?? HOOK.nations;
 
@@ -64,11 +80,28 @@ export function MapPage() {
       <div className="stage">
         <div className="map-wrap">
           {data && (
-            <MapView data={data} peoples={peoples} lens={state.lens} year={state.year} events={yearEvents} selection={state.sel} onSelect={(sel) => update({ sel })} />
+            <MapView
+              data={data}
+              peoples={peoples}
+              lens={state.lens}
+              year={state.year}
+              events={yearEvents}
+              selection={state.sel}
+              onSelect={(sel) => update({ sel })}
+              connections={state.lens === "connections" ? connections : null}
+              waters={state.lens === "connections" ? waters : null}
+            />
           )}
           {error && <p className="empty" style={{ padding: 32 }}>The map data failed to load.</p>}
           <div className="overlay-top">
             <LensBar lens={state.lens} onChange={setLens} />
+            {state.lens === "connections" && connections && (
+              <BlocPicker
+                names={connections.blocNames}
+                selected={state.sel?.kind === "bloc" ? state.sel.id : null}
+                onPick={(id) => update({ sel: id ? { kind: "bloc", id } : null })}
+              />
+            )}
             {!state.sel && (
               <div className="hook">
                 <h1>{hook.title}</h1>
@@ -84,6 +117,7 @@ export function MapPage() {
             peoples={peoples}
             events={events}
             snapshot={snapshot}
+            connections={connections}
             lens={state.lens}
             selection={state.sel}
             onSelect={(sel) => update({ sel })}
@@ -99,7 +133,11 @@ export function MapPage() {
         newThisYear={newThisYear}
         eventYears={[...new Set((events?.events ?? []).map((e) => e.year))]}
         eventsThisYear={yearEvents.length}
-        disabledNote={`The peoples lens shows GeoEPR as of ${peoples?.dataYear ?? 2021}. Switch to Nations now to use the slider.`}
+        disabledNote={
+          state.lens === "connections"
+            ? "The connections lens shows the CIA World Factbook's final edition (January 2026). Switch to Nations now to use the slider."
+            : `The peoples lens shows GeoEPR as of ${peoples?.dataYear ?? 2021}. Switch to Nations now to use the slider.`
+        }
         onChange={(year) => update({ year })}
       />
     </>

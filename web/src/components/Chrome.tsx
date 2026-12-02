@@ -61,6 +61,13 @@ export function Legend({ lens, dataYear, year }: { lens: Lens; dataYear?: number
           <div><span className="swatch not-yet" aria-hidden="true" />Not yet independent</div>
         </>
       )}
+      {lens === "connections" && (
+        <>
+          <div><span className="swatch member" aria-hidden="true" />Member of the chosen bloc</div>
+          <div><span className="swatch suspended" aria-hidden="true" />Member, suspended</div>
+          <div><span className="swatch water" aria-hidden="true" />Shared river or lake</div>
+        </>
+      )}
       {lens === "peoples" && (
         <>
           <div><span className="swatch split" aria-hidden="true" />Group linked across a border</div>
@@ -72,6 +79,7 @@ export function Legend({ lens, dataYear, year }: { lens: Lens; dataYear?: number
         Borders: Natural Earth
         {lens === "peoples" && <><br />Groups: GeoEPR / EPR-TEK, as of {dataYear ?? "…"}</>}
         {lens === "nations" && year !== SNAPSHOT_YEAR && <><br />Dates: CIA World Factbook</>}
+        {lens === "connections" && <><br />Blocs and shared waters: CIA World Factbook (Jan 2026)<br />Rivers and lakes drawn from Natural Earth</>}
       </div>
     </div>
   );
@@ -167,5 +175,18 @@ export function TimeBar({ year, enabled, independent, total, newThisYear, eventY
         {year} <small>{open ? "close" : "year"}</small>
       </button>
     </section>
+  );
+}
+
+/** Connections lens: pick a bloc to shade its members. */
+export function BlocPicker({ names, selected, onPick }: { names: Record<string, string>; selected: string | null; onPick: (id: string | null) => void }) {
+  return (
+    <div className="bloc-picker" role="group" aria-label="Regional blocs">
+      {Object.keys(names).map((id) => (
+        <button key={id} aria-pressed={selected === id} title={names[id]} onClick={() => onPick(selected === id ? null : id)}>
+          {id}
+        </button>
+      ))}
+    </div>
   );
 }

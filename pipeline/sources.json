@@ -26,6 +26,14 @@
         {
           "name": "ne_10m_admin_0_boundary_lines_disputed_areas",
           "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_boundary_lines_disputed_areas.zip"
+        },
+        {
+          "name": "ne_10m_rivers_lake_centerlines",
+          "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip"
+        },
+        {
+          "name": "ne_10m_lakes",
+          "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_lakes.zip"
         }
       ]
     },

@@ -310,3 +310,17 @@ button { font: inherit; }
   .event-marker:not(.is-selected)::before { left: 6.5px; }
   .nav span { display: none; }
 }
+
+/* Connections lens */
+.kicker.water { color: #5BA4E6; }
+.legend .swatch.member { background: #2A8A82; }
+.legend .swatch.suspended { background: #3D5654; }
+.legend .swatch.water { background: #5BA4E6; }
+.bloc-picker { display: flex; flex-wrap: wrap; gap: 6px; max-width: 520px; }
+.bloc-picker button {
+  font: 600 12px/1 var(--font-body); padding: 7px 10px; border-radius: 999px; cursor: pointer;
+  background: rgba(20, 26, 34, 0.9); color: var(--text-soft); border: 1px solid rgba(255,255,255,0.14);
+}
+.bloc-picker button[aria-pressed="true"] { background: #2A8A82; color: #fff; border-color: transparent; }
+.reading .chips strong a { color: var(--ink); text-decoration: none; }
+.reading .chips strong a:hover { text-decoration: underline; }

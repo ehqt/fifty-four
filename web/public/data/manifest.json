@@ -66,5 +66,18 @@
     "derived_from": [
       "raw/cia-factbook-2026/africa"
     ]
+  },
+  "waters.topojson": {
+    "sources": [
+      "natural-earth"
+    ],
+    "layers": [
+      "rivers",
+      "lakes"
+    ],
+    "derived_from": [
+      "raw/natural-earth/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shp",
+      "raw/natural-earth/ne_10m_lakes/ne_10m_lakes.shp"
+    ]
   }
 }

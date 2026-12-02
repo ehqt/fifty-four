@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 
 export const LENSES = ["nations", "peoples", "languages", "connections"] as const;
 export type Lens = (typeof LENSES)[number];
-export const ENABLED_LENSES: readonly Lens[] = ["nations", "peoples"];
+export const ENABLED_LENSES: readonly Lens[] = ["nations", "peoples", "connections"];
 
 export const YEAR_MIN = 1950;
 export const SNAPSHOT_YEAR = 2025;
@@ -17,9 +17,11 @@ export type Selection =
   | { kind: "group"; id: string } // a GeoEPR group in one country (gwgroupid)
   | { kind: "people"; id: string } // an EPR-TEK cross-border link, e.g. tek-405
   | { kind: "event"; id: string } // content/events/<id>.md
+  | { kind: "bloc"; id: string } // a regional bloc as the Factbook abbreviates it, e.g. ECOWAS
+  | { kind: "water"; id: string } // a shared river or lake id from connections.json, e.g. lake-victoria
   | null;
 
-const SEL_KINDS = ["country", "dispute", "group", "people", "event"] as const;
+const SEL_KINDS = ["country", "dispute", "group", "people", "event", "bloc", "water"] as const;
 const isSelKind = (k: string): k is (typeof SEL_KINDS)[number] => (SEL_KINDS as readonly string[]).includes(k);
 
 export type MapState = { lens: Lens; year: number; sel: Selection };
@@ -37,10 +39,12 @@ export function parseMapState(search: string): MapState {
   let sel: Selection = null;
   const [kind, id] = (q.get("sel") ?? "").split(":");
   if (isSelKind(kind) && id) {
-    sel = { kind, id: kind === "country" ? id.toUpperCase() : id.toLowerCase() };
+    sel = { kind, id: kind === "country" || kind === "bloc" ? id.toUpperCase() : id.toLowerCase() };
   }
   // Groups and peoples only exist on the peoples lens.
   if ((sel?.kind === "group" || sel?.kind === "people") && lens !== "peoples") return { lens: "peoples", year, sel };
+  // Blocs and waters only exist on the connections lens.
+  if ((sel?.kind === "bloc" || sel?.kind === "water") && lens !== "connections") return { lens: "connections", year, sel };
   return { lens, year, sel };
 }
 

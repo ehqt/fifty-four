@@ -95,6 +95,15 @@ def with_unit(size: str, kind: str) -> str:
     return f"{size} {'sq km' if kind == 'lake' else 'km'}" if re.fullmatch(r"[\d,\-–]+", size) else size
 
 
+def slug(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", norm_keep(name)).strip("-")
+
+
+def norm_keep(s: str) -> str:
+    import unicodedata
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+
+
 def english(name: str) -> str:
     """'An Nīl (Nile)' -> 'Nile'; 'Oubangui (Ubangi) river [s]' -> 'Ubangi'; 'Lake Chad' unchanged."""
     name = re.sub(r"\s*\[[sm]\]", "", name).strip()
@@ -142,7 +151,7 @@ def main() -> None:
                 continue
             others = [k for k in w["members"] if k != iso3]
             unmatched |= {k for k in others if len(k) != 3 or not k.isupper()}
-            mine.append({"name": w["name"], "kind": w["kind"], "size": w["size"], "listed_by": w["listed_by"],
+            mine.append({"id": slug(w["name"]), "name": w["name"], "kind": w["kind"], "size": w["size"], "listed_by": w["listed_by"],
                          "shared_with": [{"iso3": k, "name": None} if (len(k) == 3 and k.isupper()) else
                                          {"iso3": None, "name": k} for k in others]})
         mine.sort(key=lambda w: (w["kind"] != "river", w["name"]))

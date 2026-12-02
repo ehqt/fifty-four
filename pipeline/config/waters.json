@@ -1,0 +1,27 @@
+{
+  "_comment": "Which Natural Earth features draw each shared river or lake on the Connections lens. Keys are the water ids in connections.json (from the CIA Factbook). Natural Earth splits rivers into named stretches; each list names the stretches that make up that river's main course. This is a drawing choice, not a claim: the countries sharing each water come from the Factbook.",
+  "waters": {
+    "abhe-bad-abhe-bid-hayk": {"kind": "lake", "ne": ["Lake Abbe"]},
+    "blue-nile": {"kind": "river", "ne": ["Abay", "El Bahr el Azraq"]},
+    "congo": {"kind": "river", "ne": ["Congo", "Lualaba"]},
+    "gambia": {"kind": "river", "ne": ["Gambia"]},
+    "lake-albert": {"kind": "lake", "ne": ["Lake Albert"]},
+    "lake-chad": {"kind": "lake", "ne": ["Lake Chad"]},
+    "lake-edward": {"kind": "lake", "ne": ["Lake Edward"]},
+    "lake-kivu": {"kind": "lake", "ne": ["Lake Kivu"]},
+    "lake-malawi": {"kind": "lake", "ne": ["Lake Malawi"]},
+    "lake-mweru": {"kind": "lake", "ne": ["Lac Moeru"]},
+    "lake-tanganyika": {"kind": "lake", "ne": ["Lake Tanganyika"]},
+    "lake-turkana": {"kind": "lake", "ne": ["Lake Turkana"]},
+    "lake-victoria": {"kind": "lake", "ne": ["Lake Victoria"]},
+    "limpopo": {"kind": "river", "ne": ["Limpopo"]},
+    "niger": {"kind": "river", "ne": ["Niger"]},
+    "nile": {"kind": "river", "ne": ["Nile", "El Bahr el Abyad", "Bahr el Jebel", "Albert Nile", "Victoria Nile", "Kagera"]},
+    "okavango": {"kind": "river", "ne": ["Okavango", "Cubango"]},
+    "orange": {"kind": "river", "ne": ["Orange"]},
+    "senegal": {"kind": "river", "ne": ["Sénégal", "Bafing"]},
+    "ubangi": {"kind": "river", "ne": ["Ubangi", "Uele"]},
+    "volta": {"kind": "river", "ne": ["Volta", "Lake Volta", "Mouhoun"]},
+    "zambezi": {"kind": "river", "ne": ["Zambezi", "Lake Kariba", "Lago de Cahora Bassa"]}
+  }
+}

@@ -1,6 +1,6 @@
 // Loads the static data the pipeline writes to web/public/data.
 
-import type { FeatureCollection, MultiPolygon, Polygon } from "geojson";
+import type { FeatureCollection, LineString, MultiLineString, MultiPolygon, Polygon } from "geojson";
 import { feature } from "topojson-client";
 import type { Topology } from "topojson-specification";
 
@@ -245,18 +245,18 @@ export function formatFact(fact: SnapshotFact | undefined): string {
 export type Connections = {
   iso3: string;
   blocs: { id: string; name: string; qualifier: string | null }[];
-  waters: { name: string; kind: "river" | "lake"; size: string; listed_by: string[]; shared_with: { iso3: string | null; name: string | null }[] }[];
+  waters: { id: string; name: string; kind: "river" | "lake"; size: string; listed_by: string[]; shared_with: { iso3: string | null; name: string | null }[] }[];
   languages: string;
   sources: string[];
 };
-export type ConnectionsData = { asOf: string; byCountry: Map<string, Connections> };
+export type ConnectionsData = { asOf: string; blocNames: Record<string, string>; byCountry: Map<string, Connections> };
 
 let connectionsCache: Promise<ConnectionsData> | null = null;
 
 export function loadConnections(): Promise<ConnectionsData> {
   connectionsCache ??= fetch(url("connections.json"))
-    .then((r) => r.json() as Promise<{ as_of: string; countries: Connections[] }>)
-    .then((d) => ({ asOf: d.as_of, byCountry: new Map(d.countries.map((c) => [c.iso3, c])) }));
+    .then((r) => r.json() as Promise<{ as_of: string; blocs: Record<string, string>; countries: Connections[] }>)
+    .then((d) => ({ asOf: d.as_of, blocNames: d.blocs, byCountry: new Map(d.countries.map((c) => [c.iso3, c])) }));
   return connectionsCache;
 }
 
@@ -310,4 +310,44 @@ export function loadTours(): Promise<Tour[]> {
     .then((d) => d.tours)
     .catch(() => []);
   return toursCache;
+}
+
+// Shared rivers and lakes drawn on the Connections lens (Natural Earth geometry; which
+// countries share each comes from connections.json).
+
+export type WaterProps = { id: string; name: string };
+export type WatersData = {
+  rivers: FeatureCollection<LineString | MultiLineString, WaterProps>;
+  lakes: FeatureCollection<Polygon | MultiPolygon, WaterProps>;
+};
+
+let watersCache: Promise<WatersData> | null = null;
+
+export function loadWaters(): Promise<WatersData> {
+  watersCache ??= fetch(url("waters.topojson"))
+    .then((r) => r.json() as Promise<Topology>)
+    .then((topo) => ({
+      rivers: feature(topo, topo.objects.rivers) as unknown as WatersData["rivers"],
+      lakes: feature(topo, topo.objects.lakes) as unknown as WatersData["lakes"],
+    }));
+  return watersCache;
+}
+
+/** Every country listed in a bloc, with its qualifier (e.g. "suspended"). */
+export function blocMembers(c: ConnectionsData, id: string): { iso3: string; qualifier: string | null }[] {
+  return [...c.byCountry.values()].flatMap((x) => x.blocs.filter((b) => b.id === id).map((b) => ({ iso3: x.iso3, qualifier: b.qualifier })));
+}
+
+/** A shared water and every country whose Factbook entry puts it there. */
+export function waterInfo(c: ConnectionsData, id: string): { name: string; kind: string; size: string; countries: string[] } | null {
+  let found: Connections["waters"][number] | null = null;
+  const countries: string[] = [];
+  for (const x of c.byCountry.values()) {
+    const w = x.waters.find((y) => y.id === id);
+    if (w) {
+      found ??= w;
+      countries.push(x.iso3);
+    }
+  }
+  return found ? { name: found.name, kind: found.kind, size: found.size, countries: countries.sort() } : null;
 }

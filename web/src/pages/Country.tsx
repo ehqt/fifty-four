@@ -217,7 +217,7 @@ function Connects({ iso3, data, nameOf }: { iso3: string; data: ConnectionsData;
           <ul className="chips">
             {c.blocs.map((b) => (
               <li key={b.id}>
-                <strong>{b.name}</strong>
+                <strong><Link to={`/?lens=connections&sel=bloc:${b.id}`}>{b.name}</Link></strong>
                 {b.qualifier && <span>{b.qualifier}</span>}
               </li>
             ))}
@@ -232,7 +232,7 @@ function Connects({ iso3, data, nameOf }: { iso3: string; data: ConnectionsData;
           <ul className="chips">
             {c.waters.map((w) => (
               <li key={w.name}>
-                <strong>{w.name}</strong>
+                <strong><Link to={`/?lens=connections&sel=water:${w.id}`}>{w.name}</Link></strong>
                 <span>
                   {w.size} · with {w.shared_with.map((s) => (s.iso3 ? nameOf(s.iso3) : s.name)).join(", ")}
                 </span>

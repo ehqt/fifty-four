@@ -3,7 +3,7 @@ import type { ExpressionSpecification, FeatureIdentifier, MapGeoJSONFeature, Sty
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { MultiPolygon, Polygon } from "geojson";
 import { useEffect, useRef, useState } from "react";
-import { isIndependent, kinOf, type MapData, type MapEvent, type PeoplesData } from "../data";
+import { blocMembers, isIndependent, kinOf, waterInfo, type ConnectionsData, type MapData, type MapEvent, type PeoplesData, type WatersData } from "../data";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
 maplibregl.setWorkerUrl(new URL(`${import.meta.env.BASE_URL}vendor/maplibre-gl-worker.mjs`, window.location.href).href);
@@ -23,6 +23,11 @@ const C = {
   peoplesSoft: "#FFD58A",
   unsplit: "#9AA6B4",
   border: "#E6EAF0",
+  member: "#2A8A82",
+  suspended: "#3D5654",
+  shares: "#2F5F86",
+  water: "#5BA4E6",
+  waterSoft: "#A9D2F5",
 };
 
 // No basemap tiles and no glyph server: everything drawn is our own data.
@@ -34,6 +39,7 @@ const STYLE: StyleSpecification = {
 
 const AFRICA_BOUNDS: [[number, number], [number, number]] = [[-26, -36], [58, 38]];
 const PEOPLES_LAYERS = ["groups-fill", "groups-line", "borders-top"];
+const WATER_LAYERS = ["lakes-fill", "rivers-line"];
 
 const state = (key: string): ExpressionSpecification => ["boolean", ["feature-state", key], false];
 
@@ -74,13 +80,16 @@ type Props = {
   events: MapEvent[];
   selection: Selection;
   onSelect: (sel: Selection) => void;
+  /** Connections lens: blocs and shared waters (both optional until loaded). */
+  connections?: ConnectionsData | null;
+  waters?: WatersData | null;
   /** Controlled camera (guided tours): the map flies here whenever it changes. */
   camera?: { center: [number, number]; zoom: number } | null;
   /** Keep the camera in the #map= hash (the main map) or not (tours). */
   hash?: boolean;
 };
 
-export function MapView({ data, peoples, lens, year, events, selection, onSelect, camera = null, hash = true }: Props) {
+export function MapView({ data, peoples, lens, year, events, selection, onSelect, connections = null, waters = null, camera = null, hash = true }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const labelsRef = useRef<Map<string, HTMLDivElement>>(new Map());
@@ -92,6 +101,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
   const initialCamera = useRef(camera ?? (hash ? parseCameraHash(window.location.hash) : null));
   const [ready, setReady] = useState(false);
   const [peoplesReady, setPeoplesReady] = useState(false);
+  const [watersReady, setWatersReady] = useState(false);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
 
@@ -130,7 +140,17 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
         type: "fill",
         source: "countries",
         paint: {
-          "fill-color": ["case", state("selected"), C.country, state("hover"), C.landHover, state("notYet"), C.notYet, state("newThisYear"), C.newThisYear, C.land],
+          "fill-color": [
+            "case",
+            state("selected"), C.country,
+            state("hover"), C.landHover,
+            state("member"), C.member,
+            state("suspended"), C.suspended,
+            state("shares"), C.shares,
+            state("notYet"), C.notYet,
+            state("newThisYear"), C.newThisYear,
+            C.land,
+          ],
         },
       });
       map.addLayer({
@@ -167,6 +187,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
     return () => {
       setReady(false);
       setPeoplesReady(false);
+      setWatersReady(false);
       map.remove();
       mapRef.current = null;
       marked.current = [];
@@ -226,6 +247,38 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
     setPeoplesReady(true);
   }, [ready, peoples]);
 
+  // Shared rivers and lakes (connections lens), above the countries and under the dashed disputes.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !waters || map.getSource("rivers")) return;
+    map.addSource("lakes", { type: "geojson", data: waters.lakes, promoteId: "id" });
+    map.addSource("rivers", { type: "geojson", data: waters.rivers, promoteId: "id" });
+    map.addLayer(
+      {
+        id: "lakes-fill",
+        type: "fill",
+        source: "lakes",
+        paint: { "fill-color": ["case", state("selected"), C.waterSoft, state("hover"), C.waterSoft, C.water], "fill-opacity": ["case", state("selected"), 0.95, state("related"), 0.9, 0.6] },
+      },
+      "disputes-fill",
+    );
+    map.addLayer(
+      {
+        id: "rivers-line",
+        type: "line",
+        source: "rivers",
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: {
+          "line-color": ["case", state("selected"), C.waterSoft, state("hover"), C.waterSoft, C.water],
+          "line-opacity": ["case", state("selected"), 1, state("related"), 0.95, 0.6],
+          "line-width": ["interpolate", ["linear"], ["zoom"], 2, ["case", state("selected"), 3, state("related"), 2.4, 1.4], 6, ["case", state("selected"), 5, state("related"), 4, 2.4]],
+        },
+      },
+      "disputes-fill",
+    );
+    setWatersReady(true);
+  }, [ready, waters]);
+
   // Show the lens's layers.
   useEffect(() => {
     const map = mapRef.current;
@@ -233,7 +286,10 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
     for (const id of PEOPLES_LAYERS) {
       if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", lens === "peoples" ? "visible" : "none");
     }
-  }, [lens, ready, peoplesReady]);
+    for (const id of WATER_LAYERS) {
+      if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", lens === "connections" ? "visible" : "none");
+    }
+  }, [lens, ready, peoplesReady, watersReady]);
 
   // Independence slider: countries not yet independent in `year` step back (nations lens only).
   useEffect(() => {
@@ -292,6 +348,24 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
 
     if (selection?.kind === "country") mark("countries", selection.id, "selected");
     if (selection?.kind === "dispute") mark("disputes", selection.id, "selected");
+    if (lens === "connections" && connections) {
+      if (selection?.kind === "bloc") {
+        for (const m of blocMembers(connections, selection.id)) mark("countries", m.iso3, m.qualifier ? "suspended" : "member");
+      }
+      if (selection?.kind === "water") {
+        for (const iso3 of waterInfo(connections, selection.id)?.countries ?? []) mark("countries", iso3, "shares");
+        if (watersReady) {
+          mark("rivers", selection.id, "selected");
+          mark("lakes", selection.id, "selected");
+        }
+      }
+      if (selection?.kind === "country" && watersReady) {
+        for (const w of connections.byCountry.get(selection.id)?.waters ?? []) {
+          mark("rivers", w.id, "related");
+          mark("lakes", w.id, "related");
+        }
+      }
+    }
     if (peoples && peoplesReady) {
       if (selection?.kind === "group") {
         mark("groups", selection.id, "selected");
@@ -301,10 +375,12 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
         for (const m of peoples.links.get(selection.id)?.members ?? []) mark("groups", m, "kin");
       }
     }
+    const drawnWater = (source: string, id: string) =>
+      (source === "rivers" ? waters?.rivers : waters?.lakes)?.features.some((f) => f.properties.id === id) ?? false;
     for (const { target, key } of next) {
-      if (target.source !== "groups" || peoples?.groups.get(String(target.id))?.has_area) {
-        map.setFeatureState(target, { [key]: true });
-      }
+      if (target.source === "groups" && !peoples?.groups.get(String(target.id))?.has_area) continue;
+      if ((target.source === "rivers" || target.source === "lakes") && !drawnWater(target.source, String(target.id))) continue;
+      map.setFeatureState(target, { [key]: true });
     }
     marked.current = next;
     if (selection?.kind === "people" && peoples && !initialCamera.current && !camera) {
@@ -314,6 +390,19 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
         if (members.has(f.properties.gid)) forEachCoord(f.geometry, (c) => bounds.extend(c));
       }
       if (!bounds.isEmpty()) map.fitBounds(bounds, { padding: 60, maxZoom: 6, duration: 600 });
+    }
+    // A bloc or shared water: fit its countries in view (above the bottom sheet on phones).
+    if ((selection?.kind === "bloc" || selection?.kind === "water") && connections && !initialCamera.current && !camera) {
+      const isos = new Set(selection.kind === "bloc"
+        ? blocMembers(connections, selection.id).map((m) => m.iso3)
+        : waterInfo(connections, selection.id)?.countries ?? []);
+      const bounds = new maplibregl.LngLatBounds();
+      for (const f of data.countries.features) {
+        if (isos.has(f.properties.iso3)) forEachCoord(f.geometry, (c) => bounds.extend(c));
+      }
+      const phone = map.getContainer().clientWidth < 720;
+      const bottom = phone ? Math.round(map.getContainer().clientHeight * 0.55) : 40;
+      if (!bounds.isEmpty()) map.fitBounds(bounds, { padding: { top: phone ? 235 : 120, bottom, left: 30, right: 30 }, maxZoom: 5, duration: 600 });
     }
     // A shared camera applies to the first view only (once peoples data, if needed, has arrived).
     if (!(selection?.kind === "group" || selection?.kind === "people") || peoplesReady) initialCamera.current = null;
@@ -327,7 +416,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
       el.classList.toggle("is-selected", selection?.kind === "country" && selection.id === iso3),
     );
     layoutLabels.current();
-  }, [selection, ready, peoples, peoplesReady]);
+  }, [selection, ready, peoples, peoplesReady, lens, connections, waters, watersReady]);
 
   return <div ref={container} className="map" role="region" aria-label="Map of Africa. Select a country, contested area or group." />;
 }
@@ -378,8 +467,17 @@ function wireInteraction(
 ) {
   let hovered: FeatureIdentifier | null = null;
 
-  // Topmost wins: groups (smallest on top) on the peoples lens, then contested areas, then countries.
-  const pick = (point: maplibregl.PointLike): MapGeoJSONFeature | undefined => {
+  // Topmost wins: groups (smallest on top) on the peoples lens, rivers and lakes on the
+  // connections lens (rivers within a few pixels), then contested areas, then countries.
+  const pick = (point: maplibregl.Point): MapGeoJSONFeature | undefined => {
+    if (lens.current === "connections" && map.getLayer("rivers-line")) {
+      const pad = 5;
+      const water = map.queryRenderedFeatures(
+        [[point.x - pad, point.y - pad], [point.x + pad, point.y + pad]],
+        { layers: ["rivers-line"] },
+      )[0] ?? map.queryRenderedFeatures(point, { layers: ["lakes-fill"] })[0];
+      if (water) return water;
+    }
     const layers = ["disputes-fill", "countries-fill"];
     if (lens.current === "peoples" && map.getLayer("groups-fill")) layers.unshift("groups-fill");
     return map.queryRenderedFeatures(point, { layers })[0];
@@ -405,6 +503,7 @@ function wireInteraction(
     const id = String(f.id);
     if (f.source === "groups") return onSelect.current({ kind: "group", id });
     if (f.source === "disputes") return onSelect.current({ kind: "dispute", id });
+    if (f.source === "rivers" || f.source === "lakes") return onSelect.current({ kind: "water", id });
     onSelect.current({ kind: "country", id });
   });
 }

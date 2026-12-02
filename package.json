@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "data": "uv run --project pipeline python pipeline/build_map.py && uv run --project pipeline python pipeline/build_peoples.py && python3 -I pipeline/build_independence.py && python3 -I pipeline/build_snapshot.py && python3 -I pipeline/build_connections.py",
+    "data": "uv run --project pipeline python pipeline/build_map.py && uv run --project pipeline python pipeline/build_peoples.py && python3 -I pipeline/build_independence.py && python3 -I pipeline/build_snapshot.py && python3 -I pipeline/build_connections.py && uv run --project pipeline python pipeline/build_waters.py",
     "events": "uv run --project pipeline python pipeline/build_events.py",
     "events:preview": "uv run --project pipeline python pipeline/build_events.py --preview",
     "validate": "python3 -I pipeline/validate.py",

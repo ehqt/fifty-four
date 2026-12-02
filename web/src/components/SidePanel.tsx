@@ -1,5 +1,5 @@
-import type { Citation, EventsData, KinLink, MapData, MapEvent, PeoplesData, SnapshotData } from "../data";
-import { formatDate, formatEventDate, formatFact, isPlaceholder, linkTitle } from "../data";
+import type { Citation, ConnectionsData, EventsData, KinLink, MapData, MapEvent, PeoplesData, SnapshotData } from "../data";
+import { blocMembers, formatDate, formatEventDate, formatFact, isPlaceholder, linkTitle, waterInfo } from "../data";
 import { href, onLinkClick } from "../router";
 import { SNAPSHOT_YEAR, type Lens, type Selection } from "../state/url";
 
@@ -8,13 +8,14 @@ type Props = {
   peoples: PeoplesData | null;
   events: EventsData | null;
   snapshot: SnapshotData | null;
+  connections?: ConnectionsData | null;
   lens: Lens;
   selection: Selection;
   onSelect: (sel: Selection) => void;
   onClose: () => void;
 };
 
-export function SidePanel({ data, peoples, events, snapshot, lens, selection, onSelect, onClose }: Props) {
+export function SidePanel({ data, peoples, events, snapshot, connections = null, lens, selection, onSelect, onClose }: Props) {
   if (!selection) return null;
   const countryName = (iso3: string) =>
     data.countries.features.find((f) => f.properties.iso3 === iso3)?.properties.name ?? iso3;
@@ -24,6 +25,15 @@ export function SidePanel({ data, peoples, events, snapshot, lens, selection, on
     const ev = events.events.find((e) => e.id === selection.id);
     if (!ev) return <Missing onClose={onClose} />;
     return <EventPanel ev={ev} countryName={countryName} onSelect={onSelect} onClose={onClose} />;
+  }
+
+  if (selection.kind === "bloc" || selection.kind === "water") {
+    if (!connections) return <aside className="panel" aria-busy="true"><p className="empty">Loading…</p></aside>;
+    return selection.kind === "bloc" ? (
+      <BlocPanel id={selection.id} c={connections} countryName={countryName} onSelect={onSelect} onClose={onClose} />
+    ) : (
+      <WaterPanel id={selection.id} c={connections} countryName={countryName} onSelect={onSelect} onClose={onClose} />
+    );
   }
 
   if (selection.kind === "group" || selection.kind === "people") {
@@ -39,6 +49,7 @@ export function SidePanel({ data, peoples, events, snapshot, lens, selection, on
     const c = data.countries.features.find((f) => f.properties.iso3 === selection.id)?.properties;
     if (!c) return <Missing onClose={onClose} />;
     const ind = data.independence.get(c.iso3);
+    const links = lens === "connections" && connections ? connections.byCountry.get(c.iso3) : null;
     const groups = lens === "peoples" && peoples
       ? [...peoples.groups.values()].filter((g) => g.iso3 === c.iso3)
       : null;
@@ -67,6 +78,39 @@ export function SidePanel({ data, peoples, events, snapshot, lens, selection, on
             As of {SNAPSHOT_YEAR}. Capital: CIA World Factbook. Population: World Bank WDI.
           </p>
         </div>
+        {links && (
+          <div>
+            <div className="section-label">BLOCS</div>
+            {links.blocs.length === 0 ? (
+              <p className="empty">The Factbook lists no African regional bloc here.</p>
+            ) : (
+              <ul className="member-list">
+                {links.blocs.map((b) => (
+                  <li key={b.id}>
+                    <button onClick={() => onSelect({ kind: "bloc", id: b.id })}>
+                      <span>{b.name}</span><span className="country-name">{b.qualifier ?? b.id}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <div className="section-label" style={{ marginTop: 14 }}>SHARED RIVERS AND LAKES</div>
+            {links.waters.length === 0 ? (
+              <p className="empty">The Factbook lists no major river or lake shared with a neighbour.</p>
+            ) : (
+              <ul className="member-list">
+                {links.waters.map((w) => (
+                  <li key={w.id}>
+                    <button onClick={() => onSelect({ kind: "water", id: w.id })}>
+                      <span>{w.name}</span><span className="country-name">{w.kind}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <p className="as-of" style={{ marginTop: 10 }}>Source: {connections!.asOf}.</p>
+          </div>
+        )}
         {groups && (
           <div>
             <div className="section-label">GROUPS IN GEOEPR ({peoples!.dataYear})</div>
@@ -330,5 +374,78 @@ export function SourceList({ ids, citations }: { ids: string[]; citations: Citat
         })}
       </ol>
     </div>
+  );
+}
+
+type ConnectProps = {
+  id: string;
+  c: ConnectionsData;
+  countryName: (iso3: string) => string;
+  onSelect: (sel: Selection) => void;
+  onClose: () => void;
+};
+
+function BlocPanel({ id, c, countryName, onSelect, onClose }: ConnectProps) {
+  const name = c.blocNames[id];
+  if (!name) return <Missing onClose={onClose} />;
+  const members = blocMembers(c, id).sort((a, b) => countryName(a.iso3).localeCompare(countryName(b.iso3)));
+  return (
+    <aside className="panel" aria-label={`Bloc: ${name}`}>
+      <div className="panel-head">
+        <div>
+          <div className="kicker water">Regional bloc · {id}</div>
+          <h2>{name}</h2>
+        </div>
+        <CloseButton onClose={onClose} />
+      </div>
+      <div>
+        <div className="section-label">MEMBERS LISTED IN THE FACTBOOK ({members.length})</div>
+        <ul className="member-list">
+          {members.map((m) => (
+            <li key={m.iso3}>
+              <button onClick={() => onSelect({ kind: "country", id: m.iso3 })}>
+                <span>{countryName(m.iso3)}</span><span className="country-name">{m.qualifier ?? ""}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <p className="as-of">
+        Source: {c.asOf}, "International organization participation" for each country. The Factbook's lists are not
+        always complete, so a missing country is not proof it is not a member.
+      </p>
+    </aside>
+  );
+}
+
+function WaterPanel({ id, c, countryName, onSelect, onClose }: ConnectProps) {
+  const w = waterInfo(c, id);
+  if (!w) return <Missing onClose={onClose} />;
+  return (
+    <aside className="panel" aria-label={`Shared ${w.kind}: ${w.name}`}>
+      <div className="panel-head">
+        <div>
+          <div className="kicker water">Shared {w.kind} · {w.size}</div>
+          <h2>{w.name}</h2>
+        </div>
+        <CloseButton onClose={onClose} />
+      </div>
+      <div>
+        <div className="section-label">SHARED BY {w.countries.length} COUNTRIES</div>
+        <ul className="member-list">
+          {w.countries.map((iso3) => (
+            <li key={iso3}>
+              <button onClick={() => onSelect({ kind: "country", id: iso3 })}>
+                <span>{countryName(iso3)}</span><span className="country-name">country →</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <p className="as-of">
+        Source: {c.asOf}, "Major rivers" and "Major lakes". A country is listed when its own Factbook entry, or a
+        neighbour's, names it as sharing this {w.kind}. Drawn from Natural Earth.
+      </p>
+    </aside>
   );
 }

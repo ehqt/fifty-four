@@ -83,6 +83,14 @@ export function AboutPage() {
         shared rivers and lakes, languages) is as the final Factbook lists it.
       </p>
 
+      <h3>Connections</h3>
+      <p>
+        The Connections lens shows the African Union and the eight regional economic communities it recognises, and
+        the major rivers and lakes that countries share, as the final CIA World Factbook (January 2026) lists them.
+        The Factbook's bloc lists are not always complete: for example, it leaves Guinea out of the African Union and
+        ECOWAS altogether rather than listing it as suspended. Rivers and lakes are drawn from Natural Earth.
+      </p>
+
       <h3>Peoples vs borders</h3>
       <p>
         Group areas come from GeoEPR 2021 and cross-border links from EPR-TEK 2021, both from ETH Zurich's Ethnic
