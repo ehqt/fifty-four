@@ -38,6 +38,8 @@ const STYLE: StyleSpecification = {
 };
 
 const AFRICA_BOUNDS: [[number, number], [number, number]] = [[-26, -36], [58, 38]];
+// The opening view is fitted to Africa, then drawn 15% larger (a scale step, not 15% of the zoom number).
+const START_SCALE = 1.15;
 const PEOPLES_LAYERS = ["groups-fill", "groups-line", "borders-top"];
 const WATER_LAYERS = ["lakes-fill", "rivers-line"];
 
@@ -121,6 +123,7 @@ export function MapView({ data, peoples, lens, year, events, selection, onSelect
       dragRotate: false,
       pitchWithRotate: false,
     });
+    if (!camera) map.jumpTo({ zoom: map.getZoom() + Math.log2(START_SCALE) });
     map.touchZoomRotate.disableRotation();
     map.keyboard.disableRotation();
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
